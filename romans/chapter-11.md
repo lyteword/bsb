@@ -1,8 +1,7 @@
 ---
-title: "Romans 11 BSB | Read the Bible Online"
+title: "Romans 11"
 linkTitle: "11"
-description: >
-  Read Romans 11 Online | I ask then, did God reject His people? Certainly not! I am an Israelite myself, a descendant of Abraham, from the tribe of Benjamin...
+description: "Romans 11 (BSB): I ask then, did God reject His people? Certainly not! I am an Israelite myself, a descendant of Abraham, from the tribe of Benjamin..."
 weight: 11
 ---
 
