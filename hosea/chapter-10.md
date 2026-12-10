@@ -1,8 +1,7 @@
 ---
-title: "Hosea 10 BSB | Read the Bible Online"
+title: "Hosea 10"
 linkTitle: "10"
-description: >
-  Read Hosea 10 Online | Israel was a luxuriant vine, yielding fruit for himself. The more his fruit increased, the more he increased the altars. The better his land produced, the better he made the sacred pillars...
+description: "Hosea 10 (BSB): Israel was a luxuriant vine, yielding fruit for himself. The more his fruit increased, the more he increased the altars. The better his land produced, the better he made the sacred pillars..."
 weight: 10
 ---
 

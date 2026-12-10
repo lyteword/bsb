@@ -1,8 +1,7 @@
 ---
-title: "Hosea 14 BSB | Read the Bible Online"
+title: "Hosea 14"
 linkTitle: "14"
-description: >
-  Read Hosea 14 Online | Return, O Israel, to the LORD your God, for you have stumbled by your iniquity...
+description: "Hosea 14 (BSB): Return, O Israel, to the LORD your God, for you have stumbled by your iniquity..."
 weight: 14
 ---
 

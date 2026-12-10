@@ -1,8 +1,7 @@
 ---
-title: "Hosea 12 BSB | Read the Bible Online"
+title: "Hosea 12"
 linkTitle: "12"
-description: >
-  Read Hosea 12 Online | Ephraim feeds on the wind and pursues the east wind all day long; he multiplies lies and violence; he makes a covenant with Assyria and sends olive oil to Egypt...
+description: "Hosea 12 (BSB): Ephraim feeds on the wind and pursues the east wind all day long; he multiplies lies and violence; he makes a covenant with Assyria and sends olive oil to Egypt..."
 weight: 12
 ---
 

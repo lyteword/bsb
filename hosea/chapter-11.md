@@ -1,8 +1,7 @@
 ---
-title: "Hosea 11 BSB | Read the Bible Online"
+title: "Hosea 11"
 linkTitle: "11"
-description: >
-  Read Hosea 11 Online | When Israel was a child, I loved him, and out of Egypt I called My son.[^3320...
+description: "Hosea 11 (BSB): When Israel was a child, I loved him, and out of Egypt I called My son..."
 weight: 11
 ---
 
