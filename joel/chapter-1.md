@@ -1,8 +1,7 @@
 ---
-title: "Joel 1 BSB | Read the Bible Online"
+title: "Joel 1"
 linkTitle: "1"
-description: >
-  Read Joel 1 Online | This is the word of the LORD that came to Joel son of Pethuel...
+description: "Joel 1 (BSB): This is the word of the LORD that came to Joel son of Pethuel..."
 weight: 1
 ---
 

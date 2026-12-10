@@ -1,8 +1,7 @@
 ---
-title: "Joel 2 BSB | Read the Bible Online"
+title: "Joel 2"
 linkTitle: "2"
-description: >
-  Read Joel 2 Online | Blow the ram’s horn in Zion; sound the alarm on My holy mountain! Let all who dwell in the land tremble, for the Day of the LORD is coming; indeed, it is near...
+description: "Joel 2 (BSB): Blow the ram’s horn in Zion; sound the alarm on My holy mountain! Let all who dwell in the land tremble, for the Day of the LORD is coming; indeed, it is near..."
 weight: 2
 ---
 

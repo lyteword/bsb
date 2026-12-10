@@ -1,8 +1,7 @@
 ---
-title: "Joel 3 BSB | Read the Bible Online"
+title: "Joel 3"
 linkTitle: "3"
-description: >
-  Read Joel 3 Online | “Yes, in those days and at that time, when I restore Judah and Jerusalem from captivity,[^3348...
+description: "Joel 3 (BSB): “Yes, in those days and at that time, when I restore Judah and Jerusalem from captivity,..."
 weight: 3
 ---
 
