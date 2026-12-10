@@ -1,8 +1,7 @@
 ---
-title: "Zephaniah 1 BSB | Read the Bible Online"
+title: "Zephaniah 1"
 linkTitle: "1"
-description: >
-  Read Zephaniah 1 Online | This is the word of the LORD that came to Zephaniah son of Cushi, the son of Gedaliah, the son of Amariah, the son of Hezekiah, in the days of Josiah son of Amon king of Judah...
+description: "Zephaniah 1 (BSB): This is the word of the LORD that came to Zephaniah son of Cushi, the son of Gedaliah, the son of Amariah, the son of Hezekiah, in the days of Josiah son of Amon king of Judah..."
 weight: 1
 ---
 

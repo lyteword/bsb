@@ -1,8 +1,7 @@
 ---
-title: "Zephaniah 2 BSB | Read the Bible Online"
+title: "Zephaniah 2"
 linkTitle: "2"
-description: >
-  Read Zephaniah 2 Online | Gather yourselves, gather together, O shameful nation...
+description: "Zephaniah 2 (BSB): Gather yourselves, gather together, O shameful nation..."
 weight: 2
 ---
 
