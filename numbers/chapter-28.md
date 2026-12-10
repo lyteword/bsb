@@ -1,8 +1,7 @@
 ---
-title: "Numbers 28 BSB | Read the Bible Online"
+title: "Numbers 28"
 linkTitle: "28"
-description: >
-  Read Numbers 28 Online | Then the LORD said to Moses...
+description: "Numbers 28 (BSB): Then the LORD said to Moses..."
 weight: 28
 ---
 

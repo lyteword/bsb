@@ -1,8 +1,7 @@
 ---
-title: "Numbers 19 BSB | Read the Bible Online"
+title: "Numbers 19"
 linkTitle: "19"
-description: >
-  Read Numbers 19 Online | Then the LORD said to Moses and Aaron...
+description: "Numbers 19 (BSB): Then the LORD said to Moses and Aaron..."
 weight: 19
 ---
 

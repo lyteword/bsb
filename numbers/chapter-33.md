@@ -1,8 +1,7 @@
 ---
-title: "Numbers 33 BSB | Read the Bible Online"
+title: "Numbers 33"
 linkTitle: "33"
-description: >
-  Read Numbers 33 Online | These are the journeys of the Israelites when they came out of the land of Egypt by their divisions under the leadership of Moses and Aaron...
+description: "Numbers 33 (BSB): These are the journeys of the Israelites when they came out of the land of Egypt by their divisions under the leadership of Moses and Aaron..."
 weight: 33
 ---
 

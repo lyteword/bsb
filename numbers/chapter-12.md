@@ -1,8 +1,7 @@
 ---
-title: "Numbers 12 BSB | Read the Bible Online"
+title: "Numbers 12"
 linkTitle: "12"
-description: >
-  Read Numbers 12 Online | Then Miriam and Aaron criticized Moses because of the Cushite woman he had married, for he had taken a Cushite wife...
+description: "Numbers 12 (BSB): Then Miriam and Aaron criticized Moses because of the Cushite woman he had married, for he had taken a Cushite wife..."
 weight: 12
 ---
 

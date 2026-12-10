@@ -1,8 +1,7 @@
 ---
-title: "Numbers 9 BSB | Read the Bible Online"
+title: "Numbers 9"
 linkTitle: "9"
-description: >
-  Read Numbers 9 Online | In the first month of the second year after Israel had come out of the land of Egypt, the LORD spoke to Moses in the Wilderness of Sinai...
+description: "Numbers 9 (BSB): In the first month of the second year after Israel had come out of the land of Egypt, the LORD spoke to Moses in the Wilderness of Sinai..."
 weight: 9
 ---
 

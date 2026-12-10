@@ -1,8 +1,7 @@
 ---
-title: "Numbers 6 BSB | Read the Bible Online"
+title: "Numbers 6"
 linkTitle: "6"
-description: >
-  Read Numbers 6 Online | And the LORD said to Moses...
+description: "Numbers 6 (BSB): And the LORD said to Moses..."
 weight: 6
 ---
 

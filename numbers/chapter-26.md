@@ -1,8 +1,7 @@
 ---
-title: "Numbers 26 BSB | Read the Bible Online"
+title: "Numbers 26"
 linkTitle: "26"
-description: >
-  Read Numbers 26 Online | After the plague had ended, the LORD said to Moses and Eleazar son of Aaron the priest...
+description: "Numbers 26 (BSB): After the plague had ended, the LORD said to Moses and Eleazar son of Aaron the priest..."
 weight: 26
 ---
 

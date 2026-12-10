@@ -1,8 +1,7 @@
 ---
-title: "Numbers 15 BSB | Read the Bible Online"
+title: "Numbers 15"
 linkTitle: "15"
-description: >
-  Read Numbers 15 Online | Then the LORD said to Moses...
+description: "Numbers 15 (BSB): Then the LORD said to Moses..."
 weight: 15
 ---
 

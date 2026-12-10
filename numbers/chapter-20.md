@@ -1,8 +1,7 @@
 ---
-title: "Numbers 20 BSB | Read the Bible Online"
+title: "Numbers 20"
 linkTitle: "20"
-description: >
-  Read Numbers 20 Online | In the first month, the whole congregation of Israel entered the Wilderness of Zin and stayed in Kadesh. There Miriam died and was buried...
+description: "Numbers 20 (BSB): In the first month, the whole congregation of Israel entered the Wilderness of Zin and stayed in Kadesh. There Miriam died and was buried..."
 weight: 20
 ---
 

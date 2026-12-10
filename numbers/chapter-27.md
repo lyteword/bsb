@@ -1,8 +1,7 @@
 ---
-title: "Numbers 27 BSB | Read the Bible Online"
+title: "Numbers 27"
 linkTitle: "27"
-description: >
-  Read Numbers 27 Online | Now the daughters of Zelophehad son of Hepher, the son of Gilead, the son of Machir, the son of Manasseh, belonged to the clans of Manasseh son of Joseph. These were the names of his daughters: Mahlah, Noah, Hoglah, Milcah, and Tirzah. They approached...
+description: "Numbers 27 (BSB): Now the daughters of Zelophehad son of Hepher, the son of Gilead, the son of Machir, the son of Manasseh, belonged to the clans of Manasseh son of Joseph. These were the names of his daughters: Mahlah, Noah, Hoglah, Milcah, and Tirzah. They approached..."
 weight: 27
 ---
 
