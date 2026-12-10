@@ -1,8 +1,7 @@
 ---
-title: "Revelation 3 BSB | Read the Bible Online"
+title: "Revelation 3"
 linkTitle: "3"
-description: >
-  Read Revelation 3 Online | “To the angel of the church in Sardis write: These are the words of the One who holds the seven spirits of God and the seven stars. I know your deeds; you have a reputation for being alive, yet you are dead...
+description: "Revelation 3 (BSB): “To the angel of the church in Sardis write: These are the words of the One who holds the seven spirits of God and the seven stars. I know your deeds; you have a reputation for being alive, yet you are dead..."
 weight: 3
 ---
 

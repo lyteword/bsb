@@ -1,8 +1,7 @@
 ---
-title: "Revelation 1 BSB | Read the Bible Online"
+title: "Revelation 1"
 linkTitle: "1"
-description: >
-  Read Revelation 1 Online | This is the revelation of Jesus Christ, which God gave Him to show His servants what must soon come to pass. He made it known by sending His angel to His servant John...
+description: "Revelation 1 (BSB): This is the revelation of Jesus Christ, which God gave Him to show His servants what must soon come to pass. He made it known by sending His angel to His servant John..."
 weight: 1
 ---
 

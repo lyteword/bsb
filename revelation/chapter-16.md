@@ -1,8 +1,7 @@
 ---
-title: "Revelation 16 BSB | Read the Bible Online"
+title: "Revelation 16"
 linkTitle: "16"
-description: >
-  Read Revelation 16 Online | Then I heard a loud voice from the temple saying to the seven angels, “Go, pour out on the earth the seven bowls of God’s wrath....
+description: "Revelation 16 (BSB): Then I heard a loud voice from the temple saying to the seven angels, “Go, pour out on the earth the seven bowls of God’s wrath..."
 weight: 16
 ---
 

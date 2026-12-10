@@ -1,8 +1,7 @@
 ---
-title: "Revelation 8 BSB | Read the Bible Online"
+title: "Revelation 8"
 linkTitle: "8"
-description: >
-  Read Revelation 8 Online | When the Lamb opened the seventh seal, there was silence in heaven for about half an hour...
+description: "Revelation 8 (BSB): When the Lamb opened the seventh seal, there was silence in heaven for about half an hour..."
 weight: 8
 ---
 

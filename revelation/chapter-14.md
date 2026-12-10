@@ -1,8 +1,7 @@
 ---
-title: "Revelation 14 BSB | Read the Bible Online"
+title: "Revelation 14"
 linkTitle: "14"
-description: >
-  Read Revelation 14 Online | Then I looked and saw the Lamb standing on Mount Zion, and with Him 144,000 who had His name and His Father’s name written on their foreheads...
+description: "Revelation 14 (BSB): Then I looked and saw the Lamb standing on Mount Zion, and with Him 144,000 who had His name and His Father’s name written on their foreheads..."
 weight: 14
 ---
 

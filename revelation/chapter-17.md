@@ -1,8 +1,7 @@
 ---
-title: "Revelation 17 BSB | Read the Bible Online"
+title: "Revelation 17"
 linkTitle: "17"
-description: >
-  Read Revelation 17 Online | Then one of the seven angels with the seven bowls came and said to me, “Come, I will show you the punishment of the great prostitute, who sits on many waters...
+description: "Revelation 17 (BSB): Then one of the seven angels with the seven bowls came and said to me, “Come, I will show you the punishment of the great prostitute, who sits on many waters..."
 weight: 17
 ---
 
