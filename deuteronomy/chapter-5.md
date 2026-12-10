@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 5 BSB | Read the Bible Online"
+title: "Deuteronomy 5"
 linkTitle: "5"
-description: >
-  Read Deuteronomy 5 Online | Then Moses summoned all Israel and said to them: Hear, O Israel, the statutes and ordinances that I declare in your hearing this day. Learn them and observe them carefully...
+description: "Deuteronomy 5 (BSB): Then Moses summoned all Israel and said to them: Hear, O Israel, the statutes and ordinances that I declare in your hearing this day. Learn them and observe them carefully..."
 weight: 5
 ---
 

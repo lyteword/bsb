@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 33 BSB | Read the Bible Online"
+title: "Deuteronomy 33"
 linkTitle: "33"
-description: >
-  Read Deuteronomy 33 Online | This is the blessing that Moses the man of God pronounced upon the Israelites before his death...
+description: "Deuteronomy 33 (BSB): This is the blessing that Moses the man of God pronounced upon the Israelites before his death..."
 weight: 33
 ---
 

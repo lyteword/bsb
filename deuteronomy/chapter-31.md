@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 31 BSB | Read the Bible Online"
+title: "Deuteronomy 31"
 linkTitle: "31"
-description: >
-  Read Deuteronomy 31 Online | When Moses had finished speaking these words to all Israel...
+description: "Deuteronomy 31 (BSB): When Moses had finished speaking these words to all Israel..."
 weight: 31
 ---
 

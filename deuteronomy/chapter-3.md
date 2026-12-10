@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 3 BSB | Read the Bible Online"
+title: "Deuteronomy 3"
 linkTitle: "3"
-description: >
-  Read Deuteronomy 3 Online | Then we turned and went up the road to Bashan, and Og king of Bashan and his whole army came out to meet us in battle at Edrei...
+description: "Deuteronomy 3 (BSB): Then we turned and went up the road to Bashan, and Og king of Bashan and his whole army came out to meet us in battle at Edrei..."
 weight: 3
 ---
 

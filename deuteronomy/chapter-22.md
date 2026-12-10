@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 22 BSB | Read the Bible Online"
+title: "Deuteronomy 22"
 linkTitle: "22"
-description: >
-  Read Deuteronomy 22 Online | If you see your brother’s ox or sheep straying, you must not ignore it; be sure to return it to your brother...
+description: "Deuteronomy 22 (BSB): If you see your brother’s ox or sheep straying, you must not ignore it; be sure to return it to your brother..."
 weight: 22
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 6 BSB | Read the Bible Online"
+title: "Deuteronomy 6"
 linkTitle: "6"
-description: >
-  Read Deuteronomy 6 Online | These are the commandments and statutes and ordinances that the LORD your God has instructed me to teach you to follow in the land that you are about to enter and possess...
+description: "Deuteronomy 6 (BSB): These are the commandments and statutes and ordinances that the LORD your God has instructed me to teach you to follow in the land that you are about to enter and possess..."
 weight: 6
 ---
 

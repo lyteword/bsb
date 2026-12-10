@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 1 BSB | Read the Bible Online"
+title: "Deuteronomy 1"
 linkTitle: "1"
-description: >
-  Read Deuteronomy 1 Online | These are the words that Moses spoke to all Israel in the wilderness east of the Jordan—in the Arabah opposite Suph—between Paran and Tophel, Laban, Hazeroth, and Dizahab...
+description: "Deuteronomy 1 (BSB): These are the words that Moses spoke to all Israel in the wilderness east of the Jordan—in the Arabah opposite Suph—between Paran and Tophel, Laban, Hazeroth, and Dizahab..."
 weight: 1
 ---
 

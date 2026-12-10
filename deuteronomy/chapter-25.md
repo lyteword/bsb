@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 25 BSB | Read the Bible Online"
+title: "Deuteronomy 25"
 linkTitle: "25"
-description: >
-  Read Deuteronomy 25 Online | If there is a dispute between men, they are to go to court to be judged, so that the innocent may be acquitted and the guilty condemned...
+description: "Deuteronomy 25 (BSB): If there is a dispute between men, they are to go to court to be judged, so that the innocent may be acquitted and the guilty condemned..."
 weight: 25
 ---
 

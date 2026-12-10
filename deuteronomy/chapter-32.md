@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 32 BSB | Read the Bible Online"
+title: "Deuteronomy 32"
 linkTitle: "32"
-description: >
-  Read Deuteronomy 32 Online | Give ear, O heavens, and I will speak; hear, O earth, the words of my mouth...
+description: "Deuteronomy 32 (BSB): Give ear, O heavens, and I will speak; hear, O earth, the words of my mouth..."
 weight: 32
 ---
 
