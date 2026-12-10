@@ -1,8 +1,7 @@
 ---
-title: "James 4 BSB | Read the Bible Online"
+title: "James 4"
 linkTitle: "4"
-description: >
-  Read James 4 Online | What causes conflicts and quarrels among you? Don’t they come from the passions at war within you?[^4695...
+description: "James 4 (BSB): What causes conflicts and quarrels among you? Don’t they come from the passions at war within you?..."
 weight: 4
 ---
 
