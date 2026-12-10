@@ -1,8 +1,7 @@
 ---
-title: "2 Timothy 3 BSB | Read the Bible Online"
+title: "2 Timothy 3"
 linkTitle: "3"
-description: >
-  Read 2 Timothy 3 Online | But understand this: In the last days terrible times will come...
+description: "2 Timothy 3 (BSB): But understand this: In the last days terrible times will come..."
 weight: 3
 ---
 
