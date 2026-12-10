@@ -1,8 +1,7 @@
 ---
-title: "Ephesians 2 BSB | Read the Bible Online"
+title: "Ephesians 2"
 linkTitle: "2"
-description: >
-  Read Ephesians 2 Online | And you were dead in your trespasses and sins...
+description: "Ephesians 2 (BSB): And you were dead in your trespasses and sins..."
 weight: 2
 ---
 
