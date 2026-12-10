@@ -1,8 +1,7 @@
 ---
-title: "Colossians 3 BSB | Read the Bible Online"
+title: "Colossians 3"
 linkTitle: "3"
-description: >
-  Read Colossians 3 Online | Therefore, since you have been raised with Christ, strive for the things above, where Christ is seated at the right hand of God...
+description: "Colossians 3 (BSB): Therefore, since you have been raised with Christ, strive for the things above, where Christ is seated at the right hand of God..."
 weight: 3
 ---
 
