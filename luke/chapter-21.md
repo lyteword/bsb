@@ -1,8 +1,7 @@
 ---
-title: "Luke 21 BSB | Read the Bible Online"
+title: "Luke 21"
 linkTitle: "21"
-description: >
-  Read Luke 21 Online | Then Jesus looked up and saw the rich putting their gifts into the treasury...
+description: "Luke 21 (BSB): Then Jesus looked up and saw the rich putting their gifts into the treasury..."
 weight: 21
 ---
 

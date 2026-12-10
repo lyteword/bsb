@@ -1,8 +1,7 @@
 ---
-title: "Luke 23 BSB | Read the Bible Online"
+title: "Luke 23"
 linkTitle: "23"
-description: >
-  Read Luke 23 Online | Then the whole council rose and led Jesus away to Pilate...
+description: "Luke 23 (BSB): Then the whole council rose and led Jesus away to Pilate..."
 weight: 23
 ---
 

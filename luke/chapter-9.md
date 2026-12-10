@@ -1,8 +1,7 @@
 ---
-title: "Luke 9 BSB | Read the Bible Online"
+title: "Luke 9"
 linkTitle: "9"
-description: >
-  Read Luke 9 Online | Then Jesus called the Twelve together and gave them power and authority over all demons, and power to cure diseases...
+description: "Luke 9 (BSB): Then Jesus called the Twelve together and gave them power and authority over all demons, and power to cure diseases..."
 weight: 9
 ---
 

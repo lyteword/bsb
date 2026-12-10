@@ -1,8 +1,7 @@
 ---
-title: "Luke 4 BSB | Read the Bible Online"
+title: "Luke 4"
 linkTitle: "4"
-description: >
-  Read Luke 4 Online | Then Jesus, full of the Holy Spirit, returned from the Jordan and was led by the Spirit into the wilderness,[^3889...
+description: "Luke 4 (BSB): Then Jesus, full of the Holy Spirit, returned from the Jordan and was led by the Spirit into the wilderness,..."
 weight: 4
 ---
 

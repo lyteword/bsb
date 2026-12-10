@@ -1,8 +1,7 @@
 ---
-title: "Luke 1 BSB | Read the Bible Online"
+title: "Luke 1"
 linkTitle: "1"
-description: >
-  Read Luke 1 Online | Many have undertaken to compose an account of the things that have been fulfilled among us...
+description: "Luke 1 (BSB): Many have undertaken to compose an account of the things that have been fulfilled among us..."
 weight: 1
 ---
 

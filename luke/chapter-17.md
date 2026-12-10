@@ -1,8 +1,7 @@
 ---
-title: "Luke 17 BSB | Read the Bible Online"
+title: "Luke 17"
 linkTitle: "17"
-description: >
-  Read Luke 17 Online | Jesus said to His disciples, “It is inevitable that stumbling blocks will come, but woe to the one through whom they come...
+description: "Luke 17 (BSB): Jesus said to His disciples, “It is inevitable that stumbling blocks will come, but woe to the one through whom they come..."
 weight: 17
 ---
 

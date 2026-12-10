@@ -1,8 +1,7 @@
 ---
-title: "Luke 24 BSB | Read the Bible Online"
+title: "Luke 24"
 linkTitle: "24"
-description: >
-  Read Luke 24 Online | On the first day of the week, very early in the morning, the women came to the tomb, bringing the spices they had prepared...
+description: "Luke 24 (BSB): On the first day of the week, very early in the morning, the women came to the tomb, bringing the spices they had prepared..."
 weight: 24
 ---
 

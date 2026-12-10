@@ -1,8 +1,7 @@
 ---
-title: "Luke 19 BSB | Read the Bible Online"
+title: "Luke 19"
 linkTitle: "19"
-description: >
-  Read Luke 19 Online | Then Jesus entered Jericho and was passing through...
+description: "Luke 19 (BSB): Then Jesus entered Jericho and was passing through..."
 weight: 19
 ---
 
