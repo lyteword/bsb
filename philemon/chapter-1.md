@@ -1,8 +1,7 @@
 ---
-title: "Philemon 1 BSB | Read the Bible Online"
+title: "Philemon 1"
 linkTitle: "1"
-description: >
-  Read Philemon 1 Online | Paul, a prisoner of Christ Jesus, and Timothy our brother, To Philemon our beloved fellow worker...
+description: "Philemon 1 (BSB): Paul, a prisoner of Christ Jesus, and Timothy our brother, To Philemon our beloved fellow worker..."
 weight: 1
 ---
 
