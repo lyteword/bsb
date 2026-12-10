@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 25 BSB | Read the Bible Online"
+title: "Jeremiah 25"
 linkTitle: "25"
-description: >
-  Read Jeremiah 25 Online | This is the word that came to Jeremiah concerning all the people of Judah in the fourth year of Jehoiakim son of Josiah king of Judah, which was the first year of Nebuchadnezzar king of Babylon...
+description: "Jeremiah 25 (BSB): This is the word that came to Jeremiah concerning all the people of Judah in the fourth year of Jehoiakim son of Josiah king of Judah, which was the first year of Nebuchadnezzar king of Babylon..."
 weight: 25
 ---
 

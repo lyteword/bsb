@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 47 BSB | Read the Bible Online"
+title: "Jeremiah 47"
 linkTitle: "47"
-description: >
-  Read Jeremiah 47 Online | This is the word of the LORD that came to Jeremiah the prophet about the Philistines before Pharaoh struck down Gaza...
+description: "Jeremiah 47 (BSB): This is the word of the LORD that came to Jeremiah the prophet about the Philistines before Pharaoh struck down Gaza..."
 weight: 47
 ---
 

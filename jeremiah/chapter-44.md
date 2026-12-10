@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 44 BSB | Read the Bible Online"
+title: "Jeremiah 44"
 linkTitle: "44"
-description: >
-  Read Jeremiah 44 Online | This is the word that came to Jeremiah concerning all the Jews living in the land of Egypt —in Migdol, Tahpanhes, and Memphis —and in the land of Pathros:[^2927...
+description: "Jeremiah 44 (BSB): This is the word that came to Jeremiah concerning all the Jews living in the land of Egypt —in Migdol, Tahpanhes, and Memphis —and in the land of Pathros:..."
 weight: 44
 ---
 

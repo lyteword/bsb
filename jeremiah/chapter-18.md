@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 18 BSB | Read the Bible Online"
+title: "Jeremiah 18"
 linkTitle: "18"
-description: >
-  Read Jeremiah 18 Online | This is the word that came to Jeremiah from the LORD...
+description: "Jeremiah 18 (BSB): This is the word that came to Jeremiah from the LORD..."
 weight: 18
 ---
 

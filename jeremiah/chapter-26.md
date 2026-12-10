@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 26 BSB | Read the Bible Online"
+title: "Jeremiah 26"
 linkTitle: "26"
-description: >
-  Read Jeremiah 26 Online | At the beginning of the reign of Jehoiakim son of Josiah king of Judah, this word came from the LORD...
+description: "Jeremiah 26 (BSB): At the beginning of the reign of Jehoiakim son of Josiah king of Judah, this word came from the LORD..."
 weight: 26
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 1 BSB | Read the Bible Online"
+title: "Jeremiah 1"
 linkTitle: "1"
-description: >
-  Read Jeremiah 1 Online | These are the words of Jeremiah son of Hilkiah, one of the priests in Anathoth in the territory of Benjamin...
+description: "Jeremiah 1 (BSB): These are the words of Jeremiah son of Hilkiah, one of the priests in Anathoth in the territory of Benjamin..."
 weight: 1
 ---
 

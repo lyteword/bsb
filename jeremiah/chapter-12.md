@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 12 BSB | Read the Bible Online"
+title: "Jeremiah 12"
 linkTitle: "12"
-description: >
-  Read Jeremiah 12 Online | Righteous are You, O LORD, when I plead before You. Yet about Your judgments I wish to contend with You: Why does the way of the wicked prosper? Why do all the faithless live at ease...
+description: "Jeremiah 12 (BSB): Righteous are You, O LORD, when I plead before You. Yet about Your judgments I wish to contend with You: Why does the way of the wicked prosper? Why do all the faithless live at ease..."
 weight: 12
 ---
 

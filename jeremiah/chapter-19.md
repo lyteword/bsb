@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 19 BSB | Read the Bible Online"
+title: "Jeremiah 19"
 linkTitle: "19"
-description: >
-  Read Jeremiah 19 Online | This is what the LORD says: “Go and buy a clay jar from a potter. Take some of the elders of the people and leaders of the priests...
+description: "Jeremiah 19 (BSB): This is what the LORD says: “Go and buy a clay jar from a potter. Take some of the elders of the people and leaders of the priests..."
 weight: 19
 ---
 

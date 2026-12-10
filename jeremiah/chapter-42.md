@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 42 BSB | Read the Bible Online"
+title: "Jeremiah 42"
 linkTitle: "42"
-description: >
-  Read Jeremiah 42 Online | Then all the commanders of the forces, along with Johanan son of Kareah, Jezaniah son of Hoshaiah, and all the people from the least to the greatest, approached...
+description: "Jeremiah 42 (BSB): Then all the commanders of the forces, along with Johanan son of Kareah, Jezaniah son of Hoshaiah, and all the people from the least to the greatest, approached..."
 weight: 42
 ---
 

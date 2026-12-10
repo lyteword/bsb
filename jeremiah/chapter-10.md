@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 10 BSB | Read the Bible Online"
+title: "Jeremiah 10"
 linkTitle: "10"
-description: >
-  Read Jeremiah 10 Online | Hear the word that the LORD speaks to you, O house of Israel...
+description: "Jeremiah 10 (BSB): Hear the word that the LORD speaks to you, O house of Israel..."
 weight: 10
 ---
 

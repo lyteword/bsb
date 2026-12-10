@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 30 BSB | Read the Bible Online"
+title: "Jeremiah 30"
 linkTitle: "30"
-description: >
-  Read Jeremiah 30 Online | This is the word that came to Jeremiah from the LORD...
+description: "Jeremiah 30 (BSB): This is the word that came to Jeremiah from the LORD..."
 weight: 30
 ---
 

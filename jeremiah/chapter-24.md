@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 24 BSB | Read the Bible Online"
+title: "Jeremiah 24"
 linkTitle: "24"
-description: >
-  Read Jeremiah 24 Online | After Nebuchadnezzar king of Babylon had carried away Jeconiah son of Jehoiakim king of Judah, as well as the officials of Judah and the craftsmen and metalsmiths from Jerusalem, and had brought them to Babylon, the LORD showed me two baskets of figs placed in front of the temple of the LORD...
+description: "Jeremiah 24 (BSB): After Nebuchadnezzar king of Babylon had carried away Jeconiah son of Jehoiakim king of Judah, as well as the officials of Judah and the craftsmen and metalsmiths from Jerusalem, and had brought them to Babylon, the LORD showed me two baskets of figs placed in front of the temple of the LORD..."
 weight: 24
 ---
 

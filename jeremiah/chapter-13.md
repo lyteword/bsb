@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 13 BSB | Read the Bible Online"
+title: "Jeremiah 13"
 linkTitle: "13"
-description: >
-  Read Jeremiah 13 Online | This is what the LORD said to me: “Go and buy yourself a linen loincloth and put it around your waist, but do not let it touch water....
+description: "Jeremiah 13 (BSB): This is what the LORD said to me: “Go and buy yourself a linen loincloth and put it around your waist, but do not let it touch water..."
 weight: 13
 ---
 
