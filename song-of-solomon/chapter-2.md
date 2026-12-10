@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 2 BSB | Read the Bible Online"
+title: "Song of Solomon 2"
 linkTitle: "2"
-description: >
-  Read Song Of Solomon 2 Online | I am a rose of Sharon, a lily of the valley...
+description: "Song of Solomon 2 (BSB): I am a rose of Sharon, a lily of the valley..."
 weight: 2
 ---
 

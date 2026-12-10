@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 3 BSB | Read the Bible Online"
+title: "Song of Solomon 3"
 linkTitle: "3"
-description: >
-  Read Song Of Solomon 3 Online | On my bed at night I sought the one I love; I sought him, but did not find him...
+description: "Song of Solomon 3 (BSB): On my bed at night I sought the one I love; I sought him, but did not find him..."
 weight: 3
 ---
 

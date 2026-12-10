@@ -1,8 +1,7 @@
 ---
-title: "Song Of Solomon 4 BSB | Read the Bible Online"
+title: "Song of Solomon 4"
 linkTitle: "4"
-description: >
-  Read Song Of Solomon 4 Online | How beautiful you are, my darling— how very beautiful! Your eyes are like doves behind your veil. Your hair is like a flock of goats streaming down Mount Gilead...
+description: "Song of Solomon 4 (BSB): How beautiful you are, my darling— how very beautiful! Your eyes are like doves behind your veil. Your hair is like a flock of goats streaming down Mount Gilead..."
 weight: 4
 ---
 
