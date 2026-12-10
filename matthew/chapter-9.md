@@ -1,8 +1,7 @@
 ---
-title: "Matthew 9 BSB | Read the Bible Online"
+title: "Matthew 9"
 linkTitle: "9"
-description: >
-  Read Matthew 9 Online | Jesus got into a boat, crossed over, and came to His own town...
+description: "Matthew 9 (BSB): Jesus got into a boat, crossed over, and came to His own town..."
 weight: 9
 ---
 

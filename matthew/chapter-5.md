@@ -1,8 +1,7 @@
 ---
-title: "Matthew 5 BSB | Read the Bible Online"
+title: "Matthew 5"
 linkTitle: "5"
-description: >
-  Read Matthew 5 Online | When Jesus saw the crowds, He went up on the mountain and sat down. His disciples came to Him...
+description: "Matthew 5 (BSB): When Jesus saw the crowds, He went up on the mountain and sat down. His disciples came to Him..."
 weight: 5
 ---
 

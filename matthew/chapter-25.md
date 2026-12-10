@@ -1,8 +1,7 @@
 ---
-title: "Matthew 25 BSB | Read the Bible Online"
+title: "Matthew 25"
 linkTitle: "25"
-description: >
-  Read Matthew 25 Online | “At that time the kingdom of heaven will be like ten virgins who took their lamps and went out to meet the bridegroom...
+description: "Matthew 25 (BSB): “At that time the kingdom of heaven will be like ten virgins who took their lamps and went out to meet the bridegroom..."
 weight: 25
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Matthew 26 BSB | Read the Bible Online"
+title: "Matthew 26"
 linkTitle: "26"
-description: >
-  Read Matthew 26 Online | When Jesus had finished saying all these things, He told His disciples...
+description: "Matthew 26 (BSB): When Jesus had finished saying all these things, He told His disciples..."
 weight: 26
 ---
 

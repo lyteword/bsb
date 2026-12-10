@@ -1,8 +1,7 @@
 ---
-title: "Matthew 27 BSB | Read the Bible Online"
+title: "Matthew 27"
 linkTitle: "27"
-description: >
-  Read Matthew 27 Online | When morning came, all the chief priests and elders of the people conspired against Jesus to put Him to death...
+description: "Matthew 27 (BSB): When morning came, all the chief priests and elders of the people conspired against Jesus to put Him to death..."
 weight: 27
 ---
 

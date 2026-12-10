@@ -1,8 +1,7 @@
 ---
-title: "Matthew 7 BSB | Read the Bible Online"
+title: "Matthew 7"
 linkTitle: "7"
-description: >
-  Read Matthew 7 Online | “Do not judge, or you will be judged...
+description: "Matthew 7 (BSB): “Do not judge, or you will be judged..."
 weight: 7
 ---
 

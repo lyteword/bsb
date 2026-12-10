@@ -1,8 +1,7 @@
 ---
-title: "Matthew 4 BSB | Read the Bible Online"
+title: "Matthew 4"
 linkTitle: "4"
-description: >
-  Read Matthew 4 Online | Then Jesus was led by the Spirit into the wilderness to be tempted by the devil...
+description: "Matthew 4 (BSB): Then Jesus was led by the Spirit into the wilderness to be tempted by the devil..."
 weight: 4
 ---
 

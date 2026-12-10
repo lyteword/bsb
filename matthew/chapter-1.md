@@ -1,8 +1,7 @@
 ---
-title: "Matthew 1 BSB | Read the Bible Online"
+title: "Matthew 1"
 linkTitle: "1"
-description: >
-  Read Matthew 1 Online | This is the record of the genealogy of Jesus Christ, the son of David, the son of Abraham...
+description: "Matthew 1 (BSB): This is the record of the genealogy of Jesus Christ, the son of David, the son of Abraham..."
 weight: 1
 ---
 

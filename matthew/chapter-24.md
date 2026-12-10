@@ -1,8 +1,7 @@
 ---
-title: "Matthew 24 BSB | Read the Bible Online"
+title: "Matthew 24"
 linkTitle: "24"
-description: >
-  Read Matthew 24 Online | As Jesus left the temple and was walking away, His disciples came up to Him to point out its buildings...
+description: "Matthew 24 (BSB): As Jesus left the temple and was walking away, His disciples came up to Him to point out its buildings..."
 weight: 24
 ---
 

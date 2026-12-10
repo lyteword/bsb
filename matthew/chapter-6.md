@@ -1,8 +1,7 @@
 ---
-title: "Matthew 6 BSB | Read the Bible Online"
+title: "Matthew 6"
 linkTitle: "6"
-description: >
-  Read Matthew 6 Online | “Be careful not to perform your righteous acts before men to be seen by them. If you do, you will have no reward from your Father in heaven...
+description: "Matthew 6 (BSB): “Be careful not to perform your righteous acts before men to be seen by them. If you do, you will have no reward from your Father in heaven..."
 weight: 6
 ---
 
