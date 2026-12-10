@@ -1,8 +1,7 @@
 ---
-title: "Galatians 2 BSB | Read the Bible Online"
+title: "Galatians 2"
 linkTitle: "2"
-description: >
-  Read Galatians 2 Online | Fourteen years later I went up again to Jerusalem, accompanied by Barnabas. I took Titus along also...
+description: "Galatians 2 (BSB): Fourteen years later I went up again to Jerusalem, accompanied by Barnabas. I took Titus along also..."
 weight: 2
 ---
 
