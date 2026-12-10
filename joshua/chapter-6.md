@@ -1,8 +1,7 @@
 ---
-title: "Joshua 6 BSB | Read the Bible Online"
+title: "Joshua 6"
 linkTitle: "6"
-description: >
-  Read Joshua 6 Online | Now Jericho was tightly shut up because of the Israelites. No one went out and no one came in...
+description: "Joshua 6 (BSB): Now Jericho was tightly shut up because of the Israelites. No one went out and no one came in..."
 weight: 6
 ---
 

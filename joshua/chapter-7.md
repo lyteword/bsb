@@ -1,8 +1,7 @@
 ---
-title: "Joshua 7 BSB | Read the Bible Online"
+title: "Joshua 7"
 linkTitle: "7"
-description: >
-  Read Joshua 7 Online | The Israelites, however, acted unfaithfully regarding the things devoted to destruction. Achan son of Carmi, the son of Zabdi, the son of Zerah, of the tribe of Judah, took some of what was set apart. So the anger of the LORD burned against the Israelites...
+description: "Joshua 7 (BSB): The Israelites, however, acted unfaithfully regarding the things devoted to destruction. Achan son of Carmi, the son of Zabdi, the son of Zerah, of the tribe of Judah, took some of what was set apart. So the anger of the LORD burned against the Israelites..."
 weight: 7
 ---
 

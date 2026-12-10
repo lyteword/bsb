@@ -1,8 +1,7 @@
 ---
-title: "Joshua 11 BSB | Read the Bible Online"
+title: "Joshua 11"
 linkTitle: "11"
-description: >
-  Read Joshua 11 Online | Now when Jabin king of Hazor heard about these things, he sent word to Jobab king of Madon; to the kings of Shimron and Achshaph...
+description: "Joshua 11 (BSB): Now when Jabin king of Hazor heard about these things, he sent word to Jobab king of Madon; to the kings of Shimron and Achshaph..."
 weight: 11
 ---
 

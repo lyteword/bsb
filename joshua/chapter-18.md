@@ -1,8 +1,7 @@
 ---
-title: "Joshua 18 BSB | Read the Bible Online"
+title: "Joshua 18"
 linkTitle: "18"
-description: >
-  Read Joshua 18 Online | Then the whole congregation of Israel assembled at Shiloh and set up the Tent of Meeting there. And though the land was subdued before them...
+description: "Joshua 18 (BSB): Then the whole congregation of Israel assembled at Shiloh and set up the Tent of Meeting there. And though the land was subdued before them..."
 weight: 18
 ---
 

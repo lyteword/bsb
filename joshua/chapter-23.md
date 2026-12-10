@@ -1,8 +1,7 @@
 ---
-title: "Joshua 23 BSB | Read the Bible Online"
+title: "Joshua 23"
 linkTitle: "23"
-description: >
-  Read Joshua 23 Online | A long time after the LORD had given Israel rest from all the enemies around them, when Joshua was old and well along in years...
+description: "Joshua 23 (BSB): A long time after the LORD had given Israel rest from all the enemies around them, when Joshua was old and well along in years..."
 weight: 23
 ---
 
