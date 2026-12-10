@@ -1,8 +1,7 @@
 ---
-title: "Obadiah 1 BSB | Read the Bible Online"
+title: "Obadiah 1"
 linkTitle: "1"
-description: >
-  Read Obadiah 1 Online | This is the vision of Obadiah: This is what the Lord GOD says about Edom— We have heard a message from the LORD; an envoy has been sent among the nations to say, “Rise up, and let us go to battle against her!”...
+description: "Obadiah 1 (BSB): This is the vision of Obadiah: This is what the Lord GOD says about Edom— We have heard a message from the LORD; an envoy has been sent among the nations to say, “Rise up, and let us go to battle against her!”..."
 weight: 1
 ---
 
