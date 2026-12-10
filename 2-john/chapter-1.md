@@ -1,8 +1,7 @@
 ---
-title: "2 John 1 BSB | Read the Bible Online"
+title: "2 John 1"
 linkTitle: "1"
-description: >
-  Read 2 John 1 Online | The elder, To the chosen lady and her children, whom I love in the truth—and not I alone, but also all who know the truth...
+description: "2 John 1 (BSB): The elder, To the chosen lady and her children, whom I love in the truth—and not I alone, but also all who know the truth..."
 weight: 1
 ---
 
