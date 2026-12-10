@@ -1,8 +1,7 @@
 ---
-title: "1 Thessalonians 1 BSB | Read the Bible Online"
+title: "1 Thessalonians 1"
 linkTitle: "1"
-description: >
-  Read 1 Thessalonians 1 Online | Paul, Silvanus, and Timothy, To the church of the Thessalonians in God the Father and the Lord Jesus Christ: Grace and peace to you.[^4540...
+description: "1 Thessalonians 1 (BSB): Paul, Silvanus, and Timothy, To the church of the Thessalonians in God the Father and the Lord Jesus Christ: Grace and peace to you..."
 weight: 1
 ---
 

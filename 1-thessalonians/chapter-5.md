@@ -1,8 +1,7 @@
 ---
-title: "1 Thessalonians 5 BSB | Read the Bible Online"
+title: "1 Thessalonians 5"
 linkTitle: "5"
-description: >
-  Read 1 Thessalonians 5 Online | Now about the times and seasons, brothers, we do not need to write to you...
+description: "1 Thessalonians 5 (BSB): Now about the times and seasons, brothers, we do not need to write to you..."
 weight: 5
 ---
 
