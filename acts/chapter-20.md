@@ -1,8 +1,7 @@
 ---
-title: "Acts 20 BSB | Read the Bible Online"
+title: "Acts 20"
 linkTitle: "20"
-description: >
-  Read Acts 20 Online | When the uproar had ended, Paul sent for the disciples. And after encouraging them, he said goodbye to them and left for Macedonia...
+description: "Acts 20 (BSB): When the uproar had ended, Paul sent for the disciples. And after encouraging them, he said goodbye to them and left for Macedonia..."
 weight: 20
 ---
 

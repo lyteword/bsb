@@ -1,8 +1,7 @@
 ---
-title: "Acts 22 BSB | Read the Bible Online"
+title: "Acts 22"
 linkTitle: "22"
-description: >
-  Read Acts 22 Online | “Brothers and fathers, listen now to my defense before you....
+description: "Acts 22 (BSB): “Brothers and fathers, listen now to my defense before you..."
 weight: 22
 ---
 

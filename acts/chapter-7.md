@@ -1,8 +1,7 @@
 ---
-title: "Acts 7 BSB | Read the Bible Online"
+title: "Acts 7"
 linkTitle: "7"
-description: >
-  Read Acts 7 Online | Then the high priest asked Stephen, “Are these charges true?...
+description: "Acts 7 (BSB): Then the high priest asked Stephen, “Are these charges true?..."
 weight: 7
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Acts 26 BSB | Read the Bible Online"
+title: "Acts 26"
 linkTitle: "26"
-description: >
-  Read Acts 26 Online | Agrippa said to Paul, “You have permission to speak for yourself.” Then Paul stretched out his hand and began his defense...
+description: "Acts 26 (BSB): Agrippa said to Paul, “You have permission to speak for yourself.” Then Paul stretched out his hand and began his defense..."
 weight: 26
 ---
 

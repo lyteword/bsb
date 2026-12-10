@@ -1,8 +1,7 @@
 ---
-title: "Acts 28 BSB | Read the Bible Online"
+title: "Acts 28"
 linkTitle: "28"
-description: >
-  Read Acts 28 Online | Once we were safely ashore, we learned that the island was called Malta...
+description: "Acts 28 (BSB): Once we were safely ashore, we learned that the island was called Malta..."
 weight: 28
 ---
 
