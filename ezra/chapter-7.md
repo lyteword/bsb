@@ -1,8 +1,7 @@
 ---
-title: "Ezra 7 BSB | Read the Bible Online"
+title: "Ezra 7"
 linkTitle: "7"
-description: >
-  Read Ezra 7 Online | Many years later, during the reign of Artaxerxes king of Persia, Ezra son of Seraiah, the son of Azariah, the son of Hilkiah...
+description: "Ezra 7 (BSB): Many years later, during the reign of Artaxerxes king of Persia, Ezra son of Seraiah, the son of Azariah, the son of Hilkiah..."
 weight: 7
 ---
 
