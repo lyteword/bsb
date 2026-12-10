@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 14 BSB | Read the Bible Online"
+title: "2 Kings 14"
 linkTitle: "14"
-description: >
-  Read 2 Kings 14 Online | In the second year of the reign of Jehoash son of Jehoahaz over Israel, Amaziah son of Joash became king of Judah...
+description: "2 Kings 14 (BSB): In the second year of the reign of Jehoash son of Jehoahaz over Israel, Amaziah son of Joash became king of Judah..."
 weight: 14
 ---
 

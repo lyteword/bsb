@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 9 BSB | Read the Bible Online"
+title: "2 Kings 9"
 linkTitle: "9"
-description: >
-  Read 2 Kings 9 Online | Now Elisha the prophet summoned one of the sons of the prophets and said to him, “Tuck your cloak under your belt, take this flask of oil, and go to Ramoth-gilead...
+description: "2 Kings 9 (BSB): Now Elisha the prophet summoned one of the sons of the prophets and said to him, “Tuck your cloak under your belt, take this flask of oil, and go to Ramoth-gilead..."
 weight: 9
 ---
 

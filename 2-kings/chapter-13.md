@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 13 BSB | Read the Bible Online"
+title: "2 Kings 13"
 linkTitle: "13"
-description: >
-  Read 2 Kings 13 Online | In the twenty-third year of the reign of Joash son of Ahaziah over Judah, Jehoahaz son of Jehu became king of Israel, and he reigned in Samaria seventeen years...
+description: "2 Kings 13 (BSB): In the twenty-third year of the reign of Joash son of Ahaziah over Judah, Jehoahaz son of Jehu became king of Israel, and he reigned in Samaria seventeen years..."
 weight: 13
 ---
 

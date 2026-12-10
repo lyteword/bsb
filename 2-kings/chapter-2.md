@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 2 BSB | Read the Bible Online"
+title: "2 Kings 2"
 linkTitle: "2"
-description: >
-  Read 2 Kings 2 Online | Shortly before the LORD took Elijah up to heaven in a whirlwind, Elijah and Elisha were on their way from Gilgal...
+description: "2 Kings 2 (BSB): Shortly before the LORD took Elijah up to heaven in a whirlwind, Elijah and Elisha were on their way from Gilgal..."
 weight: 2
 ---
 
