@@ -1,8 +1,7 @@
 ---
-title: "Judges 17 BSB | Read the Bible Online"
+title: "Judges 17"
 linkTitle: "17"
-description: >
-  Read Judges 17 Online | Now a man named Micah from the hill country of Ephraim...
+description: "Judges 17 (BSB): Now a man named Micah from the hill country of Ephraim..."
 weight: 17
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Judges 8 BSB | Read the Bible Online"
+title: "Judges 8"
 linkTitle: "8"
-description: >
-  Read Judges 8 Online | Then the men of Ephraim said to Gideon, “Why have you done this to us? Why did you fail to call us when you went to fight against Midian?” And they contended with him violently...
+description: "Judges 8 (BSB): Then the men of Ephraim said to Gideon, “Why have you done this to us? Why did you fail to call us when you went to fight against Midian?” And they contended with him violently..."
 weight: 8
 ---
 

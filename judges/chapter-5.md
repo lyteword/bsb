@@ -1,8 +1,7 @@
 ---
-title: "Judges 5 BSB | Read the Bible Online"
+title: "Judges 5"
 linkTitle: "5"
-description: >
-  Read Judges 5 Online | On that day Deborah and Barak son of Abinoam sang this song...
+description: "Judges 5 (BSB): On that day Deborah and Barak son of Abinoam sang this song..."
 weight: 5
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Judges 14 BSB | Read the Bible Online"
+title: "Judges 14"
 linkTitle: "14"
-description: >
-  Read Judges 14 Online | One day Samson went down to Timnah, where he saw a young Philistine woman...
+description: "Judges 14 (BSB): One day Samson went down to Timnah, where he saw a young Philistine woman..."
 weight: 14
 ---
 

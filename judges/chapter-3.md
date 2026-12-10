@@ -1,8 +1,7 @@
 ---
-title: "Judges 3 BSB | Read the Bible Online"
+title: "Judges 3"
 linkTitle: "3"
-description: >
-  Read Judges 3 Online | These are the nations that the LORD left to test all the Israelites who had not known any of the wars in Canaan...
+description: "Judges 3 (BSB): These are the nations that the LORD left to test all the Israelites who had not known any of the wars in Canaan..."
 weight: 3
 ---
 

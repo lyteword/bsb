@@ -1,8 +1,7 @@
 ---
-title: "Judges 21 BSB | Read the Bible Online"
+title: "Judges 21"
 linkTitle: "21"
-description: >
-  Read Judges 21 Online | Now the men of Israel had sworn an oath at Mizpah, saying, “Not one of us will give his daughter in marriage to a Benjamite....
+description: "Judges 21 (BSB): Now the men of Israel had sworn an oath at Mizpah, saying, “Not one of us will give his daughter in marriage to a Benjamite..."
 weight: 21
 ---
 
