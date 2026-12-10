@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 9 BSB | Read the Bible Online"
+title: "Hebrews 9"
 linkTitle: "9"
-description: >
-  Read Hebrews 9 Online | Now the first covenant had regulations for worship and also an earthly sanctuary...
+description: "Hebrews 9 (BSB): Now the first covenant had regulations for worship and also an earthly sanctuary..."
 weight: 9
 ---
 

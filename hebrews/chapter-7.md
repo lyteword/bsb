@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 7 BSB | Read the Bible Online"
+title: "Hebrews 7"
 linkTitle: "7"
-description: >
-  Read Hebrews 7 Online | This Melchizedek was king of Salem and priest of God Most High. He met Abraham returning from the slaughter of the kings and blessed him...
+description: "Hebrews 7 (BSB): This Melchizedek was king of Salem and priest of God Most High. He met Abraham returning from the slaughter of the kings and blessed him..."
 weight: 7
 ---
 

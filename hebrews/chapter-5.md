@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 5 BSB | Read the Bible Online"
+title: "Hebrews 5"
 linkTitle: "5"
-description: >
-  Read Hebrews 5 Online | Every high priest is appointed from among men to represent them in matters relating to God, to offer gifts and sacrifices for sins...
+description: "Hebrews 5 (BSB): Every high priest is appointed from among men to represent them in matters relating to God, to offer gifts and sacrifices for sins..."
 weight: 5
 ---
 
