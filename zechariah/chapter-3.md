@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 3 BSB | Read the Bible Online"
+title: "Zechariah 3"
 linkTitle: "3"
-description: >
-  Read Zechariah 3 Online | Then the angel showed me Joshua the high priest standing before the angel of the LORD, with Satan standing at his right hand to accuse him...
+description: "Zechariah 3 (BSB): Then the angel showed me Joshua the high priest standing before the angel of the LORD, with Satan standing at his right hand to accuse him..."
 weight: 3
 ---
 

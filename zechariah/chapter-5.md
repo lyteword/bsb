@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 5 BSB | Read the Bible Online"
+title: "Zechariah 5"
 linkTitle: "5"
-description: >
-  Read Zechariah 5 Online | Again I lifted up my eyes and saw before me a flying scroll...
+description: "Zechariah 5 (BSB): Again I lifted up my eyes and saw before me a flying scroll..."
 weight: 5
 ---
 

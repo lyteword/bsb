@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 4 BSB | Read the Bible Online"
+title: "Zechariah 4"
 linkTitle: "4"
-description: >
-  Read Zechariah 4 Online | Then the angel who was speaking with me returned and woke me, as a man is awakened from his sleep...
+description: "Zechariah 4 (BSB): Then the angel who was speaking with me returned and woke me, as a man is awakened from his sleep..."
 weight: 4
 ---
 
