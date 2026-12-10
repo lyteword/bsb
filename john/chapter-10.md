@@ -1,8 +1,7 @@
 ---
-title: "John 10 BSB | Read the Bible Online"
+title: "John 10"
 linkTitle: "10"
-description: >
-  Read John 10 Online | “Truly, truly, I tell you, whoever does not enter the sheepfold by the gate, but climbs in some other way, is a thief and a robber...
+description: "John 10 (BSB): “Truly, truly, I tell you, whoever does not enter the sheepfold by the gate, but climbs in some other way, is a thief and a robber..."
 weight: 10
 ---
 

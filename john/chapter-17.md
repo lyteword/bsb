@@ -1,8 +1,7 @@
 ---
-title: "John 17 BSB | Read the Bible Online"
+title: "John 17"
 linkTitle: "17"
-description: >
-  Read John 17 Online | When Jesus had spoken these things, He lifted up His eyes to heaven and said, “Father, the hour has come. Glorify Your Son, that Your Son may glorify You...
+description: "John 17 (BSB): When Jesus had spoken these things, He lifted up His eyes to heaven and said, “Father, the hour has come. Glorify Your Son, that Your Son may glorify You..."
 weight: 17
 ---
 

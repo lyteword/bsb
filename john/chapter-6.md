@@ -1,8 +1,7 @@
 ---
-title: "John 6 BSB | Read the Bible Online"
+title: "John 6"
 linkTitle: "6"
-description: >
-  Read John 6 Online | After this, Jesus crossed to the other side of the Sea of Galilee (that is, the Sea of Tiberias)...
+description: "John 6 (BSB): After this, Jesus crossed to the other side of the Sea of Galilee (that is, the Sea of Tiberias)..."
 weight: 6
 ---
 

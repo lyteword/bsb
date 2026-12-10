@@ -1,8 +1,7 @@
 ---
-title: "John 14 BSB | Read the Bible Online"
+title: "John 14"
 linkTitle: "14"
-description: >
-  Read John 14 Online | “Do not let your hearts be troubled. You believe in God; believe in Me as well...
+description: "John 14 (BSB): “Do not let your hearts be troubled. You believe in God; believe in Me as well..."
 weight: 14
 ---
 

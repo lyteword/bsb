@@ -1,8 +1,7 @@
 ---
-title: "John 16 BSB | Read the Bible Online"
+title: "John 16"
 linkTitle: "16"
-description: >
-  Read John 16 Online | “I have told you these things so that you will not fall away...
+description: "John 16 (BSB): “I have told you these things so that you will not fall away..."
 weight: 16
 ---
 
