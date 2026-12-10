@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 10 BSB | Read the Bible Online"
+title: "Isaiah 10"
 linkTitle: "10"
-description: >
-  Read Isaiah 10 Online | Woe to those who enact unjust statutes and issue oppressive decrees...
+description: "Isaiah 10 (BSB): Woe to those who enact unjust statutes and issue oppressive decrees..."
 weight: 10
 ---
 

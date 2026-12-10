@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 56 BSB | Read the Bible Online"
+title: "Isaiah 56"
 linkTitle: "56"
-description: >
-  Read Isaiah 56 Online | This is what the LORD says: “Maintain justice and do what is right, for My salvation is coming soon, and My righteousness will be revealed...
+description: "Isaiah 56 (BSB): This is what the LORD says: “Maintain justice and do what is right, for My salvation is coming soon, and My righteousness will be revealed..."
 weight: 56
 ---
 

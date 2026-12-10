@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 18 BSB | Read the Bible Online"
+title: "Isaiah 18"
 linkTitle: "18"
-description: >
-  Read Isaiah 18 Online | Woe to the land of whirring wings, along the rivers of Cush,[^2625...
+description: "Isaiah 18 (BSB): Woe to the land of whirring wings, along the rivers of Cush,..."
 weight: 18
 ---
 

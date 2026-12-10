@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 29 BSB | Read the Bible Online"
+title: "Isaiah 29"
 linkTitle: "29"
-description: >
-  Read Isaiah 29 Online | Woe to you, O Ariel, the city of Ariel where David camped! Year upon year let your festivals recur...
+description: "Isaiah 29 (BSB): Woe to you, O Ariel, the city of Ariel where David camped! Year upon year let your festivals recur..."
 weight: 29
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 13 BSB | Read the Bible Online"
+title: "Isaiah 13"
 linkTitle: "13"
-description: >
-  Read Isaiah 13 Online | This is the burden against Babylon that Isaiah son of Amoz received...
+description: "Isaiah 13 (BSB): This is the burden against Babylon that Isaiah son of Amoz received..."
 weight: 13
 ---
 

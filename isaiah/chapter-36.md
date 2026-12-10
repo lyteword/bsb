@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 36 BSB | Read the Bible Online"
+title: "Isaiah 36"
 linkTitle: "36"
-description: >
-  Read Isaiah 36 Online | In the fourteenth year of Hezekiah’s reign, Sennacherib king of Assyria attacked and captured all the fortified cities of Judah...
+description: "Isaiah 36 (BSB): In the fourteenth year of Hezekiah’s reign, Sennacherib king of Assyria attacked and captured all the fortified cities of Judah..."
 weight: 36
 ---
 

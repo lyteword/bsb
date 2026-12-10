@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 16 BSB | Read the Bible Online"
+title: "Isaiah 16"
 linkTitle: "16"
-description: >
-  Read Isaiah 16 Online | Send the tribute lambs to the ruler of the land, from Sela in the desert to the mount of Daughter Zion...
+description: "Isaiah 16 (BSB): Send the tribute lambs to the ruler of the land, from Sela in the desert to the mount of Daughter Zion..."
 weight: 16
 ---
 

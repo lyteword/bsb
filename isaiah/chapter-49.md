@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 49 BSB | Read the Bible Online"
+title: "Isaiah 49"
 linkTitle: "49"
-description: >
-  Read Isaiah 49 Online | Listen to Me, O islands; pay attention, O distant peoples: The LORD called Me from the womb; from the body of My mother He named Me...
+description: "Isaiah 49 (BSB): Listen to Me, O islands; pay attention, O distant peoples: The LORD called Me from the womb; from the body of My mother He named Me..."
 weight: 49
 ---
 

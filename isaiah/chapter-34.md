@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 34 BSB | Read the Bible Online"
+title: "Isaiah 34"
 linkTitle: "34"
-description: >
-  Read Isaiah 34 Online | Come near, O nations, to listen; pay attention, O peoples. Let the earth hear, and all that fills it, the world and all that springs from it...
+description: "Isaiah 34 (BSB): Come near, O nations, to listen; pay attention, O peoples. Let the earth hear, and all that fills it, the world and all that springs from it..."
 weight: 34
 ---
 

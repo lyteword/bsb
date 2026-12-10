@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 64 BSB | Read the Bible Online"
+title: "Isaiah 64"
 linkTitle: "64"
-description: >
-  Read Isaiah 64 Online | If only You would rend the heavens and come down, so that mountains would quake at Your presence...
+description: "Isaiah 64 (BSB): If only You would rend the heavens and come down, so that mountains would quake at Your presence..."
 weight: 64
 ---
 

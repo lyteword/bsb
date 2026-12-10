@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 31 BSB | Read the Bible Online"
+title: "Isaiah 31"
 linkTitle: "31"
-description: >
-  Read Isaiah 31 Online | Woe to those who go down to Egypt for help, who rely on horses, who trust in their abundance of chariots and in their multitude of horsemen. They do not look to the Holy One of Israel; they do not seek the LORD...
+description: "Isaiah 31 (BSB): Woe to those who go down to Egypt for help, who rely on horses, who trust in their abundance of chariots and in their multitude of horsemen. They do not look to the Holy One of Israel; they do not seek the LORD..."
 weight: 31
 ---
 

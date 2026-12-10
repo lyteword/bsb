@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 23 BSB | Read the Bible Online"
+title: "Isaiah 23"
 linkTitle: "23"
-description: >
-  Read Isaiah 23 Online | This is the burden against Tyre: Wail, O ships of Tarshish, for Tyre is laid waste, without house or harbor. Word has reached them from the land of Cyprus.[^2637...
+description: "Isaiah 23 (BSB): This is the burden against Tyre: Wail, O ships of Tarshish, for Tyre is laid waste, without house or harbor. Word has reached them from the land of Cyprus..."
 weight: 23
 ---
 

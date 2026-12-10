@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 51 BSB | Read the Bible Online"
+title: "Isaiah 51"
 linkTitle: "51"
-description: >
-  Read Isaiah 51 Online | “Listen to Me, you who pursue righteousness, you who seek the LORD: Look to the rock from which you were cut, and to the quarry from which you were hewn...
+description: "Isaiah 51 (BSB): “Listen to Me, you who pursue righteousness, you who seek the LORD: Look to the rock from which you were cut, and to the quarry from which you were hewn..."
 weight: 51
 ---
 

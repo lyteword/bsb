@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 46 BSB | Read the Bible Online"
+title: "Isaiah 46"
 linkTitle: "46"
-description: >
-  Read Isaiah 46 Online | Bel crouches; Nebo cowers. Their idols weigh down beasts and cattle. The images you carry are burdensome, a load to the weary animal...
+description: "Isaiah 46 (BSB): Bel crouches; Nebo cowers. Their idols weigh down beasts and cattle. The images you carry are burdensome, a load to the weary animal..."
 weight: 46
 ---
 

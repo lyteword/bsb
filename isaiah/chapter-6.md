@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 6 BSB | Read the Bible Online"
+title: "Isaiah 6"
 linkTitle: "6"
-description: >
-  Read Isaiah 6 Online | In the year that King Uzziah died, I saw the Lord seated on a throne, high and exalted; and the train of His robe filled the temple...
+description: "Isaiah 6 (BSB): In the year that King Uzziah died, I saw the Lord seated on a throne, high and exalted; and the train of His robe filled the temple..."
 weight: 6
 ---
 

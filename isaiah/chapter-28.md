@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 28 BSB | Read the Bible Online"
+title: "Isaiah 28"
 linkTitle: "28"
-description: >
-  Read Isaiah 28 Online | Woe to the majestic crown of Ephraim’s drunkards, to the fading flower of his glorious splendor, set on the summit above the fertile valley, the pride of those overcome by wine...
+description: "Isaiah 28 (BSB): Woe to the majestic crown of Ephraim’s drunkards, to the fading flower of his glorious splendor, set on the summit above the fertile valley, the pride of those overcome by wine..."
 weight: 28
 ---
 
