@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 8 BSB | Read the Bible Online"
+title: "1 Kings 8"
 linkTitle: "8"
-description: >
-  Read 1 Kings 8 Online | At that time Solomon assembled before him in Jerusalem the elders of Israel—all the tribal heads and family leaders of the Israelites—to bring up the ark of the covenant of the LORD from Zion, the City of David...
+description: "1 Kings 8 (BSB): At that time Solomon assembled before him in Jerusalem the elders of Israel—all the tribal heads and family leaders of the Israelites—to bring up the ark of the covenant of the LORD from Zion, the City of David..."
 weight: 8
 ---
 

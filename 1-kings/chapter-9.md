@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 9 BSB | Read the Bible Online"
+title: "1 Kings 9"
 linkTitle: "9"
-description: >
-  Read 1 Kings 9 Online | Now when Solomon had finished building the house of the LORD and the royal palace, and had achieved all that he had desired to do...
+description: "1 Kings 9 (BSB): Now when Solomon had finished building the house of the LORD and the royal palace, and had achieved all that he had desired to do..."
 weight: 9
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 13 BSB | Read the Bible Online"
+title: "1 Kings 13"
 linkTitle: "13"
-description: >
-  Read 1 Kings 13 Online | Suddenly, as Jeroboam was standing beside the altar to burn incense, there came a man of God from Judah to Bethel by the word of the LORD...
+description: "1 Kings 13 (BSB): Suddenly, as Jeroboam was standing beside the altar to burn incense, there came a man of God from Judah to Bethel by the word of the LORD..."
 weight: 13
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 4 BSB | Read the Bible Online"
+title: "1 Kings 4"
 linkTitle: "4"
-description: >
-  Read 1 Kings 4 Online | So King Solomon ruled over Israel...
+description: "1 Kings 4 (BSB): So King Solomon ruled over Israel..."
 weight: 4
 ---
 

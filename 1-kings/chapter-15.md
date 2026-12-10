@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 15 BSB | Read the Bible Online"
+title: "1 Kings 15"
 linkTitle: "15"
-description: >
-  Read 1 Kings 15 Online | In the eighteenth year of the reign of Jeroboam son of Nebat, Abijam became king of Judah...
+description: "1 Kings 15 (BSB): In the eighteenth year of the reign of Jeroboam son of Nebat, Abijam became king of Judah..."
 weight: 15
 ---
 

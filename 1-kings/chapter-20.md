@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 20 BSB | Read the Bible Online"
+title: "1 Kings 20"
 linkTitle: "20"
-description: >
-  Read 1 Kings 20 Online | Now Ben-hadad king of Aram assembled his entire army. Accompanied by thirty-two kings with their horses and chariots, he marched up, besieged Samaria, and waged war against it...
+description: "1 Kings 20 (BSB): Now Ben-hadad king of Aram assembled his entire army. Accompanied by thirty-two kings with their horses and chariots, he marched up, besieged Samaria, and waged war against it..."
 weight: 20
 ---
 

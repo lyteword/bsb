@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 7 BSB | Read the Bible Online"
+title: "1 Kings 7"
 linkTitle: "7"
-description: >
-  Read 1 Kings 7 Online | Solomon, however, took thirteen years to complete the construction of his entire palace...
+description: "1 Kings 7 (BSB): Solomon, however, took thirteen years to complete the construction of his entire palace..."
 weight: 7
 ---
 

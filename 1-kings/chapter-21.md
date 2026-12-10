@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 21 BSB | Read the Bible Online"
+title: "1 Kings 21"
 linkTitle: "21"
-description: >
-  Read 1 Kings 21 Online | Some time after these events, Naboth the Jezreelite owned a vineyard in Jezreel next to the palace of Ahab king of Samaria...
+description: "1 Kings 21 (BSB): Some time after these events, Naboth the Jezreelite owned a vineyard in Jezreel next to the palace of Ahab king of Samaria..."
 weight: 21
 ---
 
