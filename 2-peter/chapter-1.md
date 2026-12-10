@@ -1,8 +1,7 @@
 ---
-title: "2 Peter 1 BSB | Read the Bible Online"
+title: "2 Peter 1"
 linkTitle: "1"
-description: >
-  Read 2 Peter 1 Online | Simon Peter, a servant and apostle of Jesus Christ, To those who through the righteousness of our God and Savior Jesus Christ have received a faith as precious as ours...
+description: "2 Peter 1 (BSB): Simon Peter, a servant and apostle of Jesus Christ, To those who through the righteousness of our God and Savior Jesus Christ have received a faith as precious as ours..."
 weight: 1
 ---
 
