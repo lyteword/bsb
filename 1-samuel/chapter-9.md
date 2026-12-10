@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 9 BSB | Read the Bible Online"
+title: "1 Samuel 9"
 linkTitle: "9"
-description: >
-  Read 1 Samuel 9 Online | Now there was a Benjamite, a powerful man, whose name was Kish son of Abiel, the son of Zeror, the son of Becorath, the son of Aphiah of Benjamin...
+description: "1 Samuel 9 (BSB): Now there was a Benjamite, a powerful man, whose name was Kish son of Abiel, the son of Zeror, the son of Becorath, the son of Aphiah of Benjamin..."
 weight: 9
 ---
 

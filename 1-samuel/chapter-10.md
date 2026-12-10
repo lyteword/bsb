@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 10 BSB | Read the Bible Online"
+title: "1 Samuel 10"
 linkTitle: "10"
-description: >
-  Read 1 Samuel 10 Online | Then Samuel took a flask of oil, poured it on Saul’s head, kissed him, and said, “Has not the LORD anointed you ruler over His inheritance?[^992...
+description: "1 Samuel 10 (BSB): Then Samuel took a flask of oil, poured it on Saul’s head, kissed him, and said, “Has not the LORD anointed you ruler over His inheritance?..."
 weight: 10
 ---
 

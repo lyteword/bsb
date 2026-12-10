@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 8 BSB | Read the Bible Online"
+title: "1 Samuel 8"
 linkTitle: "8"
-description: >
-  Read 1 Samuel 8 Online | When Samuel grew old, he appointed his sons as judges over Israel...
+description: "1 Samuel 8 (BSB): When Samuel grew old, he appointed his sons as judges over Israel..."
 weight: 8
 ---
 

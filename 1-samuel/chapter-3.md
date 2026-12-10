@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 3 BSB | Read the Bible Online"
+title: "1 Samuel 3"
 linkTitle: "3"
-description: >
-  Read 1 Samuel 3 Online | And the boy Samuel ministered to the LORD before Eli. Now in those days the word of the LORD was rare, and visions were scarce...
+description: "1 Samuel 3 (BSB): And the boy Samuel ministered to the LORD before Eli. Now in those days the word of the LORD was rare, and visions were scarce..."
 weight: 3
 ---
 

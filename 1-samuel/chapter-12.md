@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 12 BSB | Read the Bible Online"
+title: "1 Samuel 12"
 linkTitle: "12"
-description: >
-  Read 1 Samuel 12 Online | Then Samuel said to all Israel, “I have listened to your voice in all that you have said to me, and I have set over you a king...
+description: "1 Samuel 12 (BSB): Then Samuel said to all Israel, “I have listened to your voice in all that you have said to me, and I have set over you a king..."
 weight: 12
 ---
 
