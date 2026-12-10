@@ -1,8 +1,7 @@
 ---
-title: "Daniel 9 BSB | Read the Bible Online"
+title: "Daniel 9"
 linkTitle: "9"
-description: >
-  Read Daniel 9 Online | In the first year of Darius son of Xerxes, a Mede by descent, who was made ruler over the kingdom of the Chaldeans ...
+description: "Daniel 9 (BSB): In the first year of Darius son of Xerxes, a Mede by descent, who was made ruler over the kingdom of the Chaldeans ..."
 weight: 9
 ---
 

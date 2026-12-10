@@ -1,8 +1,7 @@
 ---
-title: "Daniel 8 BSB | Read the Bible Online"
+title: "Daniel 8"
 linkTitle: "8"
-description: >
-  Read Daniel 8 Online | In the third year of the reign of King Belshazzar, a vision appeared to me, Daniel, subsequent to the one that had appeared to me earlier...
+description: "Daniel 8 (BSB): In the third year of the reign of King Belshazzar, a vision appeared to me, Daniel, subsequent to the one that had appeared to me earlier..."
 weight: 8
 ---
 
