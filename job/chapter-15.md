@@ -1,8 +1,7 @@
 ---
-title: "Job 15 BSB | Read the Bible Online"
+title: "Job 15"
 linkTitle: "15"
-description: >
-  Read Job 15 Online | Then Eliphaz the Temanite replied...
+description: "Job 15 (BSB): Then Eliphaz the Temanite replied..."
 weight: 15
 ---
 

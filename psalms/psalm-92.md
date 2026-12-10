@@ -1,8 +1,7 @@
 ---
-title: "Psalm 92 BSB | Read the Bible Online"
+title: "Psalm 92"
 linkTitle: "92"
-description: >
-  Read Psalm 92 Online | It is good to praise the LORD, and to sing praises to Your name, O Most High...
+description: "Psalm 92 (BSB): It is good to praise the LORD, and to sing praises to Your name, O Most High..."
 weight: 92
 ---
 

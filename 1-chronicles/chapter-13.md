@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 13 BSB | Read the Bible Online"
+title: "1 Chronicles 13"
 linkTitle: "13"
-description: >
-  Read 1 Chronicles 13 Online | Then David conferred with all his leaders, the commanders of thousands and of hundreds...
+description: "1 Chronicles 13 (BSB): Then David conferred with all his leaders, the commanders of thousands and of hundreds..."
 weight: 13
 ---
 

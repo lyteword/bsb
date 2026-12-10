@@ -1,8 +1,7 @@
 ---
-title: "Exodus 27 BSB | Read the Bible Online"
+title: "Exodus 27"
 linkTitle: "27"
-description: >
-  Read Exodus 27 Online | “You are to build an altar of acacia wood. The altar must be square, five cubits long, five cubits wide, and three cubits high.[^366...
+description: "Exodus 27 (BSB): “You are to build an altar of acacia wood. The altar must be square, five cubits long, five cubits wide, and three cubits high..."
 weight: 27
 ---
 

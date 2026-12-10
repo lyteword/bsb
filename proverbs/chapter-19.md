@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 19 BSB | Read the Bible Online"
+title: "Proverbs 19"
 linkTitle: "19"
-description: >
-  Read Proverbs 19 Online | Better a poor man who walks with integrity than a fool whose lips are perverse...
+description: "Proverbs 19 (BSB): Better a poor man who walks with integrity than a fool whose lips are perverse..."
 weight: 19
 ---
 

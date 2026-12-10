@@ -1,8 +1,7 @@
 ---
-title: "Exodus 26 BSB | Read the Bible Online"
+title: "Exodus 26"
 linkTitle: "26"
-description: >
-  Read Exodus 26 Online | “You are to construct the tabernacle itself with ten curtains of finely spun linen, each with blue, purple, and scarlet yarn, and cherubim skillfully worked into them...
+description: "Exodus 26 (BSB): “You are to construct the tabernacle itself with ten curtains of finely spun linen, each with blue, purple, and scarlet yarn, and cherubim skillfully worked into them..."
 weight: 26
 ---
 

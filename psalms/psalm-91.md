@@ -1,8 +1,7 @@
 ---
-title: "Psalm 91 BSB | Read the Bible Online"
+title: "Psalm 91"
 linkTitle: "91"
-description: >
-  Read Psalm 91 Online | He who dwells in the shelter of the Most High will abide in the shadow of the Almighty.[^2340...
+description: "Psalm 91 (BSB): He who dwells in the shelter of the Most High will abide in the shadow of the Almighty..."
 weight: 91
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 29 BSB | Read the Bible Online"
+title: "Ezekiel 29"
 linkTitle: "29"
-description: >
-  Read Ezekiel 29 Online | In the tenth year, on the twelfth day of the tenth month, the word of the LORD came to me, saying...
+description: "Ezekiel 29 (BSB): In the tenth year, on the twelfth day of the tenth month, the word of the LORD came to me, saying..."
 weight: 29
 ---
 

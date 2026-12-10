@@ -1,8 +1,7 @@
 ---
-title: "Job 3 BSB | Read the Bible Online"
+title: "Job 3"
 linkTitle: "3"
-description: >
-  Read Job 3 Online | After this, Job opened his mouth and cursed the day of his birth...
+description: "Job 3 (BSB): After this, Job opened his mouth and cursed the day of his birth..."
 weight: 3
 ---
 

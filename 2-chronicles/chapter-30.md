@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 30 BSB | Read the Bible Online"
+title: "2 Chronicles 30"
 linkTitle: "30"
-description: >
-  Read 2 Chronicles 30 Online | Then Hezekiah sent word throughout all Israel and Judah, and he also wrote letters to Ephraim and Manasseh inviting them to come to the house of the LORD in Jerusalem to keep the Passover of the LORD, the God of Israel...
+description: "2 Chronicles 30 (BSB): Then Hezekiah sent word throughout all Israel and Judah, and he also wrote letters to Ephraim and Manasseh inviting them to come to the house of the LORD in Jerusalem to keep the Passover of the LORD, the God of Israel..."
 weight: 30
 ---
 

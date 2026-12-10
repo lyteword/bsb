@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 24 BSB | Read the Bible Online"
+title: "Leviticus 24"
 linkTitle: "24"
-description: >
-  Read Leviticus 24 Online | Then the LORD said to Moses...
+description: "Leviticus 24 (BSB): Then the LORD said to Moses..."
 weight: 24
 ---
 

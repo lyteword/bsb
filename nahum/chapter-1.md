@@ -1,8 +1,7 @@
 ---
-title: "Nahum 1 BSB | Read the Bible Online"
+title: "Nahum 1"
 linkTitle: "1"
-description: >
-  Read Nahum 1 Online | This is the burden against Nineveh, the book of the vision of Nahum the Elkoshite...
+description: "Nahum 1 (BSB): This is the burden against Nineveh, the book of the vision of Nahum the Elkoshite..."
 weight: 1
 ---
 

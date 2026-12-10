@@ -1,8 +1,7 @@
 ---
-title: "James 1 BSB | Read the Bible Online"
+title: "James 1"
 linkTitle: "1"
-description: >
-  Read James 1 Online | James, a servant of God and of the Lord Jesus Christ, To the twelve tribes of the Dispersion: Greetings...
+description: "James 1 (BSB): James, a servant of God and of the Lord Jesus Christ, To the twelve tribes of the Dispersion: Greetings..."
 weight: 1
 ---
 

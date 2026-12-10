@@ -1,8 +1,7 @@
 ---
-title: "Psalm 61 BSB | Read the Bible Online"
+title: "Psalm 61"
 linkTitle: "61"
-description: >
-  Read Psalm 61 Online | Hear my cry, O God; attend to my prayer...
+description: "Psalm 61 (BSB): Hear my cry, O God; attend to my prayer..."
 weight: 61
 ---
 

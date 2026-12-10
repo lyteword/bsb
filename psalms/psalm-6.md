@@ -1,8 +1,7 @@
 ---
-title: "Psalm 6 BSB | Read the Bible Online"
+title: "Psalm 6"
 linkTitle: "6"
-description: >
-  Read Psalm 6 Online | O LORD, do not rebuke me in Your anger or discipline me in Your wrath...
+description: "Psalm 6 (BSB): O LORD, do not rebuke me in Your anger or discipline me in Your wrath..."
 weight: 6
 ---
 

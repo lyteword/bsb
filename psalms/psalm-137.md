@@ -1,8 +1,7 @@
 ---
-title: "Psalm 137 BSB | Read the Bible Online"
+title: "Psalm 137"
 linkTitle: "137"
-description: >
-  Read Psalm 137 Online | By the rivers of Babylon we sat and wept when we remembered Zion...
+description: "Psalm 137 (BSB): By the rivers of Babylon we sat and wept when we remembered Zion..."
 weight: 137
 ---
 

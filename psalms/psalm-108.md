@@ -1,8 +1,7 @@
 ---
-title: "Psalm 108 BSB | Read the Bible Online"
+title: "Psalm 108"
 linkTitle: "108"
-description: >
-  Read Psalm 108 Online | My heart is steadfast, O God; I will sing and make music with all my being.[^2373...
+description: "Psalm 108 (BSB): My heart is steadfast, O God; I will sing and make music with all my being..."
 weight: 108
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Genesis 13 BSB | Read the Bible Online"
+title: "Genesis 13"
 linkTitle: "13"
-description: >
-  Read Genesis 13 Online | So Abram went up out of Egypt into the Negev—he and his wife and all his possessions—and Lot was with him...
+description: "Genesis 13 (BSB): So Abram went up out of Egypt into the Negev—he and his wife and all his possessions—and Lot was with him..."
 weight: 13
 ---
 

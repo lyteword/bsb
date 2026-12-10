@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 14 BSB | Read the Bible Online"
+title: "Jeremiah 14"
 linkTitle: "14"
-description: >
-  Read Jeremiah 14 Online | This is the word of the LORD that came to Jeremiah concerning the drought...
+description: "Jeremiah 14 (BSB): This is the word of the LORD that came to Jeremiah concerning the drought..."
 weight: 14
 ---
 

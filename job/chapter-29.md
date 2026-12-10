@@ -1,8 +1,7 @@
 ---
-title: "Job 29 BSB | Read the Bible Online"
+title: "Job 29"
 linkTitle: "29"
-description: >
-  Read Job 29 Online | And Job continued his discourse...
+description: "Job 29 (BSB): And Job continued his discourse..."
 weight: 29
 ---
 

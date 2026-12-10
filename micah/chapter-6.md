@@ -1,8 +1,7 @@
 ---
-title: "Micah 6 BSB | Read the Bible Online"
+title: "Micah 6"
 linkTitle: "6"
-description: >
-  Read Micah 6 Online | Hear now what the LORD says: “Arise, plead your case before the mountains, and let the hills hear your voice...
+description: "Micah 6 (BSB): Hear now what the LORD says: “Arise, plead your case before the mountains, and let the hills hear your voice..."
 weight: 6
 ---
 

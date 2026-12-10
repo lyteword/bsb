@@ -1,8 +1,7 @@
 ---
-title: "Psalm 19 BSB | Read the Bible Online"
+title: "Psalm 19"
 linkTitle: "19"
-description: >
-  Read Psalm 19 Online | The heavens declare the glory of God; the skies proclaim the work of His hands...
+description: "Psalm 19 (BSB): The heavens declare the glory of God; the skies proclaim the work of His hands..."
 weight: 19
 ---
 

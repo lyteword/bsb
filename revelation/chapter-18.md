@@ -1,8 +1,7 @@
 ---
-title: "Revelation 18 BSB | Read the Bible Online"
+title: "Revelation 18"
 linkTitle: "18"
-description: >
-  Read Revelation 18 Online | After this I saw another angel descending from heaven with great authority, and the earth was illuminated by his glory...
+description: "Revelation 18 (BSB): After this I saw another angel descending from heaven with great authority, and the earth was illuminated by his glory..."
 weight: 18
 ---
 

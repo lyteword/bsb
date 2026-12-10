@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 1 BSB | Read the Bible Online"
+title: "2 Kings 1"
 linkTitle: "1"
-description: >
-  Read 2 Kings 1 Online | After the death of Ahab, Moab rebelled against Israel...
+description: "2 Kings 1 (BSB): After the death of Ahab, Moab rebelled against Israel..."
 weight: 1
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Luke 2 BSB | Read the Bible Online"
+title: "Luke 2"
 linkTitle: "2"
-description: >
-  Read Luke 2 Online | Now in those days a decree went out from Caesar Augustus that a census should be taken of the whole empire.[^3873...
+description: "Luke 2 (BSB): Now in those days a decree went out from Caesar Augustus that a census should be taken of the whole empire..."
 weight: 2
 ---
 

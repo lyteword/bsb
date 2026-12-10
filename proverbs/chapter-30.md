@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 30 BSB | Read the Bible Online"
+title: "Proverbs 30"
 linkTitle: "30"
-description: >
-  Read Proverbs 30 Online | These are the words of Agur son of Jakeh—the burden that this man declared to Ithiel: “I am weary, O God, and worn out.[^2518...
+description: "Proverbs 30 (BSB): These are the words of Agur son of Jakeh—the burden that this man declared to Ithiel: “I am weary, O God, and worn out..."
 weight: 30
 ---
 

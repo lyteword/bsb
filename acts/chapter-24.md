@@ -1,8 +1,7 @@
 ---
-title: "Acts 24 BSB | Read the Bible Online"
+title: "Acts 24"
 linkTitle: "24"
-description: >
-  Read Acts 24 Online | Five days later the high priest Ananias came down with some elders and a lawyer named Tertullus, who presented to the governor their case against Paul...
+description: "Acts 24 (BSB): Five days later the high priest Ananias came down with some elders and a lawyer named Tertullus, who presented to the governor their case against Paul..."
 weight: 24
 ---
 

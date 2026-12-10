@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 5 BSB | Read the Bible Online"
+title: "1 Kings 5"
 linkTitle: "5"
-description: >
-  Read 1 Kings 5 Online | Now when Hiram king of Tyre heard that Solomon had been anointed king in his father’s place, he sent envoys to Solomon; for Hiram had always been a friend of David...
+description: "1 Kings 5 (BSB): Now when Hiram king of Tyre heard that Solomon had been anointed king in his father’s place, he sent envoys to Solomon; for Hiram had always been a friend of David..."
 weight: 5
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 3 BSB | Read the Bible Online"
+title: "Ecclesiastes 3"
 linkTitle: "3"
-description: >
-  Read Ecclesiastes 3 Online | To everything there is a season, and a time for every purpose under heaven...
+description: "Ecclesiastes 3 (BSB): To everything there is a season, and a time for every purpose under heaven..."
 weight: 3
 ---
 

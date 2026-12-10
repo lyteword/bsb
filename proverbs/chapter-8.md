@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 8 BSB | Read the Bible Online"
+title: "Proverbs 8"
 linkTitle: "8"
-description: >
-  Read Proverbs 8 Online | Does not wisdom call out, and understanding raise her voice...
+description: "Proverbs 8 (BSB): Does not wisdom call out, and understanding raise her voice..."
 weight: 8
 ---
 

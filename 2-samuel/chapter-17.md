@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 17 BSB | Read the Bible Online"
+title: "2 Samuel 17"
 linkTitle: "17"
-description: >
-  Read 2 Samuel 17 Online | Furthermore, Ahithophel said to Absalom, “Let me choose twelve thousand men and set out tonight in pursuit of David...
+description: "2 Samuel 17 (BSB): Furthermore, Ahithophel said to Absalom, “Let me choose twelve thousand men and set out tonight in pursuit of David..."
 weight: 17
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Genesis 23 BSB | Read the Bible Online"
+title: "Genesis 23"
 linkTitle: "23"
-description: >
-  Read Genesis 23 Online | Now Sarah lived to be 127 years old...
+description: "Genesis 23 (BSB): Now Sarah lived to be 127 years old..."
 weight: 23
 ---
 

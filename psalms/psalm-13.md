@@ -1,8 +1,7 @@
 ---
-title: "Psalm 13 BSB | Read the Bible Online"
+title: "Psalm 13"
 linkTitle: "13"
-description: >
-  Read Psalm 13 Online | How long, O LORD? Will You forget me forever? How long will You hide Your face from me...
+description: "Psalm 13 (BSB): How long, O LORD? Will You forget me forever? How long will You hide Your face from me..."
 weight: 13
 ---
 

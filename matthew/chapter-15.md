@@ -1,8 +1,7 @@
 ---
-title: "Matthew 15 BSB | Read the Bible Online"
+title: "Matthew 15"
 linkTitle: "15"
-description: >
-  Read Matthew 15 Online | Then some Pharisees and scribes came to Jesus from Jerusalem and asked...
+description: "Matthew 15 (BSB): Then some Pharisees and scribes came to Jesus from Jerusalem and asked..."
 weight: 15
 ---
 

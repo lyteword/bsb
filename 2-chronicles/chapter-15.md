@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 15 BSB | Read the Bible Online"
+title: "2 Chronicles 15"
 linkTitle: "15"
-description: >
-  Read 2 Chronicles 15 Online | Now the Spirit of God came upon Azariah son of Oded...
+description: "2 Chronicles 15 (BSB): Now the Spirit of God came upon Azariah son of Oded..."
 weight: 15
 ---
 

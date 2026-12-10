@@ -1,8 +1,7 @@
 ---
-title: "Acts 12 BSB | Read the Bible Online"
+title: "Acts 12"
 linkTitle: "12"
-description: >
-  Read Acts 12 Online | About that time, King Herod reached out to harm some who belonged to the church...
+description: "Acts 12 (BSB): About that time, King Herod reached out to harm some who belonged to the church..."
 weight: 12
 ---
 

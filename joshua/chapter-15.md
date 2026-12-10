@@ -1,8 +1,7 @@
 ---
-title: "Joshua 15 BSB | Read the Bible Online"
+title: "Joshua 15"
 linkTitle: "15"
-description: >
-  Read Joshua 15 Online | Now the allotment for the clans of the tribe of Judah extended to the border of Edom, to the Wilderness of Zin at the extreme southern boundary...
+description: "Joshua 15 (BSB): Now the allotment for the clans of the tribe of Judah extended to the border of Edom, to the Wilderness of Zin at the extreme southern boundary..."
 weight: 15
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 23 BSB | Read the Bible Online"
+title: "2 Kings 23"
 linkTitle: "23"
-description: >
-  Read 2 Kings 23 Online | Then the king summoned all the elders of Judah and Jerusalem...
+description: "2 Kings 23 (BSB): Then the king summoned all the elders of Judah and Jerusalem..."
 weight: 23
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 11 BSB | Read the Bible Online"
+title: "Proverbs 11"
 linkTitle: "11"
-description: >
-  Read Proverbs 11 Online | Dishonest scales are an abomination to the LORD, but an accurate weight is His delight...
+description: "Proverbs 11 (BSB): Dishonest scales are an abomination to the LORD, but an accurate weight is His delight..."
 weight: 11
 ---
 

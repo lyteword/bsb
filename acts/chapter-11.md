@@ -1,8 +1,7 @@
 ---
-title: "Acts 11 BSB | Read the Bible Online"
+title: "Acts 11"
 linkTitle: "11"
-description: >
-  Read Acts 11 Online | The apostles and brothers throughout Judea soon heard that the Gentiles also had received the word of God...
+description: "Acts 11 (BSB): The apostles and brothers throughout Judea soon heard that the Gentiles also had received the word of God..."
 weight: 11
 ---
 

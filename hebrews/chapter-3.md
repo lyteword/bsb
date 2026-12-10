@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 3 BSB | Read the Bible Online"
+title: "Hebrews 3"
 linkTitle: "3"
-description: >
-  Read Hebrews 3 Online | Therefore, holy brothers, who share in the heavenly calling, set your focus on Jesus, the apostle and high priest whom we confess...
+description: "Hebrews 3 (BSB): Therefore, holy brothers, who share in the heavenly calling, set your focus on Jesus, the apostle and high priest whom we confess..."
 weight: 3
 ---
 

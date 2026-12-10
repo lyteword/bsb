@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 19 BSB | Read the Bible Online"
+title: "Isaiah 19"
 linkTitle: "19"
-description: >
-  Read Isaiah 19 Online | This is the burden against Egypt: Behold, the LORD rides on a swift cloud; He is coming to Egypt. The idols of Egypt will tremble before Him, and the hearts of the Egyptians will melt within them...
+description: "Isaiah 19 (BSB): This is the burden against Egypt: Behold, the LORD rides on a swift cloud; He is coming to Egypt. The idols of Egypt will tremble before Him, and the hearts of the Egyptians will melt within them..."
 weight: 19
 ---
 

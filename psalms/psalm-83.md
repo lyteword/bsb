@@ -1,8 +1,7 @@
 ---
-title: "Psalm 83 BSB | Read the Bible Online"
+title: "Psalm 83"
 linkTitle: "83"
-description: >
-  Read Psalm 83 Online | O God, be not silent; be not speechless; be not still, O God...
+description: "Psalm 83 (BSB): O God, be not silent; be not speechless; be not still, O God..."
 weight: 83
 ---
 

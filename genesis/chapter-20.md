@@ -1,8 +1,7 @@
 ---
-title: "Genesis 20 BSB | Read the Bible Online"
+title: "Genesis 20"
 linkTitle: "20"
-description: >
-  Read Genesis 20 Online | Now Abraham journeyed from there to the region of the Negev and settled between Kadesh and Shur. While he was staying in Gerar...
+description: "Genesis 20 (BSB): Now Abraham journeyed from there to the region of the Negev and settled between Kadesh and Shur. While he was staying in Gerar..."
 weight: 20
 ---
 

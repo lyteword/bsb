@@ -1,8 +1,7 @@
 ---
-title: "Acts 4 BSB | Read the Bible Online"
+title: "Acts 4"
 linkTitle: "4"
-description: >
-  Read Acts 4 Online | While Peter and John were speaking to the people, the priests and the captain of the temple guard and the Sadducees came up to them...
+description: "Acts 4 (BSB): While Peter and John were speaking to the people, the priests and the captain of the temple guard and the Sadducees came up to them..."
 weight: 4
 ---
 

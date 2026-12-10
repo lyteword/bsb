@@ -1,8 +1,7 @@
 ---
-title: "Psalm 141 BSB | Read the Bible Online"
+title: "Psalm 141"
 linkTitle: "141"
-description: >
-  Read Psalm 141 Online | I call upon You, O LORD; come quickly to me. Hear my voice when I call to You...
+description: "Psalm 141 (BSB): I call upon You, O LORD; come quickly to me. Hear my voice when I call to You..."
 weight: 141
 ---
 

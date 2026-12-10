@@ -1,8 +1,7 @@
 ---
-title: "Hosea 13 BSB | Read the Bible Online"
+title: "Hosea 13"
 linkTitle: "13"
-description: >
-  Read Hosea 13 Online | When Ephraim spoke, there was trembling; he was exalted in Israel. But he incurred guilt through Baal, and he died...
+description: "Hosea 13 (BSB): When Ephraim spoke, there was trembling; he was exalted in Israel. But he incurred guilt through Baal, and he died..."
 weight: 13
 ---
 

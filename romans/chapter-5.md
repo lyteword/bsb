@@ -1,8 +1,7 @@
 ---
-title: "Romans 5 BSB | Read the Bible Online"
+title: "Romans 5"
 linkTitle: "5"
-description: >
-  Read Romans 5 Online | Therefore, since we have been justified through faith, we have peace with God through our Lord Jesus Christ...
+description: "Romans 5 (BSB): Therefore, since we have been justified through faith, we have peace with God through our Lord Jesus Christ..."
 weight: 5
 ---
 

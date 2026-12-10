@@ -1,8 +1,7 @@
 ---
-title: "Psalm 84 BSB | Read the Bible Online"
+title: "Psalm 84"
 linkTitle: "84"
-description: >
-  Read Psalm 84 Online | How lovely is Your dwelling place, O LORD of Hosts...
+description: "Psalm 84 (BSB): How lovely is Your dwelling place, O LORD of Hosts..."
 weight: 84
 ---
 

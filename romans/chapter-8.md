@@ -1,8 +1,7 @@
 ---
-title: "Romans 8 BSB | Read the Bible Online"
+title: "Romans 8"
 linkTitle: "8"
-description: >
-  Read Romans 8 Online | Therefore, there is now no condemnation for those who are in Christ Jesus.[^4311...
+description: "Romans 8 (BSB): Therefore, there is now no condemnation for those who are in Christ Jesus..."
 weight: 8
 ---
 

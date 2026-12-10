@@ -1,8 +1,7 @@
 ---
-title: "Exodus 19 BSB | Read the Bible Online"
+title: "Exodus 19"
 linkTitle: "19"
-description: >
-  Read Exodus 19 Online | In the third month, on the same day of the month that the Israelites had left the land of Egypt, they came to the Wilderness of Sinai...
+description: "Exodus 19 (BSB): In the third month, on the same day of the month that the Israelites had left the land of Egypt, they came to the Wilderness of Sinai..."
 weight: 19
 ---
 

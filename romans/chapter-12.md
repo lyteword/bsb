@@ -1,8 +1,7 @@
 ---
-title: "Romans 12 BSB | Read the Bible Online"
+title: "Romans 12"
 linkTitle: "12"
-description: >
-  Read Romans 12 Online | Therefore I urge you, brothers, on account of God’s mercy, to offer your bodies as living sacrifices, holy and pleasing to God, which is your spiritual service of worship.[^4355...
+description: "Romans 12 (BSB): Therefore I urge you, brothers, on account of God’s mercy, to offer your bodies as living sacrifices, holy and pleasing to God, which is your spiritual service of worship..."
 weight: 12
 ---
 

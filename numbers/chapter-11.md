@@ -1,8 +1,7 @@
 ---
-title: "Numbers 11 BSB | Read the Bible Online"
+title: "Numbers 11"
 linkTitle: "11"
-description: >
-  Read Numbers 11 Online | Soon the people began to complain about their hardship in the hearing of the LORD, and when He heard them, His anger was kindled, and fire from the LORD blazed among them and consumed the outskirts of the camp...
+description: "Numbers 11 (BSB): Soon the people began to complain about their hardship in the hearing of the LORD, and when He heard them, His anger was kindled, and fire from the LORD blazed among them and consumed the outskirts of the camp..."
 weight: 11
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 34 BSB | Read the Bible Online"
+title: "2 Chronicles 34"
 linkTitle: "34"
-description: >
-  Read 2 Chronicles 34 Online | Josiah was eight years old when he became king, and he reigned in Jerusalem thirty-one years...
+description: "2 Chronicles 34 (BSB): Josiah was eight years old when he became king, and he reigned in Jerusalem thirty-one years..."
 weight: 34
 ---
 

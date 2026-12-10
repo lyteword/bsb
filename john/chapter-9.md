@@ -1,8 +1,7 @@
 ---
-title: "John 9 BSB | Read the Bible Online"
+title: "John 9"
 linkTitle: "9"
-description: >
-  Read John 9 Online | Now as Jesus was passing by, He saw a man blind from birth...
+description: "John 9 (BSB): Now as Jesus was passing by, He saw a man blind from birth..."
 weight: 9
 ---
 

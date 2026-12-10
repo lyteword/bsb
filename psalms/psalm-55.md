@@ -1,8 +1,7 @@
 ---
-title: "Psalm 55 BSB | Read the Bible Online"
+title: "Psalm 55"
 linkTitle: "55"
-description: >
-  Read Psalm 55 Online | Listen to my prayer, O God, and do not ignore my plea...
+description: "Psalm 55 (BSB): Listen to my prayer, O God, and do not ignore my plea..."
 weight: 55
 ---
 

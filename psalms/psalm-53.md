@@ -1,8 +1,7 @@
 ---
-title: "Psalm 53 BSB | Read the Bible Online"
+title: "Psalm 53"
 linkTitle: "53"
-description: >
-  Read Psalm 53 Online | The fool says in his heart, “There is no God.” They are corrupt; their ways are vile. There is no one who does good...
+description: "Psalm 53 (BSB): The fool says in his heart, “There is no God.” They are corrupt; their ways are vile. There is no one who does good..."
 weight: 53
 ---
 

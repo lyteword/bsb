@@ -1,8 +1,7 @@
 ---
-title: "Psalm 123 BSB | Read the Bible Online"
+title: "Psalm 123"
 linkTitle: "123"
-description: >
-  Read Psalm 123 Online | I lift up my eyes to You, the One enthroned in heaven...
+description: "Psalm 123 (BSB): I lift up my eyes to You, the One enthroned in heaven..."
 weight: 123
 ---
 

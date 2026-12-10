@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 11 BSB | Read the Bible Online"
+title: "Deuteronomy 11"
 linkTitle: "11"
-description: >
-  Read Deuteronomy 11 Online | You shall therefore love the LORD your God and always keep His charge, His statutes, His ordinances, and His commandments...
+description: "Deuteronomy 11 (BSB): You shall therefore love the LORD your God and always keep His charge, His statutes, His ordinances, and His commandments..."
 weight: 11
 ---
 

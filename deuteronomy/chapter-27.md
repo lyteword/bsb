@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 27 BSB | Read the Bible Online"
+title: "Deuteronomy 27"
 linkTitle: "27"
-description: >
-  Read Deuteronomy 27 Online | Then Moses and the elders of Israel commanded the people: “Keep all the commandments I am giving you today...
+description: "Deuteronomy 27 (BSB): Then Moses and the elders of Israel commanded the people: “Keep all the commandments I am giving you today..."
 weight: 27
 ---
 

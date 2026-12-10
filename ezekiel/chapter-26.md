@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 26 BSB | Read the Bible Online"
+title: "Ezekiel 26"
 linkTitle: "26"
-description: >
-  Read Ezekiel 26 Online | In the eleventh month of the twelfth year, on the first day of the month, the word of the LORD came to me, saying...
+description: "Ezekiel 26 (BSB): In the eleventh month of the twelfth year, on the first day of the month, the word of the LORD came to me, saying..."
 weight: 26
 ---
 

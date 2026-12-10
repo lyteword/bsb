@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 3 BSB | Read the Bible Online"
+title: "1 Corinthians 3"
 linkTitle: "3"
-description: >
-  Read 1 Corinthians 3 Online | Brothers, I could not address you as spiritual, but as worldly—as infants in Christ...
+description: "1 Corinthians 3 (BSB): Brothers, I could not address you as spiritual, but as worldly—as infants in Christ..."
 weight: 3
 ---
 

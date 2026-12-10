@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 32 BSB | Read the Bible Online"
+title: "Isaiah 32"
 linkTitle: "32"
-description: >
-  Read Isaiah 32 Online | Behold, a king will reign in righteousness, and princes will rule with justice...
+description: "Isaiah 32 (BSB): Behold, a king will reign in righteousness, and princes will rule with justice..."
 weight: 32
 ---
 

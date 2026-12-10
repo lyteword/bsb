@@ -1,8 +1,7 @@
 ---
-title: "Psalm 90 BSB | Read the Bible Online"
+title: "Psalm 90"
 linkTitle: "90"
-description: >
-  Read Psalm 90 Online | Lord, You have been our dwelling place through all generations...
+description: "Psalm 90 (BSB): Lord, You have been our dwelling place through all generations..."
 weight: 90
 ---
 

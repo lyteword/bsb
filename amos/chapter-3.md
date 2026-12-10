@@ -1,8 +1,7 @@
 ---
-title: "Amos 3 BSB | Read the Bible Online"
+title: "Amos 3"
 linkTitle: "3"
-description: >
-  Read Amos 3 Online | Hear this word that the LORD has spoken against you, O children of Israel, against the whole family that I brought up out of the land of Egypt...
+description: "Amos 3 (BSB): Hear this word that the LORD has spoken against you, O children of Israel, against the whole family that I brought up out of the land of Egypt..."
 weight: 3
 ---
 

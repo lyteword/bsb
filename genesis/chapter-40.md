@@ -1,8 +1,7 @@
 ---
-title: "Genesis 40 BSB | Read the Bible Online"
+title: "Genesis 40"
 linkTitle: "40"
-description: >
-  Read Genesis 40 Online | Some time later, the king’s cupbearer and baker offended their master, the king of Egypt...
+description: "Genesis 40 (BSB): Some time later, the king’s cupbearer and baker offended their master, the king of Egypt..."
 weight: 40
 ---
 

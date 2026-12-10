@@ -1,8 +1,7 @@
 ---
-title: "Acts 27 BSB | Read the Bible Online"
+title: "Acts 27"
 linkTitle: "27"
-description: >
-  Read Acts 27 Online | When it was decided that we would sail for Italy, Paul and some other prisoners were handed over to a centurion named Julius, who belonged to the Imperial Regiment...
+description: "Acts 27 (BSB): When it was decided that we would sail for Italy, Paul and some other prisoners were handed over to a centurion named Julius, who belonged to the Imperial Regiment..."
 weight: 27
 ---
 

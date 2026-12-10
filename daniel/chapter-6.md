@@ -1,8 +1,7 @@
 ---
-title: "Daniel 6 BSB | Read the Bible Online"
+title: "Daniel 6"
 linkTitle: "6"
-description: >
-  Read Daniel 6 Online | Now it pleased Darius to appoint 120 satraps to rule throughout the kingdom...
+description: "Daniel 6 (BSB): Now it pleased Darius to appoint 120 satraps to rule throughout the kingdom..."
 weight: 6
 ---
 

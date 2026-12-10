@@ -1,8 +1,7 @@
 ---
-title: "Daniel 4 BSB | Read the Bible Online"
+title: "Daniel 4"
 linkTitle: "4"
-description: >
-  Read Daniel 4 Online | King Nebuchadnezzar, To the people of every nation and language who dwell in all the earth: May your prosperity be multiplied...
+description: "Daniel 4 (BSB): King Nebuchadnezzar, To the people of every nation and language who dwell in all the earth: May your prosperity be multiplied..."
 weight: 4
 ---
 

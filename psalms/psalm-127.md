@@ -1,8 +1,7 @@
 ---
-title: "Psalm 127 BSB | Read the Bible Online"
+title: "Psalm 127"
 linkTitle: "127"
-description: >
-  Read Psalm 127 Online | Unless the LORD builds the house, its builders labor in vain; unless the LORD protects the city, its watchmen stand guard in vain...
+description: "Psalm 127 (BSB): Unless the LORD builds the house, its builders labor in vain; unless the LORD protects the city, its watchmen stand guard in vain..."
 weight: 127
 ---
 

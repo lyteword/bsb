@@ -1,8 +1,7 @@
 ---
-title: "1 Timothy 2 BSB | Read the Bible Online"
+title: "1 Timothy 2"
 linkTitle: "2"
-description: >
-  Read 1 Timothy 2 Online | First of all, then, I urge that petitions, prayers, intercessions, and thanksgiving be offered for everyone...
+description: "1 Timothy 2 (BSB): First of all, then, I urge that petitions, prayers, intercessions, and thanksgiving be offered for everyone..."
 weight: 2
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 5 BSB | Read the Bible Online"
+title: "Psalm 5"
 linkTitle: "5"
-description: >
-  Read Psalm 5 Online | Give ear to my words, O LORD; consider my groaning...
+description: "Psalm 5 (BSB): Give ear to my words, O LORD; consider my groaning..."
 weight: 5
 ---
 

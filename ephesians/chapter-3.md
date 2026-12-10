@@ -1,8 +1,7 @@
 ---
-title: "Ephesians 3 BSB | Read the Bible Online"
+title: "Ephesians 3"
 linkTitle: "3"
-description: >
-  Read Ephesians 3 Online | For this reason I, Paul, the prisoner of Christ Jesus for the sake of you Gentiles...[^4502...
+description: "Ephesians 3 (BSB): For this reason I, Paul, the prisoner of Christ Jesus for the sake of you Gentiles..."
 weight: 3
 ---
 

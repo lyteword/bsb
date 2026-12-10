@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 60 BSB | Read the Bible Online"
+title: "Isaiah 60"
 linkTitle: "60"
-description: >
-  Read Isaiah 60 Online | Arise, shine, for your light has come, and the glory of the LORD rises upon you...
+description: "Isaiah 60 (BSB): Arise, shine, for your light has come, and the glory of the LORD rises upon you..."
 weight: 60
 ---
 

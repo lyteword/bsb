@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 21 BSB | Read the Bible Online"
+title: "2 Kings 21"
 linkTitle: "21"
-description: >
-  Read 2 Kings 21 Online | Manasseh was twelve years old when he became king, and he reigned in Jerusalem fifty-five years. His mother’s name was Hephzibah...
+description: "2 Kings 21 (BSB): Manasseh was twelve years old when he became king, and he reigned in Jerusalem fifty-five years. His mother’s name was Hephzibah..."
 weight: 21
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 15 BSB | Read the Bible Online"
+title: "Jeremiah 15"
 linkTitle: "15"
-description: >
-  Read Jeremiah 15 Online | Then the LORD said to me: “Even if Moses and Samuel should stand before Me, My heart would not go out to this people. Send them from My presence, and let them go...
+description: "Jeremiah 15 (BSB): Then the LORD said to me: “Even if Moses and Samuel should stand before Me, My heart would not go out to this people. Send them from My presence, and let them go..."
 weight: 15
 ---
 

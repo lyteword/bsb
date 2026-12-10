@@ -1,8 +1,7 @@
 ---
-title: "Zephaniah 3 BSB | Read the Bible Online"
+title: "Zephaniah 3"
 linkTitle: "3"
-description: >
-  Read Zephaniah 3 Online | Woe to the city of oppressors, rebellious and defiled...
+description: "Zephaniah 3 (BSB): Woe to the city of oppressors, rebellious and defiled..."
 weight: 3
 ---
 

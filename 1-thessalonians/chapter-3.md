@@ -1,8 +1,7 @@
 ---
-title: "1 Thessalonians 3 BSB | Read the Bible Online"
+title: "1 Thessalonians 3"
 linkTitle: "3"
-description: >
-  Read 1 Thessalonians 3 Online | So when we could bear it no longer, we were willing to be left on our own in Athens...
+description: "1 Thessalonians 3 (BSB): So when we could bear it no longer, we were willing to be left on our own in Athens..."
 weight: 3
 ---
 

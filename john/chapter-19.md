@@ -1,8 +1,7 @@
 ---
-title: "John 19 BSB | Read the Bible Online"
+title: "John 19"
 linkTitle: "19"
-description: >
-  Read John 19 Online | Then Pilate took Jesus and had Him flogged...
+description: "John 19 (BSB): Then Pilate took Jesus and had Him flogged..."
 weight: 19
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "James 5 BSB | Read the Bible Online"
+title: "James 5"
 linkTitle: "5"
-description: >
-  Read James 5 Online | Come now, you who are rich, weep and wail over the misery to come upon you...
+description: "James 5 (BSB): Come now, you who are rich, weep and wail over the misery to come upon you..."
 weight: 5
 ---
 

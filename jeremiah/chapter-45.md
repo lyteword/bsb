@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 45 BSB | Read the Bible Online"
+title: "Jeremiah 45"
 linkTitle: "45"
-description: >
-  Read Jeremiah 45 Online | This is the word that Jeremiah the prophet spoke to Baruch son of Neriah when he wrote these words on a scroll at the dictation of Jeremiah in the fourth year of Jehoiakim son of Josiah, king of Judah...
+description: "Jeremiah 45 (BSB): This is the word that Jeremiah the prophet spoke to Baruch son of Neriah when he wrote these words on a scroll at the dictation of Jeremiah in the fourth year of Jehoiakim son of Josiah, king of Judah..."
 weight: 45
 ---
 

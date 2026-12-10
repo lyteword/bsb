@@ -1,8 +1,7 @@
 ---
-title: "Psalm 46 BSB | Read the Bible Online"
+title: "Psalm 46"
 linkTitle: "46"
-description: >
-  Read Psalm 46 Online | God is our refuge and strength, an ever-present help in times of trouble...
+description: "Psalm 46 (BSB): God is our refuge and strength, an ever-present help in times of trouble..."
 weight: 46
 ---
 

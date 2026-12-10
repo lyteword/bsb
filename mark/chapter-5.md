@@ -1,8 +1,7 @@
 ---
-title: "Mark 5 BSB | Read the Bible Online"
+title: "Mark 5"
 linkTitle: "5"
-description: >
-  Read Mark 5 Online | On the other side of the sea, they arrived in the region of the Gerasenes.[^3761...
+description: "Mark 5 (BSB): On the other side of the sea, they arrived in the region of the Gerasenes..."
 weight: 5
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 38 BSB | Read the Bible Online"
+title: "Jeremiah 38"
 linkTitle: "38"
-description: >
-  Read Jeremiah 38 Online | Now Shephatiah son of Mattan, Gedaliah son of Pashhur, Jucal son of Shelemiah, and Pashhur son of Malchijah heard that Jeremiah had been telling all the people...
+description: "Jeremiah 38 (BSB): Now Shephatiah son of Mattan, Gedaliah son of Pashhur, Jucal son of Shelemiah, and Pashhur son of Malchijah heard that Jeremiah had been telling all the people..."
 weight: 38
 ---
 

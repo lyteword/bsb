@@ -1,8 +1,7 @@
 ---
-title: "Psalm 34 BSB | Read the Bible Online"
+title: "Psalm 34"
 linkTitle: "34"
-description: >
-  Read Psalm 34 Online | I will bless the LORD at all times; His praise will always be on my lips...
+description: "Psalm 34 (BSB): I will bless the LORD at all times; His praise will always be on my lips..."
 weight: 34
 ---
 

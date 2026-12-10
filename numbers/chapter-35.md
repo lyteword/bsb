@@ -1,8 +1,7 @@
 ---
-title: "Numbers 35 BSB | Read the Bible Online"
+title: "Numbers 35"
 linkTitle: "35"
-description: >
-  Read Numbers 35 Online | Again the LORD spoke to Moses on the plains of Moab by the Jordan across from Jericho...
+description: "Numbers 35 (BSB): Again the LORD spoke to Moses on the plains of Moab by the Jordan across from Jericho..."
 weight: 35
 ---
 

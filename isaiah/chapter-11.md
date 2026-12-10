@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 11 BSB | Read the Bible Online"
+title: "Isaiah 11"
 linkTitle: "11"
-description: >
-  Read Isaiah 11 Online | Then a shoot will spring up from the stump of Jesse, and a Branch from his roots will bear fruit...
+description: "Isaiah 11 (BSB): Then a shoot will spring up from the stump of Jesse, and a Branch from his roots will bear fruit..."
 weight: 11
 ---
 

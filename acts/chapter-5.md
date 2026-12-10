@@ -1,8 +1,7 @@
 ---
-title: "Acts 5 BSB | Read the Bible Online"
+title: "Acts 5"
 linkTitle: "5"
-description: >
-  Read Acts 5 Online | Now a man named Ananias, together with his wife Sapphira, also sold a piece of property...
+description: "Acts 5 (BSB): Now a man named Ananias, together with his wife Sapphira, also sold a piece of property..."
 weight: 5
 ---
 

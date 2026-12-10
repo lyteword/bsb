@@ -1,8 +1,7 @@
 ---
-title: "John 15 BSB | Read the Bible Online"
+title: "John 15"
 linkTitle: "15"
-description: >
-  Read John 15 Online | “I am the true vine, and My Father is the keeper of the vineyard...
+description: "John 15 (BSB): “I am the true vine, and My Father is the keeper of the vineyard..."
 weight: 15
 ---
 

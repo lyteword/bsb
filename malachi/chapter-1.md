@@ -1,8 +1,7 @@
 ---
-title: "Malachi 1 BSB | Read the Bible Online"
+title: "Malachi 1"
 linkTitle: "1"
-description: >
-  Read Malachi 1 Online | This is the burden of the word of the LORD to Israel through Malachi:[^3530...
+description: "Malachi 1 (BSB): This is the burden of the word of the LORD to Israel through Malachi:..."
 weight: 1
 ---
 

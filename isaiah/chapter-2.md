@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 2 BSB | Read the Bible Online"
+title: "Isaiah 2"
 linkTitle: "2"
-description: >
-  Read Isaiah 2 Online | This is the message that was revealed to Isaiah son of Amoz concerning Judah and Jerusalem...
+description: "Isaiah 2 (BSB): This is the message that was revealed to Isaiah son of Amoz concerning Judah and Jerusalem..."
 weight: 2
 ---
 

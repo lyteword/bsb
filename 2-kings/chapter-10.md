@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 10 BSB | Read the Bible Online"
+title: "2 Kings 10"
 linkTitle: "10"
-description: >
-  Read 2 Kings 10 Online | Now Ahab had seventy sons in Samaria. So Jehu wrote letters and sent them to Samaria to the officials of Jezreel, to the elders, and to the guardians of the sons of Ahab, saying...
+description: "2 Kings 10 (BSB): Now Ahab had seventy sons in Samaria. So Jehu wrote letters and sent them to Samaria to the officials of Jezreel, to the elders, and to the guardians of the sons of Ahab, saying..."
 weight: 10
 ---
 

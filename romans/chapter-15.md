@@ -1,8 +1,7 @@
 ---
-title: "Romans 15 BSB | Read the Bible Online"
+title: "Romans 15"
 linkTitle: "15"
-description: >
-  Read Romans 15 Online | We who are strong ought to bear with the shortcomings of the weak and not to please ourselves...
+description: "Romans 15 (BSB): We who are strong ought to bear with the shortcomings of the weak and not to please ourselves..."
 weight: 15
 ---
 

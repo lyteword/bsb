@@ -1,8 +1,7 @@
 ---
-title: "Job 35 BSB | Read the Bible Online"
+title: "Job 35"
 linkTitle: "35"
-description: >
-  Read Job 35 Online | And Elihu went on to say...
+description: "Job 35 (BSB): And Elihu went on to say..."
 weight: 35
 ---
 

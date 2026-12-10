@@ -1,8 +1,7 @@
 ---
-title: "Hosea 3 BSB | Read the Bible Online"
+title: "Hosea 3"
 linkTitle: "3"
-description: >
-  Read Hosea 3 Online | Then the LORD said to me, “Go show love to your wife again, though she is loved by another and is an adulteress. Love her as the LORD loves the Israelites, though they turn to other gods and love to offer raisin cakes to idols....
+description: "Hosea 3 (BSB): Then the LORD said to me, “Go show love to your wife again, though she is loved by another and is an adulteress. Love her as the LORD loves the Israelites, though they turn to other gods and love to offer raisin cakes to idols..."
 weight: 3
 ---
 

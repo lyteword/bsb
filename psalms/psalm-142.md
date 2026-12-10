@@ -1,8 +1,7 @@
 ---
-title: "Psalm 142 BSB | Read the Bible Online"
+title: "Psalm 142"
 linkTitle: "142"
-description: >
-  Read Psalm 142 Online | I cry aloud to the LORD; I lift my voice to the LORD for mercy...
+description: "Psalm 142 (BSB): I cry aloud to the LORD; I lift my voice to the LORD for mercy..."
 weight: 142
 ---
 

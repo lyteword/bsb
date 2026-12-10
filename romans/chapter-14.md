@@ -1,8 +1,7 @@
 ---
-title: "Romans 14 BSB | Read the Bible Online"
+title: "Romans 14"
 linkTitle: "14"
-description: >
-  Read Romans 14 Online | Accept him whose faith is weak, without passing judgment on his opinions.[^4361...
+description: "Romans 14 (BSB): Accept him whose faith is weak, without passing judgment on his opinions..."
 weight: 14
 ---
 

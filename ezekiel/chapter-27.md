@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 27 BSB | Read the Bible Online"
+title: "Ezekiel 27"
 linkTitle: "27"
-description: >
-  Read Ezekiel 27 Online | Then the word of the LORD came to me, saying...
+description: "Ezekiel 27 (BSB): Then the word of the LORD came to me, saying..."
 weight: 27
 ---
 

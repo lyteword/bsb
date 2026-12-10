@@ -1,8 +1,7 @@
 ---
-title: "Psalm 54 BSB | Read the Bible Online"
+title: "Psalm 54"
 linkTitle: "54"
-description: >
-  Read Psalm 54 Online | Save me, O God, by Your name, and vindicate me by Your might...
+description: "Psalm 54 (BSB): Save me, O God, by Your name, and vindicate me by Your might..."
 weight: 54
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 65 BSB | Read the Bible Online"
+title: "Psalm 65"
 linkTitle: "65"
-description: >
-  Read Psalm 65 Online | Praise awaits You, O God, in Zion; to You our vows will be fulfilled...
+description: "Psalm 65 (BSB): Praise awaits You, O God, in Zion; to You our vows will be fulfilled..."
 weight: 65
 ---
 

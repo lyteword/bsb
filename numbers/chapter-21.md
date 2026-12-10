@@ -1,8 +1,7 @@
 ---
-title: "Numbers 21 BSB | Read the Bible Online"
+title: "Numbers 21"
 linkTitle: "21"
-description: >
-  Read Numbers 21 Online | When the Canaanite king of Arad, who lived in the Negev, heard that Israel was coming along the road to Atharim, he attacked Israel and captured some prisoners...
+description: "Numbers 21 (BSB): When the Canaanite king of Arad, who lived in the Negev, heard that Israel was coming along the road to Atharim, he attacked Israel and captured some prisoners..."
 weight: 21
 ---
 

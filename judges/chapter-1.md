@@ -1,8 +1,7 @@
 ---
-title: "Judges 1 BSB | Read the Bible Online"
+title: "Judges 1"
 linkTitle: "1"
-description: >
-  Read Judges 1 Online | After the death of Joshua, the Israelites inquired of the LORD, “Who will be the first to go up and fight for us against the Canaanites?...
+description: "Judges 1 (BSB): After the death of Joshua, the Israelites inquired of the LORD, “Who will be the first to go up and fight for us against the Canaanites?..."
 weight: 1
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 39 BSB | Read the Bible Online"
+title: "Psalm 39"
 linkTitle: "39"
-description: >
-  Read Psalm 39 Online | I said, “I will watch my ways so that I will not sin with my tongue; I will guard my mouth with a muzzle as long as the wicked are present....
+description: "Psalm 39 (BSB): I said, “I will watch my ways so that I will not sin with my tongue; I will guard my mouth with a muzzle as long as the wicked are present..."
 weight: 39
 ---
 

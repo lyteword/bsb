@@ -1,8 +1,7 @@
 ---
-title: "Micah 2 BSB | Read the Bible Online"
+title: "Micah 2"
 linkTitle: "2"
-description: >
-  Read Micah 2 Online | Woe to those who devise iniquity and plot evil on their beds! At morning’s light they accomplish it because the power is in their hands...
+description: "Micah 2 (BSB): Woe to those who devise iniquity and plot evil on their beds! At morning’s light they accomplish it because the power is in their hands..."
 weight: 2
 ---
 

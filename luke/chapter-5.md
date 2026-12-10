@@ -1,8 +1,7 @@
 ---
-title: "Luke 5 BSB | Read the Bible Online"
+title: "Luke 5"
 linkTitle: "5"
-description: >
-  Read Luke 5 Online | On one occasion, while Jesus was standing by the Lake of Gennesaret with the crowd pressing in on Him to hear the word of God...
+description: "Luke 5 (BSB): On one occasion, while Jesus was standing by the Lake of Gennesaret with the crowd pressing in on Him to hear the word of God..."
 weight: 5
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Acts 25 BSB | Read the Bible Online"
+title: "Acts 25"
 linkTitle: "25"
-description: >
-  Read Acts 25 Online | Three days after his arrival in the province, Festus went up from Caesarea to Jerusalem...
+description: "Acts 25 (BSB): Three days after his arrival in the province, Festus went up from Caesarea to Jerusalem..."
 weight: 25
 ---
 

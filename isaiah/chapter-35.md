@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 35 BSB | Read the Bible Online"
+title: "Isaiah 35"
 linkTitle: "35"
-description: >
-  Read Isaiah 35 Online | The wilderness and the dry land will be glad; the desert will rejoice and blossom like a rose...
+description: "Isaiah 35 (BSB): The wilderness and the dry land will be glad; the desert will rejoice and blossom like a rose..."
 weight: 35
 ---
 

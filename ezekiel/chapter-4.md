@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 4 BSB | Read the Bible Online"
+title: "Ezekiel 4"
 linkTitle: "4"
-description: >
-  Read Ezekiel 4 Online | “Now you, son of man, take a brick, place it before you, and draw on it the city of Jerusalem...
+description: "Ezekiel 4 (BSB): “Now you, son of man, take a brick, place it before you, and draw on it the city of Jerusalem..."
 weight: 4
 ---
 

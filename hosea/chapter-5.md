@@ -1,8 +1,7 @@
 ---
-title: "Hosea 5 BSB | Read the Bible Online"
+title: "Hosea 5"
 linkTitle: "5"
-description: >
-  Read Hosea 5 Online | “Hear this, O priests! Take heed, O house of Israel! Give ear, O royal house! For this judgment is against you because you have been a snare at Mizpah, a net spread out on Tabor...
+description: "Hosea 5 (BSB): “Hear this, O priests! Take heed, O house of Israel! Give ear, O royal house! For this judgment is against you because you have been a snare at Mizpah, a net spread out on Tabor..."
 weight: 5
 ---
 

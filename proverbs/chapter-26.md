@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 26 BSB | Read the Bible Online"
+title: "Proverbs 26"
 linkTitle: "26"
-description: >
-  Read Proverbs 26 Online | Like snow in summer and rain at harvest, honor does not befit a fool...
+description: "Proverbs 26 (BSB): Like snow in summer and rain at harvest, honor does not befit a fool..."
 weight: 26
 ---
 

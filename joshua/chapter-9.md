@@ -1,8 +1,7 @@
 ---
-title: "Joshua 9 BSB | Read the Bible Online"
+title: "Joshua 9"
 linkTitle: "9"
-description: >
-  Read Joshua 9 Online | Now when news of this reached all the kings west of the Jordan—those in the hill country, the foothills, and all along the coast of the Great Sea toward Lebanon (the Hittites, Amorites, Canaanites, Perizzites, Hivites, and Jebusites)...
+description: "Joshua 9 (BSB): Now when news of this reached all the kings west of the Jordan—those in the hill country, the foothills, and all along the coast of the Great Sea toward Lebanon (the Hittites, Amorites, Canaanites, Perizzites, Hivites, and Jebusites)..."
 weight: 9
 ---
 

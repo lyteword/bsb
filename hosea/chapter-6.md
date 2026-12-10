@@ -1,8 +1,7 @@
 ---
-title: "Hosea 6 BSB | Read the Bible Online"
+title: "Hosea 6"
 linkTitle: "6"
-description: >
-  Read Hosea 6 Online | Come, let us return to the LORD. For He has torn us to pieces, but He will heal us; He has wounded us, but He will bind up our wounds...
+description: "Hosea 6 (BSB): Come, let us return to the LORD. For He has torn us to pieces, but He will heal us; He has wounded us, but He will bind up our wounds..."
 weight: 6
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Genesis 33 BSB | Read the Bible Online"
+title: "Genesis 33"
 linkTitle: "33"
-description: >
-  Read Genesis 33 Online | Now Jacob looked up and saw Esau coming toward him with four hundred men. So he divided the children among Leah, Rachel, and the two maidservants...
+description: "Genesis 33 (BSB): Now Jacob looked up and saw Esau coming toward him with four hundred men. So he divided the children among Leah, Rachel, and the two maidservants..."
 weight: 33
 ---
 

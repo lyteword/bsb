@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 11 BSB | Read the Bible Online"
+title: "1 Samuel 11"
 linkTitle: "11"
-description: >
-  Read 1 Samuel 11 Online | Then Nahash the Ammonite came up and laid siege to Jabesh-gilead. All the men of Jabesh said to him, “Make a treaty with us, and we will serve you....
+description: "1 Samuel 11 (BSB): Then Nahash the Ammonite came up and laid siege to Jabesh-gilead. All the men of Jabesh said to him, “Make a treaty with us, and we will serve you..."
 weight: 11
 ---
 

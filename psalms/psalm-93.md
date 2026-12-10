@@ -1,8 +1,7 @@
 ---
-title: "Psalm 93 BSB | Read the Bible Online"
+title: "Psalm 93"
 linkTitle: "93"
-description: >
-  Read Psalm 93 Online | The LORD reigns! He is robed in majesty; the LORD has clothed and armed Himself with strength. The world indeed is firmly established; it cannot be moved...
+description: "Psalm 93 (BSB): The LORD reigns! He is robed in majesty; the LORD has clothed and armed Himself with strength. The world indeed is firmly established; it cannot be moved..."
 weight: 93
 ---
 

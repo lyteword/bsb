@@ -1,8 +1,7 @@
 ---
-title: "Psalm 45 BSB | Read the Bible Online"
+title: "Psalm 45"
 linkTitle: "45"
-description: >
-  Read Psalm 45 Online | My heart is stirred by a noble theme as I recite my verses to the king; my tongue is the pen of a skillful writer...
+description: "Psalm 45 (BSB): My heart is stirred by a noble theme as I recite my verses to the king; my tongue is the pen of a skillful writer..."
 weight: 45
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Ephesians 1 BSB | Read the Bible Online"
+title: "Ephesians 1"
 linkTitle: "1"
-description: >
-  Read Ephesians 1 Online | Paul, an apostle of Christ Jesus by the will of God, To the saints in Ephesus, the faithful in Christ Jesus...
+description: "Ephesians 1 (BSB): Paul, an apostle of Christ Jesus by the will of God, To the saints in Ephesus, the faithful in Christ Jesus..."
 weight: 1
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Job 7 BSB | Read the Bible Online"
+title: "Job 7"
 linkTitle: "7"
-description: >
-  Read Job 7 Online | “Is not man consigned to labor on earth? Are not his days like those of a hired hand...
+description: "Job 7 (BSB): “Is not man consigned to labor on earth? Are not his days like those of a hired hand..."
 weight: 7
 ---
 

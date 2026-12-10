@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 17 BSB | Read the Bible Online"
+title: "Proverbs 17"
 linkTitle: "17"
-description: >
-  Read Proverbs 17 Online | Better a dry morsel in quietness than a house full of feasting with strife...
+description: "Proverbs 17 (BSB): Better a dry morsel in quietness than a house full of feasting with strife..."
 weight: 17
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Esther 9 BSB | Read the Bible Online"
+title: "Esther 9"
 linkTitle: "9"
-description: >
-  Read Esther 9 Online | On the thirteenth day of the twelfth month, the month of Adar, the king’s command and edict were to be executed. On this day the enemies of the Jews had hoped to overpower them, but their plan was overturned and the Jews overpowered those who hated them...
+description: "Esther 9 (BSB): On the thirteenth day of the twelfth month, the month of Adar, the king’s command and edict were to be executed. On this day the enemies of the Jews had hoped to overpower them, but their plan was overturned and the Jews overpowered those who hated them..."
 weight: 9
 ---
 

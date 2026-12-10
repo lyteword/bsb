@@ -1,8 +1,7 @@
 ---
-title: "Judges 4 BSB | Read the Bible Online"
+title: "Judges 4"
 linkTitle: "4"
-description: >
-  Read Judges 4 Online | After Ehud died, the Israelites again did evil in the sight of the LORD...
+description: "Judges 4 (BSB): After Ehud died, the Israelites again did evil in the sight of the LORD..."
 weight: 4
 ---
 

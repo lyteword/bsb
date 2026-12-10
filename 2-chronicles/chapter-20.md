@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 20 BSB | Read the Bible Online"
+title: "2 Chronicles 20"
 linkTitle: "20"
-description: >
-  Read 2 Chronicles 20 Online | After this, the Moabites and Ammonites, together with some of the Meunites, came to make war against Jehoshaphat...
+description: "2 Chronicles 20 (BSB): After this, the Moabites and Ammonites, together with some of the Meunites, came to make war against Jehoshaphat..."
 weight: 20
 ---
 

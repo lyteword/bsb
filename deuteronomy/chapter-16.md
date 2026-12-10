@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 16 BSB | Read the Bible Online"
+title: "Deuteronomy 16"
 linkTitle: "16"
-description: >
-  Read Deuteronomy 16 Online | Observe the month of Abib and celebrate the Passover to the LORD your God, because in the month of Abib the LORD your God brought you out of Egypt by night...
+description: "Deuteronomy 16 (BSB): Observe the month of Abib and celebrate the Passover to the LORD your God, because in the month of Abib the LORD your God brought you out of Egypt by night..."
 weight: 16
 ---
 

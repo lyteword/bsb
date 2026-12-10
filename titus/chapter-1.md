@@ -1,8 +1,7 @@
 ---
-title: "Titus 1 BSB | Read the Bible Online"
+title: "Titus 1"
 linkTitle: "1"
-description: >
-  Read Titus 1 Online | Paul, a servant of God and an apostle of Jesus Christ for the faith of God’s elect and their knowledge of the truth that leads to godliness...
+description: "Titus 1 (BSB): Paul, a servant of God and an apostle of Jesus Christ for the faith of God’s elect and their knowledge of the truth that leads to godliness..."
 weight: 1
 ---
 

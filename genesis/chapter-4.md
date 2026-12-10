@@ -1,8 +1,7 @@
 ---
-title: "Genesis 4 BSB | Read the Bible Online"
+title: "Genesis 4"
 linkTitle: "4"
-description: >
-  Read Genesis 4 Online | And Adam had relations with his wife Eve, and she conceived and gave birth to Cain. “With the help of the LORD I have brought forth a man,” she said...
+description: "Genesis 4 (BSB): And Adam had relations with his wife Eve, and she conceived and gave birth to Cain. “With the help of the LORD I have brought forth a man,” she said..."
 weight: 4
 ---
 

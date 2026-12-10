@@ -1,8 +1,7 @@
 ---
-title: "Romans 16 BSB | Read the Bible Online"
+title: "Romans 16"
 linkTitle: "16"
-description: >
-  Read Romans 16 Online | I commend to you our sister Phoebe, a servant of the church in Cenchrea...
+description: "Romans 16 (BSB): I commend to you our sister Phoebe, a servant of the church in Cenchrea..."
 weight: 16
 ---
 

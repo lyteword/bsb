@@ -1,8 +1,7 @@
 ---
-title: "Galatians 5 BSB | Read the Bible Online"
+title: "Galatians 5"
 linkTitle: "5"
-description: >
-  Read Galatians 5 Online | It is for freedom that Christ has set us free. Stand firm, then, and do not be encumbered once more by a yoke of slavery...
+description: "Galatians 5 (BSB): It is for freedom that Christ has set us free. Stand firm, then, and do not be encumbered once more by a yoke of slavery..."
 weight: 5
 ---
 

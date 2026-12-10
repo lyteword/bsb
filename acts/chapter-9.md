@@ -1,8 +1,7 @@
 ---
-title: "Acts 9 BSB | Read the Bible Online"
+title: "Acts 9"
 linkTitle: "9"
-description: >
-  Read Acts 9 Online | Meanwhile, Saul was still breathing out murderous threats against the disciples of the Lord. He approached the high priest...
+description: "Acts 9 (BSB): Meanwhile, Saul was still breathing out murderous threats against the disciples of the Lord. He approached the high priest..."
 weight: 9
 ---
 

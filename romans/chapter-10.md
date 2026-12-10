@@ -1,8 +1,7 @@
 ---
-title: "Romans 10 BSB | Read the Bible Online"
+title: "Romans 10"
 linkTitle: "10"
-description: >
-  Read Romans 10 Online | Brothers, my heart’s desire and prayer to God for the Israelites is for their salvation...
+description: "Romans 10 (BSB): Brothers, my heart’s desire and prayer to God for the Israelites is for their salvation..."
 weight: 10
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Luke 6 BSB | Read the Bible Online"
+title: "Luke 6"
 linkTitle: "6"
-description: >
-  Read Luke 6 Online | One Sabbath Jesus was passing through the grainfields, and His disciples began to pick the heads of grain, rub them in their hands, and eat them...
+description: "Luke 6 (BSB): One Sabbath Jesus was passing through the grainfields, and His disciples began to pick the heads of grain, rub them in their hands, and eat them..."
 weight: 6
 ---
 

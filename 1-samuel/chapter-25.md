@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 25 BSB | Read the Bible Online"
+title: "1 Samuel 25"
 linkTitle: "25"
-description: >
-  Read 1 Samuel 25 Online | When Samuel died, all Israel gathered to mourn for him; and they buried him at his home in Ramah. Then David set out and went down to the Wilderness of Paran.[^1053...
+description: "1 Samuel 25 (BSB): When Samuel died, all Israel gathered to mourn for him; and they buried him at his home in Ramah. Then David set out and went down to the Wilderness of Paran..."
 weight: 25
 ---
 

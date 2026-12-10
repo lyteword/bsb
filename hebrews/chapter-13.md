@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 13 BSB | Read the Bible Online"
+title: "Hebrews 13"
 linkTitle: "13"
-description: >
-  Read Hebrews 13 Online | Continue in brotherly love...
+description: "Hebrews 13 (BSB): Continue in brotherly love..."
 weight: 13
 ---
 

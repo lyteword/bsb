@@ -1,8 +1,7 @@
 ---
-title: "Amos 2 BSB | Read the Bible Online"
+title: "Amos 2"
 linkTitle: "2"
-description: >
-  Read Amos 2 Online | This is what the LORD says: “For three transgressions of Moab, even four, I will not revoke My judgment, because he burned to lime the bones of Edom’s king...
+description: "Amos 2 (BSB): This is what the LORD says: “For three transgressions of Moab, even four, I will not revoke My judgment, because he burned to lime the bones of Edom’s king..."
 weight: 2
 ---
 

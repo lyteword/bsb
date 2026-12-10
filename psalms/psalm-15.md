@@ -1,8 +1,7 @@
 ---
-title: "Psalm 15 BSB | Read the Bible Online"
+title: "Psalm 15"
 linkTitle: "15"
-description: >
-  Read Psalm 15 Online | O LORD, who may abide in Your tent? Who may dwell on Your holy mountain...
+description: "Psalm 15 (BSB): O LORD, who may abide in Your tent? Who may dwell on Your holy mountain..."
 weight: 15
 ---
 

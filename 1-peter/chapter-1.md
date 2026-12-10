@@ -1,8 +1,7 @@
 ---
-title: "1 Peter 1 BSB | Read the Bible Online"
+title: "1 Peter 1"
 linkTitle: "1"
-description: >
-  Read 1 Peter 1 Online | Peter, an apostle of Jesus Christ, To the elect who are exiles of the Dispersion throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia, chosen [^4701...
+description: "1 Peter 1 (BSB): Peter, an apostle of Jesus Christ, To the elect who are exiles of the Dispersion throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia, chosen ..."
 weight: 1
 ---
 

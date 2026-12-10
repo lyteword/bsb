@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 3 BSB | Read the Bible Online"
+title: "1 Chronicles 3"
 linkTitle: "3"
-description: >
-  Read 1 Chronicles 3 Online | These were the sons of David who were born to him in Hebron: The firstborn was Amnon by Ahinoam of Jezreel; the second was Daniel by Abigail of Carmel...
+description: "1 Chronicles 3 (BSB): These were the sons of David who were born to him in Hebron: The firstborn was Amnon by Ahinoam of Jezreel; the second was Daniel by Abigail of Carmel..."
 weight: 3
 ---
 

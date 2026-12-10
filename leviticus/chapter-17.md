@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 17 BSB | Read the Bible Online"
+title: "Leviticus 17"
 linkTitle: "17"
-description: >
-  Read Leviticus 17 Online | Then the LORD said to Moses...
+description: "Leviticus 17 (BSB): Then the LORD said to Moses..."
 weight: 17
 ---
 

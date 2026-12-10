@@ -1,8 +1,7 @@
 ---
-title: "Esther 2 BSB | Read the Bible Online"
+title: "Esther 2"
 linkTitle: "2"
-description: >
-  Read Esther 2 Online | Some time later, when the anger of King Xerxes had subsided, he remembered Vashti and what she had done, and what had been decreed against her...
+description: "Esther 2 (BSB): Some time later, when the anger of King Xerxes had subsided, he remembered Vashti and what she had done, and what had been decreed against her..."
 weight: 2
 ---
 

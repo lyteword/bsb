@@ -1,8 +1,7 @@
 ---
-title: "Luke 15 BSB | Read the Bible Online"
+title: "Luke 15"
 linkTitle: "15"
-description: >
-  Read Luke 15 Online | Now all the tax collectors and sinners were gathering around to listen to Jesus...
+description: "Luke 15 (BSB): Now all the tax collectors and sinners were gathering around to listen to Jesus..."
 weight: 15
 ---
 

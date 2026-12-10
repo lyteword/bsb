@@ -1,8 +1,7 @@
 ---
-title: "Psalm 114 BSB | Read the Bible Online"
+title: "Psalm 114"
 linkTitle: "114"
-description: >
-  Read Psalm 114 Online | When Israel departed from Egypt, the house of Jacob from a people of foreign tongue...
+description: "Psalm 114 (BSB): When Israel departed from Egypt, the house of Jacob from a people of foreign tongue..."
 weight: 114
 ---
 

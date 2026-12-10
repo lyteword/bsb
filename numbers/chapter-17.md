@@ -1,8 +1,7 @@
 ---
-title: "Numbers 17 BSB | Read the Bible Online"
+title: "Numbers 17"
 linkTitle: "17"
-description: >
-  Read Numbers 17 Online | And the LORD said to Moses...
+description: "Numbers 17 (BSB): And the LORD said to Moses..."
 weight: 17
 ---
 

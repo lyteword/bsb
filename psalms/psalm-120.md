@@ -1,8 +1,7 @@
 ---
-title: "Psalm 120 BSB | Read the Bible Online"
+title: "Psalm 120"
 linkTitle: "120"
-description: >
-  Read Psalm 120 Online | In my distress I cried to the LORD, and He answered me...
+description: "Psalm 120 (BSB): In my distress I cried to the LORD, and He answered me..."
 weight: 120
 ---
 

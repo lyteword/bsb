@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 4 BSB | Read the Bible Online"
+title: "2 Corinthians 4"
 linkTitle: "4"
-description: >
-  Read 2 Corinthians 4 Online | Therefore, since God in His mercy has given us this ministry, we do not lose heart...
+description: "2 Corinthians 4 (BSB): Therefore, since God in His mercy has given us this ministry, we do not lose heart..."
 weight: 4
 ---
 

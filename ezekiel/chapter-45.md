@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 45 BSB | Read the Bible Online"
+title: "Ezekiel 45"
 linkTitle: "45"
-description: >
-  Read Ezekiel 45 Online | “When you divide the land by lot as an inheritance, you are to set aside a portion for the LORD, a holy portion of the land 25,000 cubits long and 20,000 cubits wide. This entire tract of land will be holy...
+description: "Ezekiel 45 (BSB): “When you divide the land by lot as an inheritance, you are to set aside a portion for the LORD, a holy portion of the land 25,000 cubits long and 20,000 cubits wide. This entire tract of land will be holy..."
 weight: 45
 ---
 

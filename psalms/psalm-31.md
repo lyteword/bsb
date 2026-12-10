@@ -1,8 +1,7 @@
 ---
-title: "Psalm 31 BSB | Read the Bible Online"
+title: "Psalm 31"
 linkTitle: "31"
-description: >
-  Read Psalm 31 Online | In You, O LORD, I have taken refuge; let me never be put to shame; save me by Your righteousness...
+description: "Psalm 31 (BSB): In You, O LORD, I have taken refuge; let me never be put to shame; save me by Your righteousness..."
 weight: 31
 ---
 

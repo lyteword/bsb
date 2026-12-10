@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 13 BSB | Read the Bible Online"
+title: "Proverbs 13"
 linkTitle: "13"
-description: >
-  Read Proverbs 13 Online | A wise son heeds his father’s discipline, but a mocker does not listen to rebuke...
+description: "Proverbs 13 (BSB): A wise son heeds his father’s discipline, but a mocker does not listen to rebuke..."
 weight: 13
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Joshua 24 BSB | Read the Bible Online"
+title: "Joshua 24"
 linkTitle: "24"
-description: >
-  Read Joshua 24 Online | Then Joshua assembled all the tribes of Israel at Shechem. He summoned the elders, leaders, judges, and officers of Israel, and they presented themselves before God...
+description: "Joshua 24 (BSB): Then Joshua assembled all the tribes of Israel at Shechem. He summoned the elders, leaders, judges, and officers of Israel, and they presented themselves before God..."
 weight: 24
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 52 BSB | Read the Bible Online"
+title: "Isaiah 52"
 linkTitle: "52"
-description: >
-  Read Isaiah 52 Online | Awake, awake, clothe yourself with strength, O Zion! Put on your garments of splendor, O Jerusalem, holy city! For the uncircumcised and unclean will no longer enter you...
+description: "Isaiah 52 (BSB): Awake, awake, clothe yourself with strength, O Zion! Put on your garments of splendor, O Jerusalem, holy city! For the uncircumcised and unclean will no longer enter you..."
 weight: 52
 ---
 

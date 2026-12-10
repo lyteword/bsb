@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 8 BSB | Read the Bible Online"
+title: "2 Samuel 8"
 linkTitle: "8"
-description: >
-  Read 2 Samuel 8 Online | Some time later, David defeated the Philistines, subdued them, and took Metheg-ammah from the hand of the Philistines...
+description: "2 Samuel 8 (BSB): Some time later, David defeated the Philistines, subdued them, and took Metheg-ammah from the hand of the Philistines..."
 weight: 8
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 131 BSB | Read the Bible Online"
+title: "Psalm 131"
 linkTitle: "131"
-description: >
-  Read Psalm 131 Online | My heart is not proud, O LORD, my eyes are not haughty. I do not aspire to great things or matters too lofty for me...
+description: "Psalm 131 (BSB): My heart is not proud, O LORD, my eyes are not haughty. I do not aspire to great things or matters too lofty for me..."
 weight: 131
 ---
 

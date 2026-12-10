@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 20 BSB | Read the Bible Online"
+title: "Proverbs 20"
 linkTitle: "20"
-description: >
-  Read Proverbs 20 Online | Wine is a mocker, strong drink is a brawler, and whoever is led astray by them is not wise...
+description: "Proverbs 20 (BSB): Wine is a mocker, strong drink is a brawler, and whoever is led astray by them is not wise..."
 weight: 20
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 50 BSB | Read the Bible Online"
+title: "Jeremiah 50"
 linkTitle: "50"
-description: >
-  Read Jeremiah 50 Online | This is the word that the LORD spoke through Jeremiah the prophet concerning Babylon and the land of the Chaldeans:[^2956...
+description: "Jeremiah 50 (BSB): This is the word that the LORD spoke through Jeremiah the prophet concerning Babylon and the land of the Chaldeans:..."
 weight: 50
 ---
 

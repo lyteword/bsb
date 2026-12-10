@@ -1,8 +1,7 @@
 ---
-title: "Psalm 101 BSB | Read the Bible Online"
+title: "Psalm 101"
 linkTitle: "101"
-description: >
-  Read Psalm 101 Online | I will sing of Your loving devotion and justice; to You, O LORD, I will sing praises...
+description: "Psalm 101 (BSB): I will sing of Your loving devotion and justice; to You, O LORD, I will sing praises..."
 weight: 101
 ---
 

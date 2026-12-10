@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 11 BSB | Read the Bible Online"
+title: "Ecclesiastes 11"
 linkTitle: "11"
-description: >
-  Read Ecclesiastes 11 Online | Cast your bread upon the waters, for after many days you will find it again...
+description: "Ecclesiastes 11 (BSB): Cast your bread upon the waters, for after many days you will find it again..."
 weight: 11
 ---
 

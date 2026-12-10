@@ -1,8 +1,7 @@
 ---
-title: "Psalm 149 BSB | Read the Bible Online"
+title: "Psalm 149"
 linkTitle: "149"
-description: >
-  Read Psalm 149 Online | Hallelujah! Sing to the LORD a new song— His praise in the assembly of the godly...
+description: "Psalm 149 (BSB): Hallelujah! Sing to the LORD a new song— His praise in the assembly of the godly..."
 weight: 149
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 10 BSB | Read the Bible Online"
+title: "Proverbs 10"
 linkTitle: "10"
-description: >
-  Read Proverbs 10 Online | The proverbs of Solomon: A wise son brings joy to his father, but a foolish son grief to his mother...
+description: "Proverbs 10 (BSB): The proverbs of Solomon: A wise son brings joy to his father, but a foolish son grief to his mother..."
 weight: 10
 ---
 

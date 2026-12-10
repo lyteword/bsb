@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 8 BSB | Read the Bible Online"
+title: "Zechariah 8"
 linkTitle: "8"
-description: >
-  Read Zechariah 8 Online | Again the word of the LORD of Hosts came to me, saying...
+description: "Zechariah 8 (BSB): Again the word of the LORD of Hosts came to me, saying..."
 weight: 8
 ---
 

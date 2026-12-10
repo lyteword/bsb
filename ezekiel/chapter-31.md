@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 31 BSB | Read the Bible Online"
+title: "Ezekiel 31"
 linkTitle: "31"
-description: >
-  Read Ezekiel 31 Online | In the eleventh year, on the first day of the third month, the word of the LORD came to me, saying...
+description: "Ezekiel 31 (BSB): In the eleventh year, on the first day of the third month, the word of the LORD came to me, saying..."
 weight: 31
 ---
 

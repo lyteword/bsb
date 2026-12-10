@@ -1,8 +1,7 @@
 ---
-title: "Psalm 112 BSB | Read the Bible Online"
+title: "Psalm 112"
 linkTitle: "112"
-description: >
-  Read Psalm 112 Online | Hallelujah! Blessed is the man who fears the LORD, who greatly delights in His commandments...
+description: "Psalm 112 (BSB): Hallelujah! Blessed is the man who fears the LORD, who greatly delights in His commandments..."
 weight: 112
 ---
 

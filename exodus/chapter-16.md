@@ -1,8 +1,7 @@
 ---
-title: "Exodus 16 BSB | Read the Bible Online"
+title: "Exodus 16"
 linkTitle: "16"
-description: >
-  Read Exodus 16 Online | On the fifteenth day of the second month after they had left the land of Egypt, the whole congregation of Israel set out from Elim and came to the Desert of Sin, which is between Elim and Sinai...
+description: "Exodus 16 (BSB): On the fifteenth day of the second month after they had left the land of Egypt, the whole congregation of Israel set out from Elim and came to the Desert of Sin, which is between Elim and Sinai..."
 weight: 16
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Job 27 BSB | Read the Bible Online"
+title: "Job 27"
 linkTitle: "27"
-description: >
-  Read Job 27 Online | Job continued his discourse...
+description: "Job 27 (BSB): Job continued his discourse..."
 weight: 27
 ---
 

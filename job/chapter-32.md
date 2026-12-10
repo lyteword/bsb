@@ -1,8 +1,7 @@
 ---
-title: "Job 32 BSB | Read the Bible Online"
+title: "Job 32"
 linkTitle: "32"
-description: >
-  Read Job 32 Online | So these three men stopped answering Job, because he was righteous in his own eyes...
+description: "Job 32 (BSB): So these three men stopped answering Job, because he was righteous in his own eyes..."
 weight: 32
 ---
 

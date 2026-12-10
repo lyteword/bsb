@@ -1,8 +1,7 @@
 ---
-title: "Matthew 8 BSB | Read the Bible Online"
+title: "Matthew 8"
 linkTitle: "8"
-description: >
-  Read Matthew 8 Online | When Jesus came down from the mountain, large crowds followed Him...
+description: "Matthew 8 (BSB): When Jesus came down from the mountain, large crowds followed Him..."
 weight: 8
 ---
 

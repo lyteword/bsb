@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 24 BSB | Read the Bible Online"
+title: "Ezekiel 24"
 linkTitle: "24"
-description: >
-  Read Ezekiel 24 Online | In the ninth year, on the tenth day of the tenth month, the word of the LORD came to me, saying...
+description: "Ezekiel 24 (BSB): In the ninth year, on the tenth day of the tenth month, the word of the LORD came to me, saying..."
 weight: 24
 ---
 

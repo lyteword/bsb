@@ -1,8 +1,7 @@
 ---
-title: "Psalm 102 BSB | Read the Bible Online"
+title: "Psalm 102"
 linkTitle: "102"
-description: >
-  Read Psalm 102 Online | Hear my prayer, O LORD; let my cry for help come before You...
+description: "Psalm 102 (BSB): Hear my prayer, O LORD; let my cry for help come before You..."
 weight: 102
 ---
 

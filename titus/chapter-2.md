@@ -1,8 +1,7 @@
 ---
-title: "Titus 2 BSB | Read the Bible Online"
+title: "Titus 2"
 linkTitle: "2"
-description: >
-  Read Titus 2 Online | But as for you, speak the things that are consistent with sound doctrine...
+description: "Titus 2 (BSB): But as for you, speak the things that are consistent with sound doctrine..."
 weight: 2
 ---
 

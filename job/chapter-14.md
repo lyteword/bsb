@@ -1,8 +1,7 @@
 ---
-title: "Job 14 BSB | Read the Bible Online"
+title: "Job 14"
 linkTitle: "14"
-description: >
-  Read Job 14 Online | “Man, who is born of woman, is short of days and full of trouble...
+description: "Job 14 (BSB): “Man, who is born of woman, is short of days and full of trouble..."
 weight: 14
 ---
 

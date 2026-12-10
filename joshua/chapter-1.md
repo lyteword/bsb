@@ -1,8 +1,7 @@
 ---
-title: "Joshua 1 BSB | Read the Bible Online"
+title: "Joshua 1"
 linkTitle: "1"
-description: >
-  Read Joshua 1 Online | Now after the death of His servant Moses, the LORD spoke to Joshua son of Nun, Moses’ assistant, saying...
+description: "Joshua 1 (BSB): Now after the death of His servant Moses, the LORD spoke to Joshua son of Nun, Moses’ assistant, saying..."
 weight: 1
 ---
 

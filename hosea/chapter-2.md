@@ -1,8 +1,7 @@
 ---
-title: "Hosea 2 BSB | Read the Bible Online"
+title: "Hosea 2"
 linkTitle: "2"
-description: >
-  Read Hosea 2 Online | “Say of your brothers, ‘My people,’ and of your sisters, ‘My loved one.’[^3274...
+description: "Hosea 2 (BSB): “Say of your brothers, ‘My people,’ and of your sisters, ‘My loved one.’..."
 weight: 2
 ---
 

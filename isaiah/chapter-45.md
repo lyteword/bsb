@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 45 BSB | Read the Bible Online"
+title: "Isaiah 45"
 linkTitle: "45"
-description: >
-  Read Isaiah 45 Online | This is what the LORD says to Cyrus His anointed, whose right hand I have grasped to subdue nations before him, to disarm kings, to open the doors before him, so that the gates will not be shut...
+description: "Isaiah 45 (BSB): This is what the LORD says to Cyrus His anointed, whose right hand I have grasped to subdue nations before him, to disarm kings, to open the doors before him, so that the gates will not be shut..."
 weight: 45
 ---
 

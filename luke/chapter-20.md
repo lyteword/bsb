@@ -1,8 +1,7 @@
 ---
-title: "Luke 20 BSB | Read the Bible Online"
+title: "Luke 20"
 linkTitle: "20"
-description: >
-  Read Luke 20 Online | One day as Jesus was teaching the people in the temple courts and proclaiming the gospel, the chief priests and scribes, together with the elders, came up to Him...
+description: "Luke 20 (BSB): One day as Jesus was teaching the people in the temple courts and proclaiming the gospel, the chief priests and scribes, together with the elders, came up to Him..."
 weight: 20
 ---
 

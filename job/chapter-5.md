@@ -1,8 +1,7 @@
 ---
-title: "Job 5 BSB | Read the Bible Online"
+title: "Job 5"
 linkTitle: "5"
-description: >
-  Read Job 5 Online | “Call out if you please, but who will answer? To which of the holy ones will you turn...
+description: "Job 5 (BSB): “Call out if you please, but who will answer? To which of the holy ones will you turn..."
 weight: 5
 ---
 

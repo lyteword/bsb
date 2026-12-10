@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 27 BSB | Read the Bible Online"
+title: "Jeremiah 27"
 linkTitle: "27"
-description: >
-  Read Jeremiah 27 Online | At the beginning of the reign of Zedekiah son of Josiah king of Judah, this word came to Jeremiah from the LORD.[^2865...
+description: "Jeremiah 27 (BSB): At the beginning of the reign of Zedekiah son of Josiah king of Judah, this word came to Jeremiah from the LORD..."
 weight: 27
 ---
 

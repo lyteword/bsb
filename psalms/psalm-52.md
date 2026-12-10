@@ -1,8 +1,7 @@
 ---
-title: "Psalm 52 BSB | Read the Bible Online"
+title: "Psalm 52"
 linkTitle: "52"
-description: >
-  Read Psalm 52 Online | Why do you boast of evil, O mighty man? The loving devotion of God endures all day long...
+description: "Psalm 52 (BSB): Why do you boast of evil, O mighty man? The loving devotion of God endures all day long..."
 weight: 52
 ---
 

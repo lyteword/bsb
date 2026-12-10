@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 1 BSB | Read the Bible Online"
+title: "Isaiah 1"
 linkTitle: "1"
-description: >
-  Read Isaiah 1 Online | This is the vision concerning Judah and Jerusalem that Isaiah son of Amoz saw during the reigns of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah...
+description: "Isaiah 1 (BSB): This is the vision concerning Judah and Jerusalem that Isaiah son of Amoz saw during the reigns of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah..."
 weight: 1
 ---
 

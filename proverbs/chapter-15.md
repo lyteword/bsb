@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 15 BSB | Read the Bible Online"
+title: "Proverbs 15"
 linkTitle: "15"
-description: >
-  Read Proverbs 15 Online | A gentle answer turns away wrath, but a harsh word stirs up anger...
+description: "Proverbs 15 (BSB): A gentle answer turns away wrath, but a harsh word stirs up anger..."
 weight: 15
 ---
 

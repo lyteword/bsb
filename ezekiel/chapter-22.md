@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 22 BSB | Read the Bible Online"
+title: "Ezekiel 22"
 linkTitle: "22"
-description: >
-  Read Ezekiel 22 Online | Then the word of the LORD came to me, saying...
+description: "Ezekiel 22 (BSB): Then the word of the LORD came to me, saying..."
 weight: 22
 ---
 

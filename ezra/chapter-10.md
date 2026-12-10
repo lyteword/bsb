@@ -1,8 +1,7 @@
 ---
-title: "Ezra 10 BSB | Read the Bible Online"
+title: "Ezra 10"
 linkTitle: "10"
-description: >
-  Read Ezra 10 Online | While Ezra prayed and made this confession, weeping and falling facedown before the house of God, a very large assembly of Israelites—men, women, and children—gathered around him, and the people wept bitterly as well...
+description: "Ezra 10 (BSB): While Ezra prayed and made this confession, weeping and falling facedown before the house of God, a very large assembly of Israelites—men, women, and children—gathered around him, and the people wept bitterly as well..."
 weight: 10
 ---
 

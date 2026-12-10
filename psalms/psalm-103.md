@@ -1,8 +1,7 @@
 ---
-title: "Psalm 103 BSB | Read the Bible Online"
+title: "Psalm 103"
 linkTitle: "103"
-description: >
-  Read Psalm 103 Online | Bless the LORD, O my soul; all that is within me, bless His holy name...
+description: "Psalm 103 (BSB): Bless the LORD, O my soul; all that is within me, bless His holy name..."
 weight: 103
 ---
 

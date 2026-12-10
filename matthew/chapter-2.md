@@ -1,8 +1,7 @@
 ---
-title: "Matthew 2 BSB | Read the Bible Online"
+title: "Matthew 2"
 linkTitle: "2"
-description: >
-  Read Matthew 2 Online | After Jesus was born in Bethlehem in Judea, during the time of King Herod, Magi from the east arrived in Jerusalem...
+description: "Matthew 2 (BSB): After Jesus was born in Bethlehem in Judea, during the time of King Herod, Magi from the east arrived in Jerusalem..."
 weight: 2
 ---
 

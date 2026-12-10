@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 14 BSB | Read the Bible Online"
+title: "1 Kings 14"
 linkTitle: "14"
-description: >
-  Read 1 Kings 14 Online | At that time Abijah son of Jeroboam became ill...
+description: "1 Kings 14 (BSB): At that time Abijah son of Jeroboam became ill..."
 weight: 14
 ---
 

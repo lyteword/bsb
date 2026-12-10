@@ -1,8 +1,7 @@
 ---
-title: "Genesis 36 BSB | Read the Bible Online"
+title: "Genesis 36"
 linkTitle: "36"
-description: >
-  Read Genesis 36 Online | This is the account of Esau (that is, Edom)...
+description: "Genesis 36 (BSB): This is the account of Esau (that is, Edom)..."
 weight: 36
 ---
 

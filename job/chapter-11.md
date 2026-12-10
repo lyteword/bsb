@@ -1,8 +1,7 @@
 ---
-title: "Job 11 BSB | Read the Bible Online"
+title: "Job 11"
 linkTitle: "11"
-description: >
-  Read Job 11 Online | Then Zophar the Naamathite replied...
+description: "Job 11 (BSB): Then Zophar the Naamathite replied..."
 weight: 11
 ---
 

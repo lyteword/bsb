@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 5 BSB | Read the Bible Online"
+title: "Nehemiah 5"
 linkTitle: "5"
-description: >
-  Read Nehemiah 5 Online | About that time there was a great outcry from the people and their wives against their fellow Jews...
+description: "Nehemiah 5 (BSB): About that time there was a great outcry from the people and their wives against their fellow Jews..."
 weight: 5
 ---
 

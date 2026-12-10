@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 8 BSB | Read the Bible Online"
+title: "2 Corinthians 8"
 linkTitle: "8"
-description: >
-  Read 2 Corinthians 8 Online | Now, brothers, we want you to know about the grace that God has given the churches of Macedonia...
+description: "2 Corinthians 8 (BSB): Now, brothers, we want you to know about the grace that God has given the churches of Macedonia..."
 weight: 8
 ---
 

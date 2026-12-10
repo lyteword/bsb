@@ -1,8 +1,7 @@
 ---
-title: "Genesis 2 BSB | Read the Bible Online"
+title: "Genesis 2"
 linkTitle: "2"
-description: >
-  Read Genesis 2 Online | Thus the heavens and the earth were completed in all their vast array...
+description: "Genesis 2 (BSB): Thus the heavens and the earth were completed in all their vast array..."
 weight: 2
 ---
 

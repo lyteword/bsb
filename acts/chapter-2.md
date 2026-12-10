@@ -1,8 +1,7 @@
 ---
-title: "Acts 2 BSB | Read the Bible Online"
+title: "Acts 2"
 linkTitle: "2"
-description: >
-  Read Acts 2 Online | When the day of Pentecost came, they were all together in one place...
+description: "Acts 2 (BSB): When the day of Pentecost came, they were all together in one place..."
 weight: 2
 ---
 

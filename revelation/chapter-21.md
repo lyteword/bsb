@@ -1,8 +1,7 @@
 ---
-title: "Revelation 21 BSB | Read the Bible Online"
+title: "Revelation 21"
 linkTitle: "21"
-description: >
-  Read Revelation 21 Online | Then I saw a new heaven and a new earth, for the first heaven and earth had passed away, and the sea was no more...
+description: "Revelation 21 (BSB): Then I saw a new heaven and a new earth, for the first heaven and earth had passed away, and the sea was no more..."
 weight: 21
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 19 BSB | Read the Bible Online"
+title: "Leviticus 19"
 linkTitle: "19"
-description: >
-  Read Leviticus 19 Online | Then the LORD said to Moses...
+description: "Leviticus 19 (BSB): Then the LORD said to Moses..."
 weight: 19
 ---
 

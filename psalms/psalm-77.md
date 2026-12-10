@@ -1,8 +1,7 @@
 ---
-title: "Psalm 77 BSB | Read the Bible Online"
+title: "Psalm 77"
 linkTitle: "77"
-description: >
-  Read Psalm 77 Online | I cried out to God; I cried aloud to God to hear me...
+description: "Psalm 77 (BSB): I cried out to God; I cried aloud to God to hear me..."
 weight: 77
 ---
 

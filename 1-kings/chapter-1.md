@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 1 BSB | Read the Bible Online"
+title: "1 Kings 1"
 linkTitle: "1"
-description: >
-  Read 1 Kings 1 Online | Now King David was old and well along in years, and though they covered him with blankets, he could not keep warm...
+description: "1 Kings 1 (BSB): Now King David was old and well along in years, and though they covered him with blankets, he could not keep warm..."
 weight: 1
 ---
 

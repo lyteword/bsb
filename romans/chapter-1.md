@@ -1,8 +1,7 @@
 ---
-title: "Romans 1 BSB | Read the Bible Online"
+title: "Romans 1"
 linkTitle: "1"
-description: >
-  Read Romans 1 Online | Paul, a servant of Christ Jesus, called to be an apostle, and set apart for the gospel of God...
+description: "Romans 1 (BSB): Paul, a servant of Christ Jesus, called to be an apostle, and set apart for the gospel of God..."
 weight: 1
 ---
 

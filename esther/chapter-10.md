@@ -1,8 +1,7 @@
 ---
-title: "Esther 10 BSB | Read the Bible Online"
+title: "Esther 10"
 linkTitle: "10"
-description: >
-  Read Esther 10 Online | Now King Xerxes imposed tribute throughout the land, even to its farthest shores...
+description: "Esther 10 (BSB): Now King Xerxes imposed tribute throughout the land, even to its farthest shores..."
 weight: 10
 ---
 

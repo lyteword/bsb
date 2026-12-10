@@ -1,8 +1,7 @@
 ---
-title: "Numbers 31 BSB | Read the Bible Online"
+title: "Numbers 31"
 linkTitle: "31"
-description: >
-  Read Numbers 31 Online | And the LORD said to Moses...
+description: "Numbers 31 (BSB): And the LORD said to Moses..."
 weight: 31
 ---
 

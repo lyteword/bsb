@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 63 BSB | Read the Bible Online"
+title: "Isaiah 63"
 linkTitle: "63"
-description: >
-  Read Isaiah 63 Online | Who is this coming from Edom, from Bozrah with crimson-stained garments? Who is this robed in splendor, marching in the greatness of His strength? “It is I, proclaiming vindication, mighty to save....
+description: "Isaiah 63 (BSB): Who is this coming from Edom, from Bozrah with crimson-stained garments? Who is this robed in splendor, marching in the greatness of His strength? “It is I, proclaiming vindication, mighty to save..."
 weight: 63
 ---
 

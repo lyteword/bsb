@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 7 BSB | Read the Bible Online"
+title: "2 Chronicles 7"
 linkTitle: "7"
-description: >
-  Read 2 Chronicles 7 Online | When Solomon had finished praying, fire came down from heaven and consumed the burnt offering and the sacrifices, and the glory of the LORD filled the temple...
+description: "2 Chronicles 7 (BSB): When Solomon had finished praying, fire came down from heaven and consumed the burnt offering and the sacrifices, and the glory of the LORD filled the temple..."
 weight: 7
 ---
 

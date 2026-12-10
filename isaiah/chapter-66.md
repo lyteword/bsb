@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 66 BSB | Read the Bible Online"
+title: "Isaiah 66"
 linkTitle: "66"
-description: >
-  Read Isaiah 66 Online | This is what the LORD says: “Heaven is My throne, and earth is My footstool. What kind of house will you build for Me? Or where will My place of repose be...
+description: "Isaiah 66 (BSB): This is what the LORD says: “Heaven is My throne, and earth is My footstool. What kind of house will you build for Me? Or where will My place of repose be..."
 weight: 66
 ---
 

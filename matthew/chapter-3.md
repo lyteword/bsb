@@ -1,8 +1,7 @@
 ---
-title: "Matthew 3 BSB | Read the Bible Online"
+title: "Matthew 3"
 linkTitle: "3"
-description: >
-  Read Matthew 3 Online | In those days John the Baptist came, preaching in the wilderness of Judea...
+description: "Matthew 3 (BSB): In those days John the Baptist came, preaching in the wilderness of Judea..."
 weight: 3
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 16 BSB | Read the Bible Online"
+title: "Psalm 16"
 linkTitle: "16"
-description: >
-  Read Psalm 16 Online | Preserve me, O God, for in You I take refuge...
+description: "Psalm 16 (BSB): Preserve me, O God, for in You I take refuge..."
 weight: 16
 ---
 

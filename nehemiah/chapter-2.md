@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 2 BSB | Read the Bible Online"
+title: "Nehemiah 2"
 linkTitle: "2"
-description: >
-  Read Nehemiah 2 Online | Now in the month of Nisan, in the twentieth year of King Artaxerxes, when wine was set before him, I took the wine and gave it to the king. I had never been sad in his presence...
+description: "Nehemiah 2 (BSB): Now in the month of Nisan, in the twentieth year of King Artaxerxes, when wine was set before him, I took the wine and gave it to the king. I had never been sad in his presence..."
 weight: 2
 ---
 

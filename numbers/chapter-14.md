@@ -1,8 +1,7 @@
 ---
-title: "Numbers 14 BSB | Read the Bible Online"
+title: "Numbers 14"
 linkTitle: "14"
-description: >
-  Read Numbers 14 Online | Then the whole congregation lifted up their voices and cried out, and that night the people wept...
+description: "Numbers 14 (BSB): Then the whole congregation lifted up their voices and cried out, and that night the people wept..."
 weight: 14
 ---
 

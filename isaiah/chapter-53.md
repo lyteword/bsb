@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 53 BSB | Read the Bible Online"
+title: "Isaiah 53"
 linkTitle: "53"
-description: >
-  Read Isaiah 53 Online | Who has believed our message? And to whom has the arm of the LORD been revealed?[^2743...
+description: "Isaiah 53 (BSB): Who has believed our message? And to whom has the arm of the LORD been revealed?..."
 weight: 53
 ---
 

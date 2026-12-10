@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 9 BSB | Read the Bible Online"
+title: "Jeremiah 9"
 linkTitle: "9"
-description: >
-  Read Jeremiah 9 Online | Oh, that my head were a spring of water, and my eyes a fountain of tears! I would weep day and night over the slain daughter of my people...
+description: "Jeremiah 9 (BSB): Oh, that my head were a spring of water, and my eyes a fountain of tears! I would weep day and night over the slain daughter of my people..."
 weight: 9
 ---
 

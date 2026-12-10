@@ -1,14 +1,8 @@
 ---
-title: "Jude BSB | Read the Bible Online"
+title: "Jude"
 linkTitle: "Jude"
+description: "Read Jude in the Berean Standard Bible (BSB)."
+group: "New Testament"
 weight: 65
-description: >
-  Read Jude from the Berean Standard Bible (BSB) Online
-layout: single-section
+listStyle: "chapters"
 ---
-
-# Jude
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< /cards >}}

@@ -1,8 +1,7 @@
 ---
-title: "James 2 BSB | Read the Bible Online"
+title: "James 2"
 linkTitle: "2"
-description: >
-  Read James 2 Online | My brothers, as you hold out your faith in our glorious Lord Jesus Christ, do not show favoritism...
+description: "James 2 (BSB): My brothers, as you hold out your faith in our glorious Lord Jesus Christ, do not show favoritism..."
 weight: 2
 ---
 

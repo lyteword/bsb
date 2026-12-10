@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 11 BSB | Read the Bible Online"
+title: "Zechariah 11"
 linkTitle: "11"
-description: >
-  Read Zechariah 11 Online | Open your doors, O Lebanon, that the fire may consume your cedars...
+description: "Zechariah 11 (BSB): Open your doors, O Lebanon, that the fire may consume your cedars..."
 weight: 11
 ---
 

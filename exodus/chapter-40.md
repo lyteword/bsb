@@ -1,8 +1,7 @@
 ---
-title: "Exodus 40 BSB | Read the Bible Online"
+title: "Exodus 40"
 linkTitle: "40"
-description: >
-  Read Exodus 40 Online | Then the LORD said to Moses...
+description: "Exodus 40 (BSB): Then the LORD said to Moses..."
 weight: 40
 ---
 

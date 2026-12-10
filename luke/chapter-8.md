@@ -1,8 +1,7 @@
 ---
-title: "Luke 8 BSB | Read the Bible Online"
+title: "Luke 8"
 linkTitle: "8"
-description: >
-  Read Luke 8 Online | Soon afterward, Jesus traveled from one town and village to another, preaching and proclaiming the good news of the kingdom of God. The Twelve were with Him...
+description: "Luke 8 (BSB): Soon afterward, Jesus traveled from one town and village to another, preaching and proclaiming the good news of the kingdom of God. The Twelve were with Him..."
 weight: 8
 ---
 

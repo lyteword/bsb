@@ -1,8 +1,7 @@
 ---
-title: "Haggai 1 BSB | Read the Bible Online"
+title: "Haggai 1"
 linkTitle: "1"
-description: >
-  Read Haggai 1 Online | In the second year of the reign of Darius, on the first day of the sixth month, the word of the LORD came through Haggai the prophet to Zerubbabel son of Shealtiel, governor of Judah, and to Joshua son of Jehozadak, the high priest, stating...
+description: "Haggai 1 (BSB): In the second year of the reign of Darius, on the first day of the sixth month, the word of the LORD came through Haggai the prophet to Zerubbabel son of Shealtiel, governor of Judah, and to Joshua son of Jehozadak, the high priest, stating..."
 weight: 1
 ---
 

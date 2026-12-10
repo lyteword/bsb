@@ -1,8 +1,7 @@
 ---
-title: "Zechariah 2 BSB | Read the Bible Online"
+title: "Zechariah 2"
 linkTitle: "2"
-description: >
-  Read Zechariah 2 Online | Then I lifted up my eyes and saw a man with a measuring line in his hand...
+description: "Zechariah 2 (BSB): Then I lifted up my eyes and saw a man with a measuring line in his hand..."
 weight: 2
 ---
 

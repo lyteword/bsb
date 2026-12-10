@@ -1,8 +1,7 @@
 ---
-title: "Esther 4 BSB | Read the Bible Online"
+title: "Esther 4"
 linkTitle: "4"
-description: >
-  Read Esther 4 Online | When Mordecai learned of all that had happened, he tore his clothes, put on sackcloth and ashes, and went out into the middle of the city, wailing loudly and bitterly...
+description: "Esther 4 (BSB): When Mordecai learned of all that had happened, he tore his clothes, put on sackcloth and ashes, and went out into the middle of the city, wailing loudly and bitterly..."
 weight: 4
 ---
 

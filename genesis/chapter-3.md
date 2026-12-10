@@ -1,8 +1,7 @@
 ---
-title: "Genesis 3 BSB | Read the Bible Online"
+title: "Genesis 3"
 linkTitle: "3"
-description: >
-  Read Genesis 3 Online | Now the serpent was more crafty than any beast of the field that the LORD God had made. And he said to the woman, “Did God really say, ‘You must not eat from any tree in the garden?’...
+description: "Genesis 3 (BSB): Now the serpent was more crafty than any beast of the field that the LORD God had made. And he said to the woman, “Did God really say, ‘You must not eat from any tree in the garden?’..."
 weight: 3
 ---
 

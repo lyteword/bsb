@@ -1,8 +1,7 @@
 ---
-title: "Joshua 19 BSB | Read the Bible Online"
+title: "Joshua 19"
 linkTitle: "19"
-description: >
-  Read Joshua 19 Online | The second lot came out for the clans of the tribe of Simeon: Their inheritance lay within the territory of Judah...
+description: "Joshua 19 (BSB): The second lot came out for the clans of the tribe of Simeon: Their inheritance lay within the territory of Judah..."
 weight: 19
 ---
 

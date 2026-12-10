@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 20 BSB | Read the Bible Online"
+title: "1 Samuel 20"
 linkTitle: "20"
-description: >
-  Read 1 Samuel 20 Online | Then David fled from Naioth in Ramah. He came to Jonathan and asked, “What have I done? What is my iniquity? How have I sinned against your father, that he wants to take my life?...
+description: "1 Samuel 20 (BSB): Then David fled from Naioth in Ramah. He came to Jonathan and asked, “What have I done? What is my iniquity? How have I sinned against your father, that he wants to take my life?..."
 weight: 20
 ---
 

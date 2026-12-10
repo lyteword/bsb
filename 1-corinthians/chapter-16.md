@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 16 BSB | Read the Bible Online"
+title: "1 Corinthians 16"
 linkTitle: "16"
-description: >
-  Read 1 Corinthians 16 Online | Now about the collection for the saints, you are to do as I directed the churches of Galatia...
+description: "1 Corinthians 16 (BSB): Now about the collection for the saints, you are to do as I directed the churches of Galatia..."
 weight: 16
 ---
 

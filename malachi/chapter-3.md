@@ -1,8 +1,7 @@
 ---
-title: "Malachi 3 BSB | Read the Bible Online"
+title: "Malachi 3"
 linkTitle: "3"
-description: >
-  Read Malachi 3 Online | “Behold, I will send My messenger, who will prepare the way before Me. Then the Lord whom you seek will suddenly come to His temple—the Messenger of the covenant, in whom you delight—see, He is coming,” says the LORD of Hosts...
+description: "Malachi 3 (BSB): “Behold, I will send My messenger, who will prepare the way before Me. Then the Lord whom you seek will suddenly come to His temple—the Messenger of the covenant, in whom you delight—see, He is coming,” says the LORD of Hosts..."
 weight: 3
 ---
 

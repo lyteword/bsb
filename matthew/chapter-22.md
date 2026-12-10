@@ -1,8 +1,7 @@
 ---
-title: "Matthew 22 BSB | Read the Bible Online"
+title: "Matthew 22"
 linkTitle: "22"
-description: >
-  Read Matthew 22 Online | Once again, Jesus spoke to them in parables...
+description: "Matthew 22 (BSB): Once again, Jesus spoke to them in parables..."
 weight: 22
 ---
 

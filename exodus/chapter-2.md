@@ -1,8 +1,7 @@
 ---
-title: "Exodus 2 BSB | Read the Bible Online"
+title: "Exodus 2"
 linkTitle: "2"
-description: >
-  Read Exodus 2 Online | Now a man of the house of Levi married a Levite woman...
+description: "Exodus 2 (BSB): Now a man of the house of Levi married a Levite woman..."
 weight: 2
 ---
 

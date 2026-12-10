@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 28 BSB | Read the Bible Online"
+title: "2 Chronicles 28"
 linkTitle: "28"
-description: >
-  Read 2 Chronicles 28 Online | Ahaz was twenty years old when he became king, and he reigned in Jerusalem sixteen years. And unlike David his father, he did not do what was right in the eyes of the LORD...
+description: "2 Chronicles 28 (BSB): Ahaz was twenty years old when he became king, and he reigned in Jerusalem sixteen years. And unlike David his father, he did not do what was right in the eyes of the LORD..."
 weight: 28
 ---
 

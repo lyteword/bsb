@@ -1,8 +1,7 @@
 ---
-title: "1 Samuel 6 BSB | Read the Bible Online"
+title: "1 Samuel 6"
 linkTitle: "6"
-description: >
-  Read 1 Samuel 6 Online | When the ark of the LORD had been in the land of the Philistines seven months...
+description: "1 Samuel 6 (BSB): When the ark of the LORD had been in the land of the Philistines seven months..."
 weight: 6
 ---
 

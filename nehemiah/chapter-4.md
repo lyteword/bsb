@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 4 BSB | Read the Bible Online"
+title: "Nehemiah 4"
 linkTitle: "4"
-description: >
-  Read Nehemiah 4 Online | Now when Sanballat heard that we were rebuilding the wall, he was furious and filled with indignation. He ridiculed the Jews...
+description: "Nehemiah 4 (BSB): Now when Sanballat heard that we were rebuilding the wall, he was furious and filled with indignation. He ridiculed the Jews..."
 weight: 4
 ---
 

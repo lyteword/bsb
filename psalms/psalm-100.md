@@ -1,8 +1,7 @@
 ---
-title: "Psalm 100 BSB | Read the Bible Online"
+title: "Psalm 100"
 linkTitle: "100"
-description: >
-  Read Psalm 100 Online | Make a joyful noise to the LORD, all the earth...
+description: "Psalm 100 (BSB): Make a joyful noise to the LORD, all the earth..."
 weight: 100
 ---
 

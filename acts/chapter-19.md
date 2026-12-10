@@ -1,8 +1,7 @@
 ---
-title: "Acts 19 BSB | Read the Bible Online"
+title: "Acts 19"
 linkTitle: "19"
-description: >
-  Read Acts 19 Online | While Apollos was at Corinth, Paul passed through the interior and came to Ephesus. There he found some disciples...
+description: "Acts 19 (BSB): While Apollos was at Corinth, Paul passed through the interior and came to Ephesus. There he found some disciples..."
 weight: 19
 ---
 

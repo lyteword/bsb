@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 4 BSB | Read the Bible Online"
+title: "Proverbs 4"
 linkTitle: "4"
-description: >
-  Read Proverbs 4 Online | Listen, my sons, to a father’s instruction; pay attention and gain understanding...
+description: "Proverbs 4 (BSB): Listen, my sons, to a father’s instruction; pay attention and gain understanding..."
 weight: 4
 ---
 

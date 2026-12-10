@@ -1,8 +1,7 @@
 ---
-title: "Daniel 10 BSB | Read the Bible Online"
+title: "Daniel 10"
 linkTitle: "10"
-description: >
-  Read Daniel 10 Online | In the third year of Cyrus king of Persia, a message was revealed to Daniel, who was called Belteshazzar. The message was true, and it concerned a great conflict. And the understanding of the message was given to him in a vision...
+description: "Daniel 10 (BSB): In the third year of Cyrus king of Persia, a message was revealed to Daniel, who was called Belteshazzar. The message was true, and it concerned a great conflict. And the understanding of the message was given to him in a vision..."
 weight: 10
 ---
 

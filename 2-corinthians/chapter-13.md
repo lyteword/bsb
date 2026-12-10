@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 13 BSB | Read the Bible Online"
+title: "2 Corinthians 13"
 linkTitle: "13"
-description: >
-  Read 2 Corinthians 13 Online | This is the third time I am coming to you. “Every matter must be established by the testimony of two or three witnesses.”[^4475...
+description: "2 Corinthians 13 (BSB): This is the third time I am coming to you. “Every matter must be established by the testimony of two or three witnesses.”..."
 weight: 13
 ---
 

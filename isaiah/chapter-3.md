@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 3 BSB | Read the Bible Online"
+title: "Isaiah 3"
 linkTitle: "3"
-description: >
-  Read Isaiah 3 Online | For behold, the Lord GOD of Hosts is about to remove from Jerusalem and Judah both supply and support: the whole supply of food and water...
+description: "Isaiah 3 (BSB): For behold, the Lord GOD of Hosts is about to remove from Jerusalem and Judah both supply and support: the whole supply of food and water..."
 weight: 3
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Mark 13 BSB | Read the Bible Online"
+title: "Mark 13"
 linkTitle: "13"
-description: >
-  Read Mark 13 Online | As Jesus was leaving the temple, one of His disciples said to Him, “Teacher, look at the magnificent stones and buildings!...
+description: "Mark 13 (BSB): As Jesus was leaving the temple, one of His disciples said to Him, “Teacher, look at the magnificent stones and buildings!..."
 weight: 13
 ---
 

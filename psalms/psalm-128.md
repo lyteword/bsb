@@ -1,8 +1,7 @@
 ---
-title: "Psalm 128 BSB | Read the Bible Online"
+title: "Psalm 128"
 linkTitle: "128"
-description: >
-  Read Psalm 128 Online | Blessed are all who fear the LORD, who walk in His ways...
+description: "Psalm 128 (BSB): Blessed are all who fear the LORD, who walk in His ways..."
 weight: 128
 ---
 

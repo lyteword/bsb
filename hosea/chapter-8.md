@@ -1,8 +1,7 @@
 ---
-title: "Hosea 8 BSB | Read the Bible Online"
+title: "Hosea 8"
 linkTitle: "8"
-description: >
-  Read Hosea 8 Online | Put the ram’s horn to your lips! An eagle looms over the house of the LORD, because the people have transgressed My covenant and rebelled against My law...
+description: "Hosea 8 (BSB): Put the ram’s horn to your lips! An eagle looms over the house of the LORD, because the people have transgressed My covenant and rebelled against My law..."
 weight: 8
 ---
 

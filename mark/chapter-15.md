@@ -1,8 +1,7 @@
 ---
-title: "Mark 15 BSB | Read the Bible Online"
+title: "Mark 15"
 linkTitle: "15"
-description: >
-  Read Mark 15 Online | Early in the morning, the chief priests, elders, scribes, and the whole Sanhedrin devised a plan. They bound Jesus, led Him away, and handed Him over to Pilate...
+description: "Mark 15 (BSB): Early in the morning, the chief priests, elders, scribes, and the whole Sanhedrin devised a plan. They bound Jesus, led Him away, and handed Him over to Pilate..."
 weight: 15
 ---
 

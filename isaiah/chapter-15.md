@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 15 BSB | Read the Bible Online"
+title: "Isaiah 15"
 linkTitle: "15"
-description: >
-  Read Isaiah 15 Online | This is the burden against Moab: Ar in Moab is ruined, destroyed in a night! Kir in Moab is devastated, destroyed in a night...
+description: "Isaiah 15 (BSB): This is the burden against Moab: Ar in Moab is ruined, destroyed in a night! Kir in Moab is devastated, destroyed in a night..."
 weight: 15
 ---
 

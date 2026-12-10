@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 10 BSB | Read the Bible Online"
+title: "Nehemiah 10"
 linkTitle: "10"
-description: >
-  Read Nehemiah 10 Online | Now these were the ones who sealed the document: Nehemiah the governor, son of Hacaliah, and also Zedekiah...
+description: "Nehemiah 10 (BSB): Now these were the ones who sealed the document: Nehemiah the governor, son of Hacaliah, and also Zedekiah..."
 weight: 10
 ---
 

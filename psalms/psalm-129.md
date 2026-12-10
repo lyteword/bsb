@@ -1,8 +1,7 @@
 ---
-title: "Psalm 129 BSB | Read the Bible Online"
+title: "Psalm 129"
 linkTitle: "129"
-description: >
-  Read Psalm 129 Online | Many a time they have persecuted me from my youth— let Israel now declare...
+description: "Psalm 129 (BSB): Many a time they have persecuted me from my youth— let Israel now declare..."
 weight: 129
 ---
 

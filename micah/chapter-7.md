@@ -1,8 +1,7 @@
 ---
-title: "Micah 7 BSB | Read the Bible Online"
+title: "Micah 7"
 linkTitle: "7"
-description: >
-  Read Micah 7 Online | Woe is me! For I am like one gathering summer fruit at the gleaning of the vineyard; there is no cluster to eat, no early fig that I crave...
+description: "Micah 7 (BSB): Woe is me! For I am like one gathering summer fruit at the gleaning of the vineyard; there is no cluster to eat, no early fig that I crave..."
 weight: 7
 ---
 

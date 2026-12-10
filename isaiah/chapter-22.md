@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 22 BSB | Read the Bible Online"
+title: "Isaiah 22"
 linkTitle: "22"
-description: >
-  Read Isaiah 22 Online | This is the burden against the Valley of Vision: What ails you now, that you have all gone up to the rooftops...
+description: "Isaiah 22 (BSB): This is the burden against the Valley of Vision: What ails you now, that you have all gone up to the rooftops..."
 weight: 22
 ---
 

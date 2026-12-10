@@ -1,8 +1,7 @@
 ---
-title: "Hebrews 1 BSB | Read the Bible Online"
+title: "Hebrews 1"
 linkTitle: "1"
-description: >
-  Read Hebrews 1 Online | On many past occasions and in many different ways, God spoke to our fathers through the prophets...
+description: "Hebrews 1 (BSB): On many past occasions and in many different ways, God spoke to our fathers through the prophets..."
 weight: 1
 ---
 

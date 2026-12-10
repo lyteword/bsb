@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 9 BSB | Read the Bible Online"
+title: "1 Corinthians 9"
 linkTitle: "9"
-description: >
-  Read 1 Corinthians 9 Online | Am I not free? Am I not an apostle? Have I not seen Jesus our Lord? Are you yourselves not my workmanship in the Lord...
+description: "1 Corinthians 9 (BSB): Am I not free? Am I not an apostle? Have I not seen Jesus our Lord? Are you yourselves not my workmanship in the Lord..."
 weight: 9
 ---
 

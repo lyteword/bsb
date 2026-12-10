@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 5 BSB | Read the Bible Online"
+title: "Isaiah 5"
 linkTitle: "5"
-description: >
-  Read Isaiah 5 Online | I will sing for my beloved a song of his vineyard: My beloved had a vineyard on a very fertile hill...
+description: "Isaiah 5 (BSB): I will sing for my beloved a song of his vineyard: My beloved had a vineyard on a very fertile hill..."
 weight: 5
 ---
 

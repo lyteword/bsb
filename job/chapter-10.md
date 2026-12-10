@@ -1,8 +1,7 @@
 ---
-title: "Job 10 BSB | Read the Bible Online"
+title: "Job 10"
 linkTitle: "10"
-description: >
-  Read Job 10 Online | “I loathe my own life; I will express my complaint and speak in the bitterness of my soul...
+description: "Job 10 (BSB): “I loathe my own life; I will express my complaint and speak in the bitterness of my soul..."
 weight: 10
 ---
 

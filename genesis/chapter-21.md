@@ -1,8 +1,7 @@
 ---
-title: "Genesis 21 BSB | Read the Bible Online"
+title: "Genesis 21"
 linkTitle: "21"
-description: >
-  Read Genesis 21 Online | Now the LORD attended to Sarah as He had said, and the LORD did for Sarah what He had promised...
+description: "Genesis 21 (BSB): Now the LORD attended to Sarah as He had said, and the LORD did for Sarah what He had promised..."
 weight: 21
 ---
 

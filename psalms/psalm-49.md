@@ -1,8 +1,7 @@
 ---
-title: "Psalm 49 BSB | Read the Bible Online"
+title: "Psalm 49"
 linkTitle: "49"
-description: >
-  Read Psalm 49 Online | Hear this, all you peoples; listen, all inhabitants of the world...
+description: "Psalm 49 (BSB): Hear this, all you peoples; listen, all inhabitants of the world..."
 weight: 49
 ---
 

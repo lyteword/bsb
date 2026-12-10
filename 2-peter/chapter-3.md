@@ -1,8 +1,7 @@
 ---
-title: "2 Peter 3 BSB | Read the Bible Online"
+title: "2 Peter 3"
 linkTitle: "3"
-description: >
-  Read 2 Peter 3 Online | Beloved, this is now my second letter to you. Both of them are reminders to stir you to wholesome thinking...
+description: "2 Peter 3 (BSB): Beloved, this is now my second letter to you. Both of them are reminders to stir you to wholesome thinking..."
 weight: 3
 ---
 

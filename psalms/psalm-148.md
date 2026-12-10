@@ -1,8 +1,7 @@
 ---
-title: "Psalm 148 BSB | Read the Bible Online"
+title: "Psalm 148"
 linkTitle: "148"
-description: >
-  Read Psalm 148 Online | Hallelujah! Praise the LORD from the heavens; praise Him in the highest places.[^2434...
+description: "Psalm 148 (BSB): Hallelujah! Praise the LORD from the heavens; praise Him in the highest places..."
 weight: 148
 ---
 

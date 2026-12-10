@@ -1,8 +1,7 @@
 ---
-title: "Job 22 BSB | Read the Bible Online"
+title: "Job 22"
 linkTitle: "22"
-description: >
-  Read Job 22 Online | Then Eliphaz the Temanite replied...
+description: "Job 22 (BSB): Then Eliphaz the Temanite replied..."
 weight: 22
 ---
 

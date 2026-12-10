@@ -1,8 +1,7 @@
 ---
-title: "Numbers 4 BSB | Read the Bible Online"
+title: "Numbers 4"
 linkTitle: "4"
-description: >
-  Read Numbers 4 Online | Then the LORD said to Moses and Aaron...
+description: "Numbers 4 (BSB): Then the LORD said to Moses and Aaron..."
 weight: 4
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 21 BSB | Read the Bible Online"
+title: "Ezekiel 21"
 linkTitle: "21"
-description: >
-  Read Ezekiel 21 Online | And the word of the LORD came to me, saying...
+description: "Ezekiel 21 (BSB): And the word of the LORD came to me, saying..."
 weight: 21
 ---
 

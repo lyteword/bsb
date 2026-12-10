@@ -1,8 +1,7 @@
 ---
-title: "Matthew 14 BSB | Read the Bible Online"
+title: "Matthew 14"
 linkTitle: "14"
-description: >
-  Read Matthew 14 Online | At that time Herod the tetrarch heard the reports about Jesus...
+description: "Matthew 14 (BSB): At that time Herod the tetrarch heard the reports about Jesus..."
 weight: 14
 ---
 

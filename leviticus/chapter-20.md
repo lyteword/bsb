@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 20 BSB | Read the Bible Online"
+title: "Leviticus 20"
 linkTitle: "20"
-description: >
-  Read Leviticus 20 Online | Then the LORD said to Moses...
+description: "Leviticus 20 (BSB): Then the LORD said to Moses..."
 weight: 20
 ---
 

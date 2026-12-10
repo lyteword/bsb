@@ -1,8 +1,7 @@
 ---
-title: "Psalm 26 BSB | Read the Bible Online"
+title: "Psalm 26"
 linkTitle: "26"
-description: >
-  Read Psalm 26 Online | Vindicate me, O LORD! For I have walked with integrity; I have trusted in the LORD without wavering...
+description: "Psalm 26 (BSB): Vindicate me, O LORD! For I have walked with integrity; I have trusted in the LORD without wavering..."
 weight: 26
 ---
 

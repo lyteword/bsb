@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 5 BSB | Read the Bible Online"
+title: "2 Samuel 5"
 linkTitle: "5"
-description: >
-  Read 2 Samuel 5 Online | Then all the tribes of Israel came to David at Hebron and said, “Here we are, your own flesh and blood...
+description: "2 Samuel 5 (BSB): Then all the tribes of Israel came to David at Hebron and said, “Here we are, your own flesh and blood..."
 weight: 5
 ---
 

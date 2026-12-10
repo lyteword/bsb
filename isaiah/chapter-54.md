@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 54 BSB | Read the Bible Online"
+title: "Isaiah 54"
 linkTitle: "54"
-description: >
-  Read Isaiah 54 Online | “Shout for joy, O barren woman, who bears no children; break forth in song and cry aloud, you who have never travailed; because more are the children of the desolate woman than of her who has a husband,” says the LORD...
+description: "Isaiah 54 (BSB): “Shout for joy, O barren woman, who bears no children; break forth in song and cry aloud, you who have never travailed; because more are the children of the desolate woman than of her who has a husband,” says the LORD..."
 weight: 54
 ---
 

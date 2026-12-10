@@ -1,8 +1,7 @@
 ---
-title: "Jeremiah 52 BSB | Read the Bible Online"
+title: "Jeremiah 52"
 linkTitle: "52"
-description: >
-  Read Jeremiah 52 Online | Zedekiah was twenty-one years old when he became king, and he reigned in Jerusalem eleven years. His mother’s name was Hamutal daughter of Jeremiah; she was from Libnah...
+description: "Jeremiah 52 (BSB): Zedekiah was twenty-one years old when he became king, and he reigned in Jerusalem eleven years. His mother’s name was Hamutal daughter of Jeremiah; she was from Libnah..."
 weight: 52
 ---
 

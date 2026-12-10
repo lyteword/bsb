@@ -1,8 +1,7 @@
 ---
-title: "Psalm 74 BSB | Read the Bible Online"
+title: "Psalm 74"
 linkTitle: "74"
-description: >
-  Read Psalm 74 Online | Why have You rejected us forever, O God? Why does Your anger smolder against the sheep of Your pasture...
+description: "Psalm 74 (BSB): Why have You rejected us forever, O God? Why does Your anger smolder against the sheep of Your pasture..."
 weight: 74
 ---
 

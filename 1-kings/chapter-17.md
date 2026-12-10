@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 17 BSB | Read the Bible Online"
+title: "1 Kings 17"
 linkTitle: "17"
-description: >
-  Read 1 Kings 17 Online | Now Elijah the Tishbite, who was among the settlers of Gilead, said to Ahab, “As surely as the LORD, the God of Israel, lives, before whom I stand, there will be neither dew nor rain in these years except at my word!...
+description: "1 Kings 17 (BSB): Now Elijah the Tishbite, who was among the settlers of Gilead, said to Ahab, “As surely as the LORD, the God of Israel, lives, before whom I stand, there will be neither dew nor rain in these years except at my word!..."
 weight: 17
 ---
 

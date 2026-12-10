@@ -1,8 +1,7 @@
 ---
-title: "Exodus 21 BSB | Read the Bible Online"
+title: "Exodus 21"
 linkTitle: "21"
-description: >
-  Read Exodus 21 Online | “These are the ordinances that you are to set before them...
+description: "Exodus 21 (BSB): “These are the ordinances that you are to set before them..."
 weight: 21
 ---
 

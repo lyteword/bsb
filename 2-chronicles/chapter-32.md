@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 32 BSB | Read the Bible Online"
+title: "2 Chronicles 32"
 linkTitle: "32"
-description: >
-  Read 2 Chronicles 32 Online | After all these acts of faithfulness, Sennacherib king of Assyria came and invaded Judah. He laid siege to the fortified cities, intending to conquer them for himself...
+description: "2 Chronicles 32 (BSB): After all these acts of faithfulness, Sennacherib king of Assyria came and invaded Judah. He laid siege to the fortified cities, intending to conquer them for himself..."
 weight: 32
 ---
 

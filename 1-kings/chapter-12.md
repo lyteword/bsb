@@ -1,8 +1,7 @@
 ---
-title: "1 Kings 12 BSB | Read the Bible Online"
+title: "1 Kings 12"
 linkTitle: "12"
-description: >
-  Read 1 Kings 12 Online | Then Rehoboam went to Shechem, for all Israel had gone there to make him king...
+description: "1 Kings 12 (BSB): Then Rehoboam went to Shechem, for all Israel had gone there to make him king..."
 weight: 12
 ---
 

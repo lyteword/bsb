@@ -1,8 +1,7 @@
 ---
-title: "2 Kings 12 BSB | Read the Bible Online"
+title: "2 Kings 12"
 linkTitle: "12"
-description: >
-  Read 2 Kings 12 Online | In the seventh year of Jehu, Joash became king, and he reigned in Jerusalem forty years. His mother’s name was Zibiah; she was from Beersheba...
+description: "2 Kings 12 (BSB): In the seventh year of Jehu, Joash became king, and he reigned in Jerusalem forty years. His mother’s name was Zibiah; she was from Beersheba..."
 weight: 12
 ---
 

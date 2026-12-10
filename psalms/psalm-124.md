@@ -1,8 +1,7 @@
 ---
-title: "Psalm 124 BSB | Read the Bible Online"
+title: "Psalm 124"
 linkTitle: "124"
-description: >
-  Read Psalm 124 Online | If the LORD had not been on our side— let Israel now declare...
+description: "Psalm 124 (BSB): If the LORD had not been on our side— let Israel now declare..."
 weight: 124
 ---
 

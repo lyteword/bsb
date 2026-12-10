@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 8 BSB | Read the Bible Online"
+title: "Isaiah 8"
 linkTitle: "8"
-description: >
-  Read Isaiah 8 Online | Then the LORD said to me, “Take a large scroll and write on it with an ordinary stylus: Maher-shalal-hash-baz.[^2581...
+description: "Isaiah 8 (BSB): Then the LORD said to me, “Take a large scroll and write on it with an ordinary stylus: Maher-shalal-hash-baz..."
 weight: 8
 ---
 

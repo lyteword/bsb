@@ -1,8 +1,7 @@
 ---
-title: "Psalm 64 BSB | Read the Bible Online"
+title: "Psalm 64"
 linkTitle: "64"
-description: >
-  Read Psalm 64 Online | Hear, O God, my voice of complaint; preserve my life from dread of the enemy...
+description: "Psalm 64 (BSB): Hear, O God, my voice of complaint; preserve my life from dread of the enemy..."
 weight: 64
 ---
 

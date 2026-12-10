@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 5 BSB | Read the Bible Online"
+title: "Ecclesiastes 5"
 linkTitle: "5"
-description: >
-  Read Ecclesiastes 5 Online | Guard your steps when you go to the house of God. Draw near to listen rather than to offer the sacrifice of fools, who do not know that they do wrong...
+description: "Ecclesiastes 5 (BSB): Guard your steps when you go to the house of God. Draw near to listen rather than to offer the sacrifice of fools, who do not know that they do wrong..."
 weight: 5
 ---
 

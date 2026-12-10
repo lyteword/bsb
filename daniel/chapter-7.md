@@ -1,8 +1,7 @@
 ---
-title: "Daniel 7 BSB | Read the Bible Online"
+title: "Daniel 7"
 linkTitle: "7"
-description: >
-  Read Daniel 7 Online | In the first year of the reign of Belshazzar over Babylon, Daniel had a dream, and visions passed through his mind as he lay on his bed. He wrote down the dream, and this is the summary of his account...
+description: "Daniel 7 (BSB): In the first year of the reign of Belshazzar over Babylon, Daniel had a dream, and visions passed through his mind as he lay on his bed. He wrote down the dream, and this is the summary of his account..."
 weight: 7
 ---
 

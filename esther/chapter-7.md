@@ -1,8 +1,7 @@
 ---
-title: "Esther 7 BSB | Read the Bible Online"
+title: "Esther 7"
 linkTitle: "7"
-description: >
-  Read Esther 7 Online | So the king and Haman went to dine with Esther the queen...
+description: "Esther 7 (BSB): So the king and Haman went to dine with Esther the queen..."
 weight: 7
 ---
 

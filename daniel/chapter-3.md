@@ -1,8 +1,7 @@
 ---
-title: "Daniel 3 BSB | Read the Bible Online"
+title: "Daniel 3"
 linkTitle: "3"
-description: >
-  Read Daniel 3 Online | King Nebuchadnezzar made a golden statue sixty cubits high and six cubits wide, and he set it up on the plain of Dura in the province of Babylon...
+description: "Daniel 3 (BSB): King Nebuchadnezzar made a golden statue sixty cubits high and six cubits wide, and he set it up on the plain of Dura in the province of Babylon..."
 weight: 3
 ---
 

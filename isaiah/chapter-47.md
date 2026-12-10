@@ -1,8 +1,7 @@
 ---
-title: "Isaiah 47 BSB | Read the Bible Online"
+title: "Isaiah 47"
 linkTitle: "47"
-description: >
-  Read Isaiah 47 Online | “Go down and sit in the dust, O Virgin Daughter of Babylon. Sit on the ground without a throne, O Daughter of the Chaldeans! For you will no longer be called tender or delicate...
+description: "Isaiah 47 (BSB): “Go down and sit in the dust, O Virgin Daughter of Babylon. Sit on the ground without a throne, O Daughter of the Chaldeans! For you will no longer be called tender or delicate..."
 weight: 47
 ---
 

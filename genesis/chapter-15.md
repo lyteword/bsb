@@ -1,8 +1,7 @@
 ---
-title: "Genesis 15 BSB | Read the Bible Online"
+title: "Genesis 15"
 linkTitle: "15"
-description: >
-  Read Genesis 15 Online | After these events, the word of the LORD came to Abram in a vision: “Do not be afraid, Abram. I am your shield, your very great reward....
+description: "Genesis 15 (BSB): After these events, the word of the LORD came to Abram in a vision: “Do not be afraid, Abram. I am your shield, your very great reward..."
 weight: 15
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 5 BSB | Read the Bible Online"
+title: "Proverbs 5"
 linkTitle: "5"
-description: >
-  Read Proverbs 5 Online | My son, pay attention to my wisdom; incline your ear to my insight...
+description: "Proverbs 5 (BSB): My son, pay attention to my wisdom; incline your ear to my insight..."
 weight: 5
 ---
 

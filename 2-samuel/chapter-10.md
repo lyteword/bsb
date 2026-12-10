@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 10 BSB | Read the Bible Online"
+title: "2 Samuel 10"
 linkTitle: "10"
-description: >
-  Read 2 Samuel 10 Online | Some time later, the king of the Ammonites died and was succeeded by his son Hanun...
+description: "2 Samuel 10 (BSB): Some time later, the king of the Ammonites died and was succeeded by his son Hanun..."
 weight: 10
 ---
 

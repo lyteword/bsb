@@ -1,8 +1,7 @@
 ---
-title: "Deuteronomy 26 BSB | Read the Bible Online"
+title: "Deuteronomy 26"
 linkTitle: "26"
-description: >
-  Read Deuteronomy 26 Online | When you enter the land that the LORD your God is giving you as an inheritance, and you take possession of it and settle in it...
+description: "Deuteronomy 26 (BSB): When you enter the land that the LORD your God is giving you as an inheritance, and you take possession of it and settle in it..."
 weight: 26
 ---
 

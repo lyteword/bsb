@@ -1,8 +1,7 @@
 ---
-title: "Romans 7 BSB | Read the Bible Online"
+title: "Romans 7"
 linkTitle: "7"
-description: >
-  Read Romans 7 Online | Do you not know, brothers (for I am speaking to those who know the law), that the law has authority over a man only as long as he lives...
+description: "Romans 7 (BSB): Do you not know, brothers (for I am speaking to those who know the law), that the law has authority over a man only as long as he lives..."
 weight: 7
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Judges 9 BSB | Read the Bible Online"
+title: "Judges 9"
 linkTitle: "9"
-description: >
-  Read Judges 9 Online | Now Abimelech son of Jerubbaal went to his mother’s brothers at Shechem and said to them and to all the clan of his mother...
+description: "Judges 9 (BSB): Now Abimelech son of Jerubbaal went to his mother’s brothers at Shechem and said to them and to all the clan of his mother..."
 weight: 9
 ---
 

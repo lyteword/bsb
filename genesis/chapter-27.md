@@ -1,8 +1,7 @@
 ---
-title: "Genesis 27 BSB | Read the Bible Online"
+title: "Genesis 27"
 linkTitle: "27"
-description: >
-  Read Genesis 27 Online | When Isaac was old and his eyes were so weak that he could no longer see, he called his older son Esau and said to him, “My son.” “Here I am,” Esau replied...
+description: "Genesis 27 (BSB): When Isaac was old and his eyes were so weak that he could no longer see, he called his older son Esau and said to him, “My son.” “Here I am,” Esau replied..."
 weight: 27
 ---
 

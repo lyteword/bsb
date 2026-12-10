@@ -1,8 +1,7 @@
 ---
-title: "Exodus 39 BSB | Read the Bible Online"
+title: "Exodus 39"
 linkTitle: "39"
-description: >
-  Read Exodus 39 Online | From the blue, purple, and scarlet yarn they made specially woven garments for ministry in the sanctuary, as well as the holy garments for Aaron, just as the LORD had commanded Moses...
+description: "Exodus 39 (BSB): From the blue, purple, and scarlet yarn they made specially woven garments for ministry in the sanctuary, as well as the holy garments for Aaron, just as the LORD had commanded Moses..."
 weight: 39
 ---
 
