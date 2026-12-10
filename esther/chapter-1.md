@@ -1,8 +1,7 @@
 ---
-title: "Esther 1 BSB | Read the Bible Online"
+title: "Esther 1"
 linkTitle: "1"
-description: >
-  Read Esther 1 Online | This is what happened in the days of Xerxes, who reigned over 127 provinces from India to Cush.[^2034...
+description: "Esther 1 (BSB): This is what happened in the days of Xerxes, who reigned over 127 provinces from India to Cush..."
 weight: 1
 ---
 

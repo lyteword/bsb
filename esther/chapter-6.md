@@ -1,8 +1,7 @@
 ---
-title: "Esther 6 BSB | Read the Bible Online"
+title: "Esther 6"
 linkTitle: "6"
-description: >
-  Read Esther 6 Online | That night sleep escaped the king; so he ordered the Book of Records, the Chronicles, to be brought in and read to him...
+description: "Esther 6 (BSB): That night sleep escaped the king; so he ordered the Book of Records, the Chronicles, to be brought in and read to him..."
 weight: 6
 ---
 
