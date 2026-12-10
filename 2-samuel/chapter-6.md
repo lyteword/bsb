@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 6 BSB | Read the Bible Online"
+title: "2 Samuel 6"
 linkTitle: "6"
-description: >
-  Read 2 Samuel 6 Online | David again assembled the chosen men of Israel, thirty thousand in all...
+description: "2 Samuel 6 (BSB): David again assembled the chosen men of Israel, thirty thousand in all..."
 weight: 6
 ---
 

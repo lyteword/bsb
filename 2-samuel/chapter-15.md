@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 15 BSB | Read the Bible Online"
+title: "2 Samuel 15"
 linkTitle: "15"
-description: >
-  Read 2 Samuel 15 Online | Some time later, Absalom provided for himself a chariot with horses and fifty men to run ahead of him...
+description: "2 Samuel 15 (BSB): Some time later, Absalom provided for himself a chariot with horses and fifty men to run ahead of him..."
 weight: 15
 ---
 

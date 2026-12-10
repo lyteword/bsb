@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 22 BSB | Read the Bible Online"
+title: "2 Samuel 22"
 linkTitle: "22"
-description: >
-  Read 2 Samuel 22 Online | And David sang this song to the LORD on the day the LORD had delivered him from the hand of all his enemies and from the hand of Saul...
+description: "2 Samuel 22 (BSB): And David sang this song to the LORD on the day the LORD had delivered him from the hand of all his enemies and from the hand of Saul..."
 weight: 22
 ---
 

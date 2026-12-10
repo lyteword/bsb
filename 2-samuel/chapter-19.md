@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 19 BSB | Read the Bible Online"
+title: "2 Samuel 19"
 linkTitle: "19"
-description: >
-  Read 2 Samuel 19 Online | Then it was reported to Joab, “The king is weeping and mourning over Absalom....
+description: "2 Samuel 19 (BSB): Then it was reported to Joab, “The king is weeping and mourning over Absalom..."
 weight: 19
 ---
 

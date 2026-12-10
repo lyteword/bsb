@@ -1,8 +1,7 @@
 ---
-title: "2 Samuel 11 BSB | Read the Bible Online"
+title: "2 Samuel 11"
 linkTitle: "11"
-description: >
-  Read 2 Samuel 11 Online | In the spring, at the time when kings march out to war, David sent out Joab and his servants with the whole army of Israel. They destroyed the Ammonites and besieged Rabbah, but David remained in Jerusalem...
+description: "2 Samuel 11 (BSB): In the spring, at the time when kings march out to war, David sent out Joab and his servants with the whole army of Israel. They destroyed the Ammonites and besieged Rabbah, but David remained in Jerusalem..."
 weight: 11
 ---
 
