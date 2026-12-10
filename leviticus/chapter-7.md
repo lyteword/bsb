@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 7 BSB | Read the Bible Online"
+title: "Leviticus 7"
 linkTitle: "7"
-description: >
-  Read Leviticus 7 Online | “Now this is the law of the guilt offering, which is most holy...
+description: "Leviticus 7 (BSB): “Now this is the law of the guilt offering, which is most holy..."
 weight: 7
 ---
 

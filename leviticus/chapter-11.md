@@ -1,8 +1,7 @@
 ---
-title: "Leviticus 11 BSB | Read the Bible Online"
+title: "Leviticus 11"
 linkTitle: "11"
-description: >
-  Read Leviticus 11 Online | The LORD spoke again to Moses and Aaron, telling them...
+description: "Leviticus 11 (BSB): The LORD spoke again to Moses and Aaron, telling them..."
 weight: 11
 ---
 
