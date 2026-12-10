@@ -1,8 +1,7 @@
 ---
-title: "Micah 3 BSB | Read the Bible Online"
+title: "Micah 3"
 linkTitle: "3"
-description: >
-  Read Micah 3 Online | Then I said: “Hear now, O leaders of Jacob, you rulers of the house of Israel. Should you not know justice...
+description: "Micah 3 (BSB): Then I said: “Hear now, O leaders of Jacob, you rulers of the house of Israel. Should you not know justice..."
 weight: 3
 ---
 
