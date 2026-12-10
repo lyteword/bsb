@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 1 BSB | Read the Bible Online"
+title: "2 Corinthians 1"
 linkTitle: "1"
-description: >
-  Read 2 Corinthians 1 Online | Paul, an apostle of Christ Jesus by the will of God, and Timothy our brother, To the church of God in Corinth, together with all the saints throughout Achaia...
+description: "2 Corinthians 1 (BSB): Paul, an apostle of Christ Jesus by the will of God, and Timothy our brother, To the church of God in Corinth, together with all the saints throughout Achaia..."
 weight: 1
 ---
 

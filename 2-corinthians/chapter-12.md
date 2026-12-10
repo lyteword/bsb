@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 12 BSB | Read the Bible Online"
+title: "2 Corinthians 12"
 linkTitle: "12"
-description: >
-  Read 2 Corinthians 12 Online | I must go on boasting. Although there is nothing to gain, I will go on to visions and revelations from the Lord...
+description: "2 Corinthians 12 (BSB): I must go on boasting. Although there is nothing to gain, I will go on to visions and revelations from the Lord..."
 weight: 12
 ---
 

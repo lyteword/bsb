@@ -1,8 +1,7 @@
 ---
-title: "2 Corinthians 3 BSB | Read the Bible Online"
+title: "2 Corinthians 3"
 linkTitle: "3"
-description: >
-  Read 2 Corinthians 3 Online | Are we beginning to commend ourselves again? Or do we need, like some people, letters of recommendation to you or from you...
+description: "2 Corinthians 3 (BSB): Are we beginning to commend ourselves again? Or do we need, like some people, letters of recommendation to you or from you..."
 weight: 3
 ---
 
