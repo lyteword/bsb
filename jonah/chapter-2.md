@@ -1,8 +1,7 @@
 ---
-title: "Jonah 2 BSB | Read the Bible Online"
+title: "Jonah 2"
 linkTitle: "2"
-description: >
-  Read Jonah 2 Online | From inside the fish, Jonah prayed to the LORD his God...
+description: "Jonah 2 (BSB): From inside the fish, Jonah prayed to the LORD his God..."
 weight: 2
 ---
 
