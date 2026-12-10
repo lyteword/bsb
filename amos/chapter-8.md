@@ -1,8 +1,7 @@
 ---
-title: "Amos 8 BSB | Read the Bible Online"
+title: "Amos 8"
 linkTitle: "8"
-description: >
-  Read Amos 8 Online | This is what the Lord GOD showed me: I saw a basket of summer fruit.[^3384...
+description: "Amos 8 (BSB): This is what the Lord GOD showed me: I saw a basket of summer fruit..."
 weight: 8
 ---
 

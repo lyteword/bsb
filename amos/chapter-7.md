@@ -1,8 +1,7 @@
 ---
-title: "Amos 7 BSB | Read the Bible Online"
+title: "Amos 7"
 linkTitle: "7"
-description: >
-  Read Amos 7 Online | This is what the Lord GOD showed me: He was preparing swarms of locusts just after the king’s harvest, as the late spring crop was coming up.[^3380...
+description: "Amos 7 (BSB): This is what the Lord GOD showed me: He was preparing swarms of locusts just after the king’s harvest, as the late spring crop was coming up..."
 weight: 7
 ---
 
