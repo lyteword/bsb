@@ -1,8 +1,7 @@
 ---
-title: "Psalm 150 BSB | Read the Bible Online"
+title: "Psalm 150"
 linkTitle: "150"
-description: >
-  Read Psalm 150 Online | Hallelujah! Praise God in His sanctuary. Praise Him in His mighty heavens.[^2437...
+description: "Psalm 150 (BSB): Hallelujah! Praise God in His sanctuary. Praise Him in His mighty heavens..."
 weight: 150
 ---
 

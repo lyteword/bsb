@@ -1,8 +1,7 @@
 ---
-title: "Psalm 95 BSB | Read the Bible Online"
+title: "Psalm 95"
 linkTitle: "95"
-description: >
-  Read Psalm 95 Online | Come, let us sing for joy to the LORD; let us shout to the Rock of our salvation...
+description: "Psalm 95 (BSB): Come, let us sing for joy to the LORD; let us shout to the Rock of our salvation..."
 weight: 95
 ---
 

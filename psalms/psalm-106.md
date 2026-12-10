@@ -1,8 +1,7 @@
 ---
-title: "Psalm 106 BSB | Read the Bible Online"
+title: "Psalm 106"
 linkTitle: "106"
-description: >
-  Read Psalm 106 Online | Hallelujah! Give thanks to the LORD, for He is good; His loving devotion endures forever...
+description: "Psalm 106 (BSB): Hallelujah! Give thanks to the LORD, for He is good; His loving devotion endures forever..."
 weight: 106
 ---
 

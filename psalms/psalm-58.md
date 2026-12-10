@@ -1,8 +1,7 @@
 ---
-title: "Psalm 58 BSB | Read the Bible Online"
+title: "Psalm 58"
 linkTitle: "58"
-description: >
-  Read Psalm 58 Online | Do you indeed speak justly, O rulers? Do you judge uprightly, O sons of men...
+description: "Psalm 58 (BSB): Do you indeed speak justly, O rulers? Do you judge uprightly, O sons of men..."
 weight: 58
 ---
 

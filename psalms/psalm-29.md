@@ -1,8 +1,7 @@
 ---
-title: "Psalm 29 BSB | Read the Bible Online"
+title: "Psalm 29"
 linkTitle: "29"
-description: >
-  Read Psalm 29 Online | Ascribe to the LORD, O heavenly beings, ascribe to the LORD glory and strength...
+description: "Psalm 29 (BSB): Ascribe to the LORD, O heavenly beings, ascribe to the LORD glory and strength..."
 weight: 29
 ---
 

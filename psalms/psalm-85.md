@@ -1,8 +1,7 @@
 ---
-title: "Psalm 85 BSB | Read the Bible Online"
+title: "Psalm 85"
 linkTitle: "85"
-description: >
-  Read Psalm 85 Online | You showed favor to Your land, O LORD; You restored Jacob from captivity.[^2329...
+description: "Psalm 85 (BSB): You showed favor to Your land, O LORD; You restored Jacob from captivity..."
 weight: 85
 ---
 

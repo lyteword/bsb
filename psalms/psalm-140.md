@@ -1,8 +1,7 @@
 ---
-title: "Psalm 140 BSB | Read the Bible Online"
+title: "Psalm 140"
 linkTitle: "140"
-description: >
-  Read Psalm 140 Online | Rescue me, O LORD, from evil men. Protect me from men of violence...
+description: "Psalm 140 (BSB): Rescue me, O LORD, from evil men. Protect me from men of violence..."
 weight: 140
 ---
 

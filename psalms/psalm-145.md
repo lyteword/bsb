@@ -1,8 +1,7 @@
 ---
-title: "Psalm 145 BSB | Read the Bible Online"
+title: "Psalm 145"
 linkTitle: "145"
-description: >
-  Read Psalm 145 Online | I will exalt You, my God and King; I will bless Your name forever and ever...
+description: "Psalm 145 (BSB): I will exalt You, my God and King; I will bless Your name forever and ever..."
 weight: 145
 ---
 

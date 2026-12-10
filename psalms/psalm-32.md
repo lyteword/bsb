@@ -1,8 +1,7 @@
 ---
-title: "Psalm 32 BSB | Read the Bible Online"
+title: "Psalm 32"
 linkTitle: "32"
-description: >
-  Read Psalm 32 Online | Blessed is he whose transgressions are forgiven, whose sins are covered.[^2210...
+description: "Psalm 32 (BSB): Blessed is he whose transgressions are forgiven, whose sins are covered..."
 weight: 32
 ---
 

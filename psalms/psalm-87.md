@@ -1,8 +1,7 @@
 ---
-title: "Psalm 87 BSB | Read the Bible Online"
+title: "Psalm 87"
 linkTitle: "87"
-description: >
-  Read Psalm 87 Online | He has founded His city on the holy mountains.[^2330...
+description: "Psalm 87 (BSB): He has founded His city on the holy mountains..."
 weight: 87
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 60 BSB | Read the Bible Online"
+title: "Psalm 60"
 linkTitle: "60"
-description: >
-  Read Psalm 60 Online | You have rejected us, O God; You have broken us; You have been angry; restore us...
+description: "Psalm 60 (BSB): You have rejected us, O God; You have broken us; You have been angry; restore us..."
 weight: 60
 ---
 

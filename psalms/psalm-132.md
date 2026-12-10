@@ -1,8 +1,7 @@
 ---
-title: "Psalm 132 BSB | Read the Bible Online"
+title: "Psalm 132"
 linkTitle: "132"
-description: >
-  Read Psalm 132 Online | O LORD, remember on behalf of David all the hardships he endured...
+description: "Psalm 132 (BSB): O LORD, remember on behalf of David all the hardships he endured..."
 weight: 132
 ---
 

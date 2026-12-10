@@ -1,8 +1,7 @@
 ---
-title: "Psalm 17 BSB | Read the Bible Online"
+title: "Psalm 17"
 linkTitle: "17"
-description: >
-  Read Psalm 17 Online | Hear, O LORD, my righteous plea; listen to my cry. Give ear to my prayer— it comes from lips free of deceit...
+description: "Psalm 17 (BSB): Hear, O LORD, my righteous plea; listen to my cry. Give ear to my prayer— it comes from lips free of deceit..."
 weight: 17
 ---
 

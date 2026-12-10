@@ -1,8 +1,7 @@
 ---
-title: "Psalm 22 BSB | Read the Bible Online"
+title: "Psalm 22"
 linkTitle: "22"
-description: >
-  Read Psalm 22 Online | My God, my God, why have You forsaken me? Why are You so far from saving me, so far from my words of groaning...
+description: "Psalm 22 (BSB): My God, my God, why have You forsaken me? Why are You so far from saving me, so far from my words of groaning..."
 weight: 22
 ---
 

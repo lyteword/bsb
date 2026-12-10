@@ -1,8 +1,7 @@
 ---
-title: "Psalm 78 BSB | Read the Bible Online"
+title: "Psalm 78"
 linkTitle: "78"
-description: >
-  Read Psalm 78 Online | Give ear, O my people, to my instruction; listen to the words of my mouth...
+description: "Psalm 78 (BSB): Give ear, O my people, to my instruction; listen to the words of my mouth..."
 weight: 78
 ---
 

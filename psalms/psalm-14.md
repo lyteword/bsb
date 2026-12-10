@@ -1,8 +1,7 @@
 ---
-title: "Psalm 14 BSB | Read the Bible Online"
+title: "Psalm 14"
 linkTitle: "14"
-description: >
-  Read Psalm 14 Online | The fool says in his heart, “There is no God.” They are corrupt; their acts are vile. There is no one who does good...
+description: "Psalm 14 (BSB): The fool says in his heart, “There is no God.” They are corrupt; their acts are vile. There is no one who does good..."
 weight: 14
 ---
 

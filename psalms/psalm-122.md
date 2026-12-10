@@ -1,8 +1,7 @@
 ---
-title: "Psalm 122 BSB | Read the Bible Online"
+title: "Psalm 122"
 linkTitle: "122"
-description: >
-  Read Psalm 122 Online | I was glad when they said to me, “Let us go to the house of the LORD....
+description: "Psalm 122 (BSB): I was glad when they said to me, “Let us go to the house of the LORD..."
 weight: 122
 ---
 

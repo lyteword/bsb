@@ -1,8 +1,7 @@
 ---
-title: "Psalm 135 BSB | Read the Bible Online"
+title: "Psalm 135"
 linkTitle: "135"
-description: >
-  Read Psalm 135 Online | Hallelujah! Praise the name of the LORD. Give praise, O servants of the LORD...
+description: "Psalm 135 (BSB): Hallelujah! Praise the name of the LORD. Give praise, O servants of the LORD..."
 weight: 135
 ---
 

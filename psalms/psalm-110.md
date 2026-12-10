@@ -1,8 +1,7 @@
 ---
-title: "Psalm 110 BSB | Read the Bible Online"
+title: "Psalm 110"
 linkTitle: "110"
-description: >
-  Read Psalm 110 Online | The LORD said to my Lord: “Sit at My right hand until I make Your enemies a footstool for Your feet.”[^2377...
+description: "Psalm 110 (BSB): The LORD said to my Lord: “Sit at My right hand until I make Your enemies a footstool for Your feet.”..."
 weight: 110
 ---
 

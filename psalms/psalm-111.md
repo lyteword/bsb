@@ -1,8 +1,7 @@
 ---
-title: "Psalm 111 BSB | Read the Bible Online"
+title: "Psalm 111"
 linkTitle: "111"
-description: >
-  Read Psalm 111 Online | Hallelujah! I will give thanks to the LORD with all my heart in the council of the upright and in the assembly...
+description: "Psalm 111 (BSB): Hallelujah! I will give thanks to the LORD with all my heart in the council of the upright and in the assembly..."
 weight: 111
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 43 BSB | Read the Bible Online"
+title: "Psalm 43"
 linkTitle: "43"
-description: >
-  Read Psalm 43 Online | Vindicate me, O God, and plead my case against an ungodly nation; deliver me from deceitful and unjust men...
+description: "Psalm 43 (BSB): Vindicate me, O God, and plead my case against an ungodly nation; deliver me from deceitful and unjust men..."
 weight: 43
 ---
 

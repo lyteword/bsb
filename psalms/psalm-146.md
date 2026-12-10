@@ -1,8 +1,7 @@
 ---
-title: "Psalm 146 BSB | Read the Bible Online"
+title: "Psalm 146"
 linkTitle: "146"
-description: >
-  Read Psalm 146 Online | Hallelujah! Praise the LORD, O my soul...
+description: "Psalm 146 (BSB): Hallelujah! Praise the LORD, O my soul..."
 weight: 146
 ---
 

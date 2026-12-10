@@ -1,8 +1,7 @@
 ---
-title: "Psalm 38 BSB | Read the Bible Online"
+title: "Psalm 38"
 linkTitle: "38"
-description: >
-  Read Psalm 38 Online | O LORD, do not rebuke me in Your anger or discipline me in Your wrath...
+description: "Psalm 38 (BSB): O LORD, do not rebuke me in Your anger or discipline me in Your wrath..."
 weight: 38
 ---
 

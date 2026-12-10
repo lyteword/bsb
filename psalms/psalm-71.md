@@ -1,8 +1,7 @@
 ---
-title: "Psalm 71 BSB | Read the Bible Online"
+title: "Psalm 71"
 linkTitle: "71"
-description: >
-  Read Psalm 71 Online | In You, O LORD, I have taken refuge; let me never be put to shame...
+description: "Psalm 71 (BSB): In You, O LORD, I have taken refuge; let me never be put to shame..."
 weight: 71
 ---
 

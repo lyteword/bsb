@@ -1,8 +1,7 @@
 ---
-title: "Psalm 143 BSB | Read the Bible Online"
+title: "Psalm 143"
 linkTitle: "143"
-description: >
-  Read Psalm 143 Online | O LORD, hear my prayer. In Your faithfulness, give ear to my plea; in Your righteousness, answer me...
+description: "Psalm 143 (BSB): O LORD, hear my prayer. In Your faithfulness, give ear to my plea; in Your righteousness, answer me..."
 weight: 143
 ---
 

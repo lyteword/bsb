@@ -1,8 +1,7 @@
 ---
-title: "Psalm 125 BSB | Read the Bible Online"
+title: "Psalm 125"
 linkTitle: "125"
-description: >
-  Read Psalm 125 Online | Those who trust in the LORD are like Mount Zion. It cannot be moved; it abides forever...
+description: "Psalm 125 (BSB): Those who trust in the LORD are like Mount Zion. It cannot be moved; it abides forever..."
 weight: 125
 ---
 

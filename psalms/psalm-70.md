@@ -1,8 +1,7 @@
 ---
-title: "Psalm 70 BSB | Read the Bible Online"
+title: "Psalm 70"
 linkTitle: "70"
-description: >
-  Read Psalm 70 Online | Make haste, O God, to deliver me! Hurry, O LORD, to help me...
+description: "Psalm 70 (BSB): Make haste, O God, to deliver me! Hurry, O LORD, to help me..."
 weight: 70
 ---
 

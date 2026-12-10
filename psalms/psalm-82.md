@@ -1,8 +1,7 @@
 ---
-title: "Psalm 82 BSB | Read the Bible Online"
+title: "Psalm 82"
 linkTitle: "82"
-description: >
-  Read Psalm 82 Online | God presides in the divine assembly; He renders judgment among the gods...
+description: "Psalm 82 (BSB): God presides in the divine assembly; He renders judgment among the gods..."
 weight: 82
 ---
 

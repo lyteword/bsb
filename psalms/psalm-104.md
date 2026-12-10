@@ -1,8 +1,7 @@
 ---
-title: "Psalm 104 BSB | Read the Bible Online"
+title: "Psalm 104"
 linkTitle: "104"
-description: >
-  Read Psalm 104 Online | Bless the LORD, O my soul! O LORD my God, You are very great; You are clothed with splendor and majesty...
+description: "Psalm 104 (BSB): Bless the LORD, O my soul! O LORD my God, You are very great; You are clothed with splendor and majesty..."
 weight: 104
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Psalm 126 BSB | Read the Bible Online"
+title: "Psalm 126"
 linkTitle: "126"
-description: >
-  Read Psalm 126 Online | When the LORD restored the captives of Zion, we were like dreamers.[^2407...
+description: "Psalm 126 (BSB): When the LORD restored the captives of Zion, we were like dreamers..."
 weight: 126
 ---
 

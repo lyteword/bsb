@@ -1,8 +1,7 @@
 ---
-title: "Psalm 3 BSB | Read the Bible Online"
+title: "Psalm 3"
 linkTitle: "3"
-description: >
-  Read Psalm 3 Online | O LORD, how my foes have increased! How many rise up against me...
+description: "Psalm 3 (BSB): O LORD, how my foes have increased! How many rise up against me..."
 weight: 3
 ---
 

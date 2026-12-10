@@ -1,8 +1,7 @@
 ---
-title: "Psalm 21 BSB | Read the Bible Online"
+title: "Psalm 21"
 linkTitle: "21"
-description: >
-  Read Psalm 21 Online | O LORD, the king rejoices in Your strength. How greatly he exults in Your salvation...
+description: "Psalm 21 (BSB): O LORD, the king rejoices in Your strength. How greatly he exults in Your salvation..."
 weight: 21
 ---
 

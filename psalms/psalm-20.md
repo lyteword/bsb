@@ -1,8 +1,7 @@
 ---
-title: "Psalm 20 BSB | Read the Bible Online"
+title: "Psalm 20"
 linkTitle: "20"
-description: >
-  Read Psalm 20 Online | May the LORD answer you in the day of trouble; may the name of the God of Jacob protect you...
+description: "Psalm 20 (BSB): May the LORD answer you in the day of trouble; may the name of the God of Jacob protect you..."
 weight: 20
 ---
 

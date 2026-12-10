@@ -1,8 +1,7 @@
 ---
-title: "Psalm 72 BSB | Read the Bible Online"
+title: "Psalm 72"
 linkTitle: "72"
-description: >
-  Read Psalm 72 Online | Endow the king with Your justice, O God, and the son of the king with Your righteousness...
+description: "Psalm 72 (BSB): Endow the king with Your justice, O God, and the son of the king with Your righteousness..."
 weight: 72
 ---
 

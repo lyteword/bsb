@@ -1,8 +1,7 @@
 ---
-title: "Psalm 2 BSB | Read the Bible Online"
+title: "Psalm 2"
 linkTitle: "2"
-description: >
-  Read Psalm 2 Online | Why do the nations rage and the peoples plot in vain...
+description: "Psalm 2 (BSB): Why do the nations rage and the peoples plot in vain..."
 weight: 2
 ---
 

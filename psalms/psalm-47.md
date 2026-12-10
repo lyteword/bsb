@@ -1,8 +1,7 @@
 ---
-title: "Psalm 47 BSB | Read the Bible Online"
+title: "Psalm 47"
 linkTitle: "47"
-description: >
-  Read Psalm 47 Online | Clap your hands, all you peoples; shout unto God with a voice of triumph...
+description: "Psalm 47 (BSB): Clap your hands, all you peoples; shout unto God with a voice of triumph..."
 weight: 47
 ---
 

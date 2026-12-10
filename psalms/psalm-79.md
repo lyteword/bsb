@@ -1,8 +1,7 @@
 ---
-title: "Psalm 79 BSB | Read the Bible Online"
+title: "Psalm 79"
 linkTitle: "79"
-description: >
-  Read Psalm 79 Online | The nations, O God, have invaded Your inheritance; they have defiled Your holy temple and reduced Jerusalem to rubble...
+description: "Psalm 79 (BSB): The nations, O God, have invaded Your inheritance; they have defiled Your holy temple and reduced Jerusalem to rubble..."
 weight: 79
 ---
 

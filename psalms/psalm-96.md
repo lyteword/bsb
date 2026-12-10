@@ -1,8 +1,7 @@
 ---
-title: "Psalm 96 BSB | Read the Bible Online"
+title: "Psalm 96"
 linkTitle: "96"
-description: >
-  Read Psalm 96 Online | Sing to the LORD a new song; sing to the LORD, all the earth...
+description: "Psalm 96 (BSB): Sing to the LORD a new song; sing to the LORD, all the earth..."
 weight: 96
 ---
 

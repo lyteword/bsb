@@ -1,8 +1,7 @@
 ---
-title: "Psalm 11 BSB | Read the Bible Online"
+title: "Psalm 11"
 linkTitle: "11"
-description: >
-  Read Psalm 11 Online | In the LORD I take refuge. How then can you say to me: “Flee like a bird to your mountain...
+description: "Psalm 11 (BSB): In the LORD I take refuge. How then can you say to me: “Flee like a bird to your mountain..."
 weight: 11
 ---
 

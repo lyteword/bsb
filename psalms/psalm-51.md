@@ -1,8 +1,7 @@
 ---
-title: "Psalm 51 BSB | Read the Bible Online"
+title: "Psalm 51"
 linkTitle: "51"
-description: >
-  Read Psalm 51 Online | Have mercy on me, O God, according to Your loving devotion; according to Your great compassion, blot out my transgressions...
+description: "Psalm 51 (BSB): Have mercy on me, O God, according to Your loving devotion; according to Your great compassion, blot out my transgressions..."
 weight: 51
 ---
 
