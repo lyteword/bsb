@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 16 BSB | Read the Bible Online"
+title: "1 Chronicles 16"
 linkTitle: "16"
-description: >
-  Read 1 Chronicles 16 Online | So they brought the ark of God and placed it inside the tent that David had pitched for it. And they presented burnt offerings and peace offerings before God...
+description: "1 Chronicles 16 (BSB): So they brought the ark of God and placed it inside the tent that David had pitched for it. And they presented burnt offerings and peace offerings before God..."
 weight: 16
 ---
 

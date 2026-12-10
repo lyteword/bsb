@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 25 BSB | Read the Bible Online"
+title: "1 Chronicles 25"
 linkTitle: "25"
-description: >
-  Read 1 Chronicles 25 Online | Additionally, David and the commanders of the army set apart some of the sons of Asaph, Heman, and Jeduthun to prophesy with the accompaniment of lyres, harps, and cymbals. The following is the list of the men who performed this service...
+description: "1 Chronicles 25 (BSB): Additionally, David and the commanders of the army set apart some of the sons of Asaph, Heman, and Jeduthun to prophesy with the accompaniment of lyres, harps, and cymbals. The following is the list of the men who performed this service..."
 weight: 25
 ---
 

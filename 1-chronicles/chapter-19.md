@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 19 BSB | Read the Bible Online"
+title: "1 Chronicles 19"
 linkTitle: "19"
-description: >
-  Read 1 Chronicles 19 Online | Some time later, Nahash king of the Ammonites died and was succeeded by his son...
+description: "1 Chronicles 19 (BSB): Some time later, Nahash king of the Ammonites died and was succeeded by his son..."
 weight: 19
 ---
 

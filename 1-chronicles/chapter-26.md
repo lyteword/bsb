@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 26 BSB | Read the Bible Online"
+title: "1 Chronicles 26"
 linkTitle: "26"
-description: >
-  Read 1 Chronicles 26 Online | These were the divisions of the gatekeepers: From the Korahites: Meshelemiah son of Kore, one of the sons of Asaph...
+description: "1 Chronicles 26 (BSB): These were the divisions of the gatekeepers: From the Korahites: Meshelemiah son of Kore, one of the sons of Asaph..."
 weight: 26
 ---
 

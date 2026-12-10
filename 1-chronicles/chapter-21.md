@@ -1,8 +1,7 @@
 ---
-title: "1 Chronicles 21 BSB | Read the Bible Online"
+title: "1 Chronicles 21"
 linkTitle: "21"
-description: >
-  Read 1 Chronicles 21 Online | Then Satan rose up against Israel and incited David to take a census of Israel...
+description: "1 Chronicles 21 (BSB): Then Satan rose up against Israel and incited David to take a census of Israel..."
 weight: 21
 ---
 
