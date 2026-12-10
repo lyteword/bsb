@@ -1,8 +1,7 @@
 ---
-title: "Mark 8 BSB | Read the Bible Online"
+title: "Mark 8"
 linkTitle: "8"
-description: >
-  Read Mark 8 Online | In those days the crowd once again became very large, and they had nothing to eat. Jesus called the disciples to Him and said...
+description: "Mark 8 (BSB): In those days the crowd once again became very large, and they had nothing to eat. Jesus called the disciples to Him and said..."
 weight: 8
 ---
 

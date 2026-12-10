@@ -1,8 +1,7 @@
 ---
-title: "Mark 7 BSB | Read the Bible Online"
+title: "Mark 7"
 linkTitle: "7"
-description: >
-  Read Mark 7 Online | Then the Pharisees and some of the scribes who had come from Jerusalem gathered around Jesus...
+description: "Mark 7 (BSB): Then the Pharisees and some of the scribes who had come from Jerusalem gathered around Jesus..."
 weight: 7
 ---
 

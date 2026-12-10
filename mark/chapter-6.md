@@ -1,8 +1,7 @@
 ---
-title: "Mark 6 BSB | Read the Bible Online"
+title: "Mark 6"
 linkTitle: "6"
-description: >
-  Read Mark 6 Online | Jesus went on from there and came to His hometown, accompanied by His disciples...
+description: "Mark 6 (BSB): Jesus went on from there and came to His hometown, accompanied by His disciples..."
 weight: 6
 ---
 

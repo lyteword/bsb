@@ -1,8 +1,7 @@
 ---
-title: "Mark 1 BSB | Read the Bible Online"
+title: "Mark 1"
 linkTitle: "1"
-description: >
-  Read Mark 1 Online | This is the beginning of the gospel of Jesus Christ, the Son of God.[^3736...
+description: "Mark 1 (BSB): This is the beginning of the gospel of Jesus Christ, the Son of God..."
 weight: 1
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Mark 2 BSB | Read the Bible Online"
+title: "Mark 2"
 linkTitle: "2"
-description: >
-  Read Mark 2 Online | A few days later Jesus went back to Capernaum. And when the people heard that He was home...
+description: "Mark 2 (BSB): A few days later Jesus went back to Capernaum. And when the people heard that He was home..."
 weight: 2
 ---
 
