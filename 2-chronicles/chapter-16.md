@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 16 BSB | Read the Bible Online"
+title: "2 Chronicles 16"
 linkTitle: "16"
-description: >
-  Read 2 Chronicles 16 Online | In the thirty-sixth year of Asa’s reign, Baasha king of Israel went up against Judah and fortified Ramah to prevent anyone from leaving or entering the territory of Asa king of Judah...
+description: "2 Chronicles 16 (BSB): In the thirty-sixth year of Asa’s reign, Baasha king of Israel went up against Judah and fortified Ramah to prevent anyone from leaving or entering the territory of Asa king of Judah..."
 weight: 16
 ---
 

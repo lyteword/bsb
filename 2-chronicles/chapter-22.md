@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 22 BSB | Read the Bible Online"
+title: "2 Chronicles 22"
 linkTitle: "22"
-description: >
-  Read 2 Chronicles 22 Online | Then the people of Jerusalem made Ahaziah, the youngest son of Jehoram, king in his place, since the raiders who had come into the camp with the Arabs had killed all the older sons. So Ahaziah son of Jehoram became king of Judah...
+description: "2 Chronicles 22 (BSB): Then the people of Jerusalem made Ahaziah, the youngest son of Jehoram, king in his place, since the raiders who had come into the camp with the Arabs had killed all the older sons. So Ahaziah son of Jehoram became king of Judah..."
 weight: 22
 ---
 

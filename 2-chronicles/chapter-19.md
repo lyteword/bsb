@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 19 BSB | Read the Bible Online"
+title: "2 Chronicles 19"
 linkTitle: "19"
-description: >
-  Read 2 Chronicles 19 Online | When Jehoshaphat king of Judah had returned safely to his home in Jerusalem...
+description: "2 Chronicles 19 (BSB): When Jehoshaphat king of Judah had returned safely to his home in Jerusalem..."
 weight: 19
 ---
 

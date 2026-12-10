@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 18 BSB | Read the Bible Online"
+title: "2 Chronicles 18"
 linkTitle: "18"
-description: >
-  Read 2 Chronicles 18 Online | Now Jehoshaphat had an abundance of riches and honor, and he allied himself with Ahab by marriage...
+description: "2 Chronicles 18 (BSB): Now Jehoshaphat had an abundance of riches and honor, and he allied himself with Ahab by marriage..."
 weight: 18
 ---
 

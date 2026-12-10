@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 12 BSB | Read the Bible Online"
+title: "2 Chronicles 12"
 linkTitle: "12"
-description: >
-  Read 2 Chronicles 12 Online | After Rehoboam had established his sovereignty and royal power, he and all Israel with him forsook the Law of the LORD...
+description: "2 Chronicles 12 (BSB): After Rehoboam had established his sovereignty and royal power, he and all Israel with him forsook the Law of the LORD..."
 weight: 12
 ---
 

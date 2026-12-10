@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 27 BSB | Read the Bible Online"
+title: "2 Chronicles 27"
 linkTitle: "27"
-description: >
-  Read 2 Chronicles 27 Online | Jotham was twenty-five years old when he became king, and he reigned in Jerusalem sixteen years. His mother’s name was Jerushah daughter of Zadok...
+description: "2 Chronicles 27 (BSB): Jotham was twenty-five years old when he became king, and he reigned in Jerusalem sixteen years. His mother’s name was Jerushah daughter of Zadok..."
 weight: 27
 ---
 

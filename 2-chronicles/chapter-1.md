@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 1 BSB | Read the Bible Online"
+title: "2 Chronicles 1"
 linkTitle: "1"
-description: >
-  Read 2 Chronicles 1 Online | Now Solomon son of David established himself securely over his kingdom, and the LORD his God was with him and highly exalted him...
+description: "2 Chronicles 1 (BSB): Now Solomon son of David established himself securely over his kingdom, and the LORD his God was with him and highly exalted him..."
 weight: 1
 ---
 

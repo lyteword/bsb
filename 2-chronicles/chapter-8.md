@@ -1,8 +1,7 @@
 ---
-title: "2 Chronicles 8 BSB | Read the Bible Online"
+title: "2 Chronicles 8"
 linkTitle: "8"
-description: >
-  Read 2 Chronicles 8 Online | Now at the end of the twenty years during which Solomon had built the house of the LORD and his own palace...
+description: "2 Chronicles 8 (BSB): Now at the end of the twenty years during which Solomon had built the house of the LORD and his own palace..."
 weight: 8
 ---
 
