@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 25 BSB | Read the Bible Online"
+title: "Proverbs 25"
 linkTitle: "25"
-description: >
-  Read Proverbs 25 Online | These are additional proverbs of Solomon, which were copied by the men of Hezekiah king of Judah...
+description: "Proverbs 25 (BSB): These are additional proverbs of Solomon, which were copied by the men of Hezekiah king of Judah..."
 weight: 25
 ---
 

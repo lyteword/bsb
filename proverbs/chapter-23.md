@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 23 BSB | Read the Bible Online"
+title: "Proverbs 23"
 linkTitle: "23"
-description: >
-  Read Proverbs 23 Online | When you sit down to dine with a ruler, consider carefully what is set before you,[^2499...
+description: "Proverbs 23 (BSB): When you sit down to dine with a ruler, consider carefully what is set before you,..."
 weight: 23
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 18 BSB | Read the Bible Online"
+title: "Proverbs 18"
 linkTitle: "18"
-description: >
-  Read Proverbs 18 Online | He who isolates himself pursues selfish desires; he rebels against all sound judgment...
+description: "Proverbs 18 (BSB): He who isolates himself pursues selfish desires; he rebels against all sound judgment..."
 weight: 18
 ---
 

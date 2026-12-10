@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 31 BSB | Read the Bible Online"
+title: "Proverbs 31"
 linkTitle: "31"
-description: >
-  Read Proverbs 31 Online | These are the words of King Lemuel—the burden that his mother taught him...
+description: "Proverbs 31 (BSB): These are the words of King Lemuel—the burden that his mother taught him..."
 weight: 31
 ---
 

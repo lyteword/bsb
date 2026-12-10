@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 6 BSB | Read the Bible Online"
+title: "Proverbs 6"
 linkTitle: "6"
-description: >
-  Read Proverbs 6 Online | My son, if you have put up security for your neighbor, if you have struck hands in pledge with a stranger...
+description: "Proverbs 6 (BSB): My son, if you have put up security for your neighbor, if you have struck hands in pledge with a stranger..."
 weight: 6
 ---
 

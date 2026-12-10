@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 2 BSB | Read the Bible Online"
+title: "Proverbs 2"
 linkTitle: "2"
-description: >
-  Read Proverbs 2 Online | My son, if you accept my words and hide my commandments within you...
+description: "Proverbs 2 (BSB): My son, if you accept my words and hide my commandments within you..."
 weight: 2
 ---
 

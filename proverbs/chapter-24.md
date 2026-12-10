@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 24 BSB | Read the Bible Online"
+title: "Proverbs 24"
 linkTitle: "24"
-description: >
-  Read Proverbs 24 Online | Do not envy wicked men or desire their company...
+description: "Proverbs 24 (BSB): Do not envy wicked men or desire their company..."
 weight: 24
 ---
 

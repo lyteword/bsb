@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 3 BSB | Read the Bible Online"
+title: "Proverbs 3"
 linkTitle: "3"
-description: >
-  Read Proverbs 3 Online | My son, do not forget my teaching, but let your heart keep my commandments...
+description: "Proverbs 3 (BSB): My son, do not forget my teaching, but let your heart keep my commandments..."
 weight: 3
 ---
 

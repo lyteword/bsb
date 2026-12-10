@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 1 BSB | Read the Bible Online"
+title: "Proverbs 1"
 linkTitle: "1"
-description: >
-  Read Proverbs 1 Online | These are the proverbs of Solomon son of David, king of Israel...
+description: "Proverbs 1 (BSB): These are the proverbs of Solomon son of David, king of Israel..."
 weight: 1
 ---
 

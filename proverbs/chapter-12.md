@@ -1,8 +1,7 @@
 ---
-title: "Proverbs 12 BSB | Read the Bible Online"
+title: "Proverbs 12"
 linkTitle: "12"
-description: >
-  Read Proverbs 12 Online | Whoever loves discipline loves knowledge, but he who hates correction is stupid...
+description: "Proverbs 12 (BSB): Whoever loves discipline loves knowledge, but he who hates correction is stupid..."
 weight: 12
 ---
 
