@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 9 BSB | Read the Bible Online"
+title: "Nehemiah 9"
 linkTitle: "9"
-description: >
-  Read Nehemiah 9 Online | On the twenty-fourth day of the same month, the Israelites gathered together, fasting and wearing sackcloth, with dust on their heads...
+description: "Nehemiah 9 (BSB): On the twenty-fourth day of the same month, the Israelites gathered together, fasting and wearing sackcloth, with dust on their heads..."
 weight: 9
 ---
 

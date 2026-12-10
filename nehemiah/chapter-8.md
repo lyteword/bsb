@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 8 BSB | Read the Bible Online"
+title: "Nehemiah 8"
 linkTitle: "8"
-description: >
-  Read Nehemiah 8 Online | At that time all the people gathered together in the square before the Water Gate, and they asked Ezra the scribe to bring out the Book of the Law of Moses, which the LORD had commanded for Israel...
+description: "Nehemiah 8 (BSB): At that time all the people gathered together in the square before the Water Gate, and they asked Ezra the scribe to bring out the Book of the Law of Moses, which the LORD had commanded for Israel..."
 weight: 8
 ---
 

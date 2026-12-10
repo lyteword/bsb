@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 3 BSB | Read the Bible Online"
+title: "Nehemiah 3"
 linkTitle: "3"
-description: >
-  Read Nehemiah 3 Online | At the Sheep Gate, Eliashib the high priest and his fellow priests began rebuilding. They dedicated it and installed its doors. After building as far as the Tower of the Hundred and the Tower of Hananel, they dedicated the wall...
+description: "Nehemiah 3 (BSB): At the Sheep Gate, Eliashib the high priest and his fellow priests began rebuilding. They dedicated it and installed its doors. After building as far as the Tower of the Hundred and the Tower of Hananel, they dedicated the wall..."
 weight: 3
 ---
 

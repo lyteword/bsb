@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 12 BSB | Read the Bible Online"
+title: "Nehemiah 12"
 linkTitle: "12"
-description: >
-  Read Nehemiah 12 Online | Now these are the priests and Levites who went up with Zerubbabel son of Shealtiel and with Jeshua: Seraiah, Jeremiah, Ezra...
+description: "Nehemiah 12 (BSB): Now these are the priests and Levites who went up with Zerubbabel son of Shealtiel and with Jeshua: Seraiah, Jeremiah, Ezra..."
 weight: 12
 ---
 

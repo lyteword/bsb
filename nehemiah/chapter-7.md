@@ -1,8 +1,7 @@
 ---
-title: "Nehemiah 7 BSB | Read the Bible Online"
+title: "Nehemiah 7"
 linkTitle: "7"
-description: >
-  Read Nehemiah 7 Online | When the wall had been rebuilt and I had set the doors in place, the gatekeepers, singers, and Levites were appointed...
+description: "Nehemiah 7 (BSB): When the wall had been rebuilt and I had set the doors in place, the gatekeepers, singers, and Levites were appointed..."
 weight: 7
 ---
 
