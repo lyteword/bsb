@@ -1,8 +1,7 @@
 ---
-title: "Exodus 37 BSB | Read the Bible Online"
+title: "Exodus 37"
 linkTitle: "37"
-description: >
-  Read Exodus 37 Online | Bezalel went on to construct the ark of acacia wood, two and a half cubits long, a cubit and a half wide, and a cubit and a half high.[^416...
+description: "Exodus 37 (BSB): Bezalel went on to construct the ark of acacia wood, two and a half cubits long, a cubit and a half wide, and a cubit and a half high..."
 weight: 37
 ---
 

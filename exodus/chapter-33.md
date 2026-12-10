@@ -1,8 +1,7 @@
 ---
-title: "Exodus 33 BSB | Read the Bible Online"
+title: "Exodus 33"
 linkTitle: "33"
-description: >
-  Read Exodus 33 Online | Then the LORD said to Moses, “Leave this place, you and the people you brought up out of the land of Egypt, and go to the land that I promised to Abraham, Isaac, and Jacob when I said, ‘I will give it to your descendants....
+description: "Exodus 33 (BSB): Then the LORD said to Moses, “Leave this place, you and the people you brought up out of the land of Egypt, and go to the land that I promised to Abraham, Isaac, and Jacob when I said, ‘I will give it to your descendants..."
 weight: 33
 ---
 

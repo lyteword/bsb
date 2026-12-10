@@ -1,8 +1,7 @@
 ---
-title: "Exodus 3 BSB | Read the Bible Online"
+title: "Exodus 3"
 linkTitle: "3"
-description: >
-  Read Exodus 3 Online | Meanwhile, Moses was shepherding the flock of his father-in-law Jethro, the priest of Midian. He led the flock to the far side of the wilderness and came to Horeb, the mountain of God...
+description: "Exodus 3 (BSB): Meanwhile, Moses was shepherding the flock of his father-in-law Jethro, the priest of Midian. He led the flock to the far side of the wilderness and came to Horeb, the mountain of God..."
 weight: 3
 ---
 

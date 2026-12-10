@@ -1,8 +1,7 @@
 ---
-title: "Exodus 8 BSB | Read the Bible Online"
+title: "Exodus 8"
 linkTitle: "8"
-description: >
-  Read Exodus 8 Online | Then the LORD said to Moses, “Go to Pharaoh and tell him that this is what the LORD says: ‘Let My people go, so that they may worship Me...
+description: "Exodus 8 (BSB): Then the LORD said to Moses, “Go to Pharaoh and tell him that this is what the LORD says: ‘Let My people go, so that they may worship Me..."
 weight: 8
 ---
 

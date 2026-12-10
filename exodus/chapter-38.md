@@ -1,8 +1,7 @@
 ---
-title: "Exodus 38 BSB | Read the Bible Online"
+title: "Exodus 38"
 linkTitle: "38"
-description: >
-  Read Exodus 38 Online | Bezalel constructed the altar of burnt offering from acacia wood. It was square, five cubits long, five cubits wide, and three cubits high.[^423...
+description: "Exodus 38 (BSB): Bezalel constructed the altar of burnt offering from acacia wood. It was square, five cubits long, five cubits wide, and three cubits high..."
 weight: 38
 ---
 

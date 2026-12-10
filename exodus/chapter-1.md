@@ -1,8 +1,7 @@
 ---
-title: "Exodus 1 BSB | Read the Bible Online"
+title: "Exodus 1"
 linkTitle: "1"
-description: >
-  Read Exodus 1 Online | These are the names of the sons of Israel who went to Egypt with Jacob, each with his family...
+description: "Exodus 1 (BSB): These are the names of the sons of Israel who went to Egypt with Jacob, each with his family..."
 weight: 1
 ---
 

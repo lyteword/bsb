@@ -1,8 +1,7 @@
 ---
-title: "Exodus 10 BSB | Read the Bible Online"
+title: "Exodus 10"
 linkTitle: "10"
-description: >
-  Read Exodus 10 Online | Then the LORD said to Moses, “Go to Pharaoh, for I have hardened his heart and the hearts of his officials, that I may perform these miraculous signs of Mine among them...
+description: "Exodus 10 (BSB): Then the LORD said to Moses, “Go to Pharaoh, for I have hardened his heart and the hearts of his officials, that I may perform these miraculous signs of Mine among them..."
 weight: 10
 ---
 

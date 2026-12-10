@@ -1,8 +1,7 @@
 ---
-title: "Exodus 14 BSB | Read the Bible Online"
+title: "Exodus 14"
 linkTitle: "14"
-description: >
-  Read Exodus 14 Online | Then the LORD said to Moses...
+description: "Exodus 14 (BSB): Then the LORD said to Moses..."
 weight: 14
 ---
 

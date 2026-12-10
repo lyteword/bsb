@@ -1,8 +1,7 @@
 ---
-title: "Exodus 7 BSB | Read the Bible Online"
+title: "Exodus 7"
 linkTitle: "7"
-description: >
-  Read Exodus 7 Online | The LORD answered Moses, “See, I have made you like God to Pharaoh, and your brother Aaron will be your prophet...
+description: "Exodus 7 (BSB): The LORD answered Moses, “See, I have made you like God to Pharaoh, and your brother Aaron will be your prophet..."
 weight: 7
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Exodus 20 BSB | Read the Bible Online"
+title: "Exodus 20"
 linkTitle: "20"
-description: >
-  Read Exodus 20 Online | And God spoke all these words...
+description: "Exodus 20 (BSB): And God spoke all these words..."
 weight: 20
 ---
 

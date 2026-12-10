@@ -1,8 +1,7 @@
 ---
-title: "Exodus 24 BSB | Read the Bible Online"
+title: "Exodus 24"
 linkTitle: "24"
-description: >
-  Read Exodus 24 Online | Then the LORD said to Moses, “Come up to the LORD—you and Aaron, Nadab and Abihu, and seventy of Israel’s elders—and you are to worship at a distance...
+description: "Exodus 24 (BSB): Then the LORD said to Moses, “Come up to the LORD—you and Aaron, Nadab and Abihu, and seventy of Israel’s elders—and you are to worship at a distance..."
 weight: 24
 ---
 
