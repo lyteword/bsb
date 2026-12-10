@@ -1,16 +1,8 @@
 ---
-title: "Nahum BSB | Read the Bible Online"
+title: "Nahum"
 linkTitle: "Nahum"
+description: "Read Nahum in the Berean Standard Bible (BSB)."
+group: "Old Testament"
 weight: 34
-description: >
-  Read Nahum from the Berean Standard Bible (BSB) Online
-layout: single-section
+listStyle: "chapters"
 ---
-
-# Nahum
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< card link="./chapter-2" title="Chapter 2" icon="book-open" >}}
-{{< card link="./chapter-3" title="Chapter 3" icon="book-open" >}}
-{{< /cards >}}

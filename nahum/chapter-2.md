@@ -1,8 +1,7 @@
 ---
-title: "Nahum 2 BSB | Read the Bible Online"
+title: "Nahum 2"
 linkTitle: "2"
-description: >
-  Read Nahum 2 Online | One who scatters advances against you, O Nineveh. Guard the fortress! Watch the road! Brace yourselves! Summon all your strength...
+description: "Nahum 2 (BSB): One who scatters advances against you, O Nineveh. Guard the fortress! Watch the road! Brace yourselves! Summon all your strength..."
 weight: 2
 ---
 
