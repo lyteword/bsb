@@ -1,8 +1,7 @@
 ---
-title: "Ecclesiastes 1 BSB | Read the Bible Online"
+title: "Ecclesiastes 1"
 linkTitle: "1"
-description: >
-  Read Ecclesiastes 1 Online | These are the words of the Teacher, the son of David, king in Jerusalem...
+description: "Ecclesiastes 1 (BSB): These are the words of the Teacher, the son of David, king in Jerusalem..."
 weight: 1
 ---
 
