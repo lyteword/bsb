@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 1 BSB | Read the Bible Online"
+title: "1 Corinthians 1"
 linkTitle: "1"
-description: >
-  Read 1 Corinthians 1 Online | Paul, called to be an apostle of Christ Jesus by the will of God, and our brother Sosthenes...
+description: "1 Corinthians 1 (BSB): Paul, called to be an apostle of Christ Jesus by the will of God, and our brother Sosthenes..."
 weight: 1
 ---
 

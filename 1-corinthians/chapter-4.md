@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 4 BSB | Read the Bible Online"
+title: "1 Corinthians 4"
 linkTitle: "4"
-description: >
-  Read 1 Corinthians 4 Online | So then, men ought to regard us as servants of Christ and stewards of the mysteries of God...
+description: "1 Corinthians 4 (BSB): So then, men ought to regard us as servants of Christ and stewards of the mysteries of God..."
 weight: 4
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "1 Corinthians 13 BSB | Read the Bible Online"
+title: "1 Corinthians 13"
 linkTitle: "13"
-description: >
-  Read 1 Corinthians 13 Online | If I speak in the tongues of men and of angels, but have not love, I am only a ringing gong or a clanging cymbal...
+description: "1 Corinthians 13 (BSB): If I speak in the tongues of men and of angels, but have not love, I am only a ringing gong or a clanging cymbal..."
 weight: 13
 ---
 
