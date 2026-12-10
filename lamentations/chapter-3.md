@@ -1,8 +1,7 @@
 ---
-title: "Lamentations 3 BSB | Read the Bible Online"
+title: "Lamentations 3"
 linkTitle: "3"
-description: >
-  Read Lamentations 3 Online | I am the man who has seen affliction under the rod of God’s wrath...
+description: "Lamentations 3 (BSB): I am the man who has seen affliction under the rod of God’s wrath..."
 weight: 3
 ---
 
