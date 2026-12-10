@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 14 BSB | Read the Bible Online"
+title: "Ezekiel 14"
 linkTitle: "14"
-description: >
-  Read Ezekiel 14 Online | Then some of the elders of Israel came and sat down before me...
+description: "Ezekiel 14 (BSB): Then some of the elders of Israel came and sat down before me..."
 weight: 14
 ---
 

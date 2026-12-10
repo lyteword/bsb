@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 34 BSB | Read the Bible Online"
+title: "Ezekiel 34"
 linkTitle: "34"
-description: >
-  Read Ezekiel 34 Online | Then the word of the LORD came to me, saying...
+description: "Ezekiel 34 (BSB): Then the word of the LORD came to me, saying..."
 weight: 34
 ---
 

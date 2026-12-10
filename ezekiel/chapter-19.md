@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 19 BSB | Read the Bible Online"
+title: "Ezekiel 19"
 linkTitle: "19"
-description: >
-  Read Ezekiel 19 Online | “As for you, take up a lament for the princes of Israel...
+description: "Ezekiel 19 (BSB): “As for you, take up a lament for the princes of Israel..."
 weight: 19
 ---
 

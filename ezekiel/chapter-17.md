@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 17 BSB | Read the Bible Online"
+title: "Ezekiel 17"
 linkTitle: "17"
-description: >
-  Read Ezekiel 17 Online | Now the word of the LORD came to me, saying...
+description: "Ezekiel 17 (BSB): Now the word of the LORD came to me, saying..."
 weight: 17
 ---
 

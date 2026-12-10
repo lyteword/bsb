@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 43 BSB | Read the Bible Online"
+title: "Ezekiel 43"
 linkTitle: "43"
-description: >
-  Read Ezekiel 43 Online | Then the man brought me back to the gate that faces east...
+description: "Ezekiel 43 (BSB): Then the man brought me back to the gate that faces east..."
 weight: 43
 ---
 

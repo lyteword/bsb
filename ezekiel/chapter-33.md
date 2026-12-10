@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 33 BSB | Read the Bible Online"
+title: "Ezekiel 33"
 linkTitle: "33"
-description: >
-  Read Ezekiel 33 Online | Again the word of the LORD came to me, saying...
+description: "Ezekiel 33 (BSB): Again the word of the LORD came to me, saying..."
 weight: 33
 ---
 

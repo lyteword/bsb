@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 39 BSB | Read the Bible Online"
+title: "Ezekiel 39"
 linkTitle: "39"
-description: >
-  Read Ezekiel 39 Online | “As for you, O son of man, prophesy against Gog and declare that this is what the Lord GOD says: Behold, I am against you, O Gog, chief prince of Meshech and Tubal.[^3104...
+description: "Ezekiel 39 (BSB): “As for you, O son of man, prophesy against Gog and declare that this is what the Lord GOD says: Behold, I am against you, O Gog, chief prince of Meshech and Tubal..."
 weight: 39
 ---
 

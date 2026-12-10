@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 41 BSB | Read the Bible Online"
+title: "Ezekiel 41"
 linkTitle: "41"
-description: >
-  Read Ezekiel 41 Online | Then the man brought me into the outer sanctuary and measured the side pillars to be six cubits wide on each side.[^3137...
+description: "Ezekiel 41 (BSB): Then the man brought me into the outer sanctuary and measured the side pillars to be six cubits wide on each side..."
 weight: 41
 ---
 

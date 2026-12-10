@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 25 BSB | Read the Bible Online"
+title: "Ezekiel 25"
 linkTitle: "25"
-description: >
-  Read Ezekiel 25 Online | Then the word of the LORD came to me, saying...
+description: "Ezekiel 25 (BSB): Then the word of the LORD came to me, saying..."
 weight: 25
 ---
 

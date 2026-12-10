@@ -1,8 +1,7 @@
 ---
-title: "Ezekiel 10 BSB | Read the Bible Online"
+title: "Ezekiel 10"
 linkTitle: "10"
-description: >
-  Read Ezekiel 10 Online | And I looked and saw above the expanse, above the heads of the cherubim, the likeness of a throne of sapphire...
+description: "Ezekiel 10 (BSB): And I looked and saw above the expanse, above the heads of the cherubim, the likeness of a throne of sapphire..."
 weight: 10
 ---
 
