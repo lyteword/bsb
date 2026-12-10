@@ -1,8 +1,7 @@
 ---
-title: "Habakkuk 1 BSB | Read the Bible Online"
+title: "Habakkuk 1"
 linkTitle: "1"
-description: >
-  Read Habakkuk 1 Online | This is the burden that Habakkuk the prophet received in a vision...
+description: "Habakkuk 1 (BSB): This is the burden that Habakkuk the prophet received in a vision..."
 weight: 1
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Habakkuk 3 BSB | Read the Bible Online"
+title: "Habakkuk 3"
 linkTitle: "3"
-description: >
-  Read Habakkuk 3 Online | This is a prayer of Habakkuk the prophet, according to Shigionoth:[^3449...
+description: "Habakkuk 3 (BSB): This is a prayer of Habakkuk the prophet, according to Shigionoth:..."
 weight: 3
 ---
 

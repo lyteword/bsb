@@ -1,16 +1,8 @@
 ---
-title: "Habakkuk BSB | Read the Bible Online"
+title: "Habakkuk"
 linkTitle: "Habakkuk"
+description: "Read Habakkuk in the Berean Standard Bible (BSB)."
+group: "Old Testament"
 weight: 35
-description: >
-  Read Habakkuk from the Berean Standard Bible (BSB) Online
-layout: single-section
+listStyle: "chapters"
 ---
-
-# Habakkuk
-
-{{< cards >}}
-{{< card link="./chapter-1" title="Chapter 1" icon="book-open" >}}
-{{< card link="./chapter-2" title="Chapter 2" icon="book-open" >}}
-{{< card link="./chapter-3" title="Chapter 3" icon="book-open" >}}
-{{< /cards >}}
