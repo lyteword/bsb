@@ -1,8 +1,7 @@
 ---
-title: "1 Peter 5 BSB | Read the Bible Online"
+title: "1 Peter 5"
 linkTitle: "5"
-description: >
-  Read 1 Peter 5 Online | As a fellow elder, a witness of Christ’s sufferings, and a partaker of the glory to be revealed, I appeal to the elders among you...
+description: "1 Peter 5 (BSB): As a fellow elder, a witness of Christ’s sufferings, and a partaker of the glory to be revealed, I appeal to the elders among you..."
 weight: 5
 ---
 
