@@ -1,8 +1,7 @@
 ---
-title: "Malachi 2 BSB | Read the Bible Online"
+title: "Malachi 2"
 linkTitle: "2"
-description: >
-  Read Malachi 2 Online | “And now this decree is for you, O priests...
+description: "Malachi 2 (BSB): “And now this decree is for you, O priests..."
 weight: 2
 ---
 
