@@ -1,8 +1,7 @@
 ---
-title: "Genesis 34 BSB | Read the Bible Online"
+title: "Genesis 34"
 linkTitle: "34"
-description: >
-  Read Genesis 34 Online | Now Dinah, the daughter Leah had borne to Jacob, went out to visit the daughters of the land...
+description: "Genesis 34 (BSB): Now Dinah, the daughter Leah had borne to Jacob, went out to visit the daughters of the land..."
 weight: 34
 ---
 

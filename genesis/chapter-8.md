@@ -1,8 +1,7 @@
 ---
-title: "Genesis 8 BSB | Read the Bible Online"
+title: "Genesis 8"
 linkTitle: "8"
-description: >
-  Read Genesis 8 Online | But God remembered Noah and all the animals and livestock that were with him in the ark. And God sent a wind over the earth, and the waters began to subside...
+description: "Genesis 8 (BSB): But God remembered Noah and all the animals and livestock that were with him in the ark. And God sent a wind over the earth, and the waters began to subside..."
 weight: 8
 ---
 

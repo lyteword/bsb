@@ -1,8 +1,7 @@
 ---
-title: "Genesis 16 BSB | Read the Bible Online"
+title: "Genesis 16"
 linkTitle: "16"
-description: >
-  Read Genesis 16 Online | Now Abram’s wife Sarai had borne him no children, but she had an Egyptian maidservant named Hagar...
+description: "Genesis 16 (BSB): Now Abram’s wife Sarai had borne him no children, but she had an Egyptian maidservant named Hagar..."
 weight: 16
 ---
 

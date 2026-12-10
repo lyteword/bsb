@@ -1,8 +1,7 @@
 ---
-title: "Genesis 24 BSB | Read the Bible Online"
+title: "Genesis 24"
 linkTitle: "24"
-description: >
-  Read Genesis 24 Online | By now Abraham was old and well along in years, and the LORD had blessed him in every way...
+description: "Genesis 24 (BSB): By now Abraham was old and well along in years, and the LORD had blessed him in every way..."
 weight: 24
 ---
 

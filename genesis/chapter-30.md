@@ -1,8 +1,7 @@
 ---
-title: "Genesis 30 BSB | Read the Bible Online"
+title: "Genesis 30"
 linkTitle: "30"
-description: >
-  Read Genesis 30 Online | When Rachel saw that she was not bearing any children for Jacob, she envied her sister. “Give me children, or I will die!” she said to Jacob...
+description: "Genesis 30 (BSB): When Rachel saw that she was not bearing any children for Jacob, she envied her sister. “Give me children, or I will die!” she said to Jacob..."
 weight: 30
 ---
 

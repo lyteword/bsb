@@ -1,8 +1,7 @@
 ---
-title: "Genesis 25 BSB | Read the Bible Online"
+title: "Genesis 25"
 linkTitle: "25"
-description: >
-  Read Genesis 25 Online | Now Abraham had taken another wife, named Keturah...
+description: "Genesis 25 (BSB): Now Abraham had taken another wife, named Keturah..."
 weight: 25
 ---
 

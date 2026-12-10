@@ -1,8 +1,7 @@
 ---
-title: "Genesis 31 BSB | Read the Bible Online"
+title: "Genesis 31"
 linkTitle: "31"
-description: >
-  Read Genesis 31 Online | Now Jacob heard that Laban’s sons were saying, “Jacob has taken away all that belonged to our father and built all this wealth at our father’s expense....
+description: "Genesis 31 (BSB): Now Jacob heard that Laban’s sons were saying, “Jacob has taken away all that belonged to our father and built all this wealth at our father’s expense..."
 weight: 31
 ---
 

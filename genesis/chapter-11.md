@@ -1,8 +1,7 @@
 ---
-title: "Genesis 11 BSB | Read the Bible Online"
+title: "Genesis 11"
 linkTitle: "11"
-description: >
-  Read Genesis 11 Online | Now the whole world had one language and a common form of speech...
+description: "Genesis 11 (BSB): Now the whole world had one language and a common form of speech..."
 weight: 11
 ---
 

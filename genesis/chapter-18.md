@@ -1,8 +1,7 @@
 ---
-title: "Genesis 18 BSB | Read the Bible Online"
+title: "Genesis 18"
 linkTitle: "18"
-description: >
-  Read Genesis 18 Online | Then the LORD appeared to Abraham by the Oaks of Mamre in the heat of the day, while he was sitting at the entrance of his tent...
+description: "Genesis 18 (BSB): Then the LORD appeared to Abraham by the Oaks of Mamre in the heat of the day, while he was sitting at the entrance of his tent..."
 weight: 18
 ---
 

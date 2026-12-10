@@ -1,8 +1,7 @@
 ---
-title: "Genesis 48 BSB | Read the Bible Online"
+title: "Genesis 48"
 linkTitle: "48"
-description: >
-  Read Genesis 48 Online | Some time later Joseph was told, “Your father is ill.” So he set out with his two sons, Manasseh and Ephraim...
+description: "Genesis 48 (BSB): Some time later Joseph was told, “Your father is ill.” So he set out with his two sons, Manasseh and Ephraim..."
 weight: 48
 ---
 

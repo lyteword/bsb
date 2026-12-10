@@ -1,8 +1,7 @@
 ---
-title: "Genesis 7 BSB | Read the Bible Online"
+title: "Genesis 7"
 linkTitle: "7"
-description: >
-  Read Genesis 7 Online | Then the LORD said to Noah, “Go into the ark, you and all your family, because I have found you righteous in this generation...
+description: "Genesis 7 (BSB): Then the LORD said to Noah, “Go into the ark, you and all your family, because I have found you righteous in this generation..."
 weight: 7
 ---
 

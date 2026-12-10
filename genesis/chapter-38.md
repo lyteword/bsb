@@ -1,8 +1,7 @@
 ---
-title: "Genesis 38 BSB | Read the Bible Online"
+title: "Genesis 38"
 linkTitle: "38"
-description: >
-  Read Genesis 38 Online | About that time, Judah left his brothers and settled near a man named Hirah, an Adullamite...
+description: "Genesis 38 (BSB): About that time, Judah left his brothers and settled near a man named Hirah, an Adullamite..."
 weight: 38
 ---
 

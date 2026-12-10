@@ -1,8 +1,7 @@
 ---
-title: "Genesis 9 BSB | Read the Bible Online"
+title: "Genesis 9"
 linkTitle: "9"
-description: >
-  Read Genesis 9 Online | And God blessed Noah and his sons and said to them, “Be fruitful and multiply and fill the earth...
+description: "Genesis 9 (BSB): And God blessed Noah and his sons and said to them, “Be fruitful and multiply and fill the earth..."
 weight: 9
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Genesis 6 BSB | Read the Bible Online"
+title: "Genesis 6"
 linkTitle: "6"
-description: >
-  Read Genesis 6 Online | Now when men began to multiply on the face of the earth and daughters were born to them...
+description: "Genesis 6 (BSB): Now when men began to multiply on the face of the earth and daughters were born to them..."
 weight: 6
 ---
 

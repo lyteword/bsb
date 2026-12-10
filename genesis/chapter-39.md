@@ -1,8 +1,7 @@
 ---
-title: "Genesis 39 BSB | Read the Bible Online"
+title: "Genesis 39"
 linkTitle: "39"
-description: >
-  Read Genesis 39 Online | Meanwhile, Joseph had been taken down to Egypt, where an Egyptian named Potiphar, an officer of Pharaoh and captain of the guard, bought him from the Ishmaelites who had taken him there...
+description: "Genesis 39 (BSB): Meanwhile, Joseph had been taken down to Egypt, where an Egyptian named Potiphar, an officer of Pharaoh and captain of the guard, bought him from the Ishmaelites who had taken him there..."
 weight: 39
 ---
 
