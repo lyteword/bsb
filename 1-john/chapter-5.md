@@ -1,8 +1,7 @@
 ---
-title: "1 John 5 BSB | Read the Bible Online"
+title: "1 John 5"
 linkTitle: "5"
-description: >
-  Read 1 John 5 Online | Everyone who believes that Jesus is the Christ has been born of God, and everyone who loves the Father also loves those born of Him.[^4772...
+description: "1 John 5 (BSB): Everyone who believes that Jesus is the Christ has been born of God, and everyone who loves the Father also loves those born of Him..."
 weight: 5
 ---
 

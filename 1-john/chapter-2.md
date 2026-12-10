@@ -1,8 +1,7 @@
 ---
-title: "1 John 2 BSB | Read the Bible Online"
+title: "1 John 2"
 linkTitle: "2"
-description: >
-  Read 1 John 2 Online | My little children, I am writing these things to you so that you will not sin. But if anyone does sin, we have an advocate before the Father—Jesus Christ, the Righteous One...
+description: "1 John 2 (BSB): My little children, I am writing these things to you so that you will not sin. But if anyone does sin, we have an advocate before the Father—Jesus Christ, the Righteous One..."
 weight: 2
 ---
 
