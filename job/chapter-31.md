@@ -1,8 +1,7 @@
 ---
-title: "Job 31 BSB | Read the Bible Online"
+title: "Job 31"
 linkTitle: "31"
-description: >
-  Read Job 31 Online | “I have made a covenant with my eyes. How then could I gaze with desire at a virgin...
+description: "Job 31 (BSB): “I have made a covenant with my eyes. How then could I gaze with desire at a virgin..."
 weight: 31
 ---
 

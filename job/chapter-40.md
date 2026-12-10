@@ -1,8 +1,7 @@
 ---
-title: "Job 40 BSB | Read the Bible Online"
+title: "Job 40"
 linkTitle: "40"
-description: >
-  Read Job 40 Online | And the LORD said to Job...
+description: "Job 40 (BSB): And the LORD said to Job..."
 weight: 40
 ---
 

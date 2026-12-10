@@ -1,8 +1,7 @@
 ---
-title: "Job 4 BSB | Read the Bible Online"
+title: "Job 4"
 linkTitle: "4"
-description: >
-  Read Job 4 Online | Then Eliphaz the Temanite replied...
+description: "Job 4 (BSB): Then Eliphaz the Temanite replied..."
 weight: 4
 ---
 

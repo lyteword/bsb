@@ -1,8 +1,7 @@
 ---
-title: "Job 25 BSB | Read the Bible Online"
+title: "Job 25"
 linkTitle: "25"
-description: >
-  Read Job 25 Online | Then Bildad the Shuhite replied...
+description: "Job 25 (BSB): Then Bildad the Shuhite replied..."
 weight: 25
 ---
 

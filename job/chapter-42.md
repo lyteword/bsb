@@ -1,8 +1,7 @@
 ---
-title: "Job 42 BSB | Read the Bible Online"
+title: "Job 42"
 linkTitle: "42"
-description: >
-  Read Job 42 Online | Then Job replied to the LORD...
+description: "Job 42 (BSB): Then Job replied to the LORD..."
 weight: 42
 ---
 

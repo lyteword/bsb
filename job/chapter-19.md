@@ -1,8 +1,7 @@
 ---
-title: "Job 19 BSB | Read the Bible Online"
+title: "Job 19"
 linkTitle: "19"
-description: >
-  Read Job 19 Online | Then Job answered...
+description: "Job 19 (BSB): Then Job answered..."
 weight: 19
 ---
 

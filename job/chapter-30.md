@@ -1,8 +1,7 @@
 ---
-title: "Job 30 BSB | Read the Bible Online"
+title: "Job 30"
 linkTitle: "30"
-description: >
-  Read Job 30 Online | “But now they mock me, men younger than I am, whose fathers I would have refused to put with my sheep dogs...
+description: "Job 30 (BSB): “But now they mock me, men younger than I am, whose fathers I would have refused to put with my sheep dogs..."
 weight: 30
 ---
 

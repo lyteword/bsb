@@ -1,8 +1,7 @@
 ---
-title: "Job 34 BSB | Read the Bible Online"
+title: "Job 34"
 linkTitle: "34"
-description: >
-  Read Job 34 Online | Then Elihu continued...
+description: "Job 34 (BSB): Then Elihu continued..."
 weight: 34
 ---
 

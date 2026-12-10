@@ -1,8 +1,7 @@
 ---
-title: "Job 36 BSB | Read the Bible Online"
+title: "Job 36"
 linkTitle: "36"
-description: >
-  Read Job 36 Online | And Elihu continued...
+description: "Job 36 (BSB): And Elihu continued..."
 weight: 36
 ---
 

@@ -1,8 +1,7 @@
 ---
-title: "Job 39 BSB | Read the Bible Online"
+title: "Job 39"
 linkTitle: "39"
-description: >
-  Read Job 39 Online | “Do you know when mountain goats give birth? Have you watched the doe bear her fawn...
+description: "Job 39 (BSB): “Do you know when mountain goats give birth? Have you watched the doe bear her fawn..."
 weight: 39
 ---
 

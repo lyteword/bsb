@@ -1,8 +1,7 @@
 ---
-title: "Job 24 BSB | Read the Bible Online"
+title: "Job 24"
 linkTitle: "24"
-description: >
-  Read Job 24 Online | “Why does the Almighty not reserve times for judgment? Why may those who know Him never see His days...
+description: "Job 24 (BSB): “Why does the Almighty not reserve times for judgment? Why may those who know Him never see His days..."
 weight: 24
 ---
 

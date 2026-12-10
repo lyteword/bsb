@@ -1,8 +1,7 @@
 ---
-title: "Job 6 BSB | Read the Bible Online"
+title: "Job 6"
 linkTitle: "6"
-description: >
-  Read Job 6 Online | Then Job replied...
+description: "Job 6 (BSB): Then Job replied..."
 weight: 6
 ---
 

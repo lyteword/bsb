@@ -1,8 +1,7 @@
 ---
-title: "Job 37 BSB | Read the Bible Online"
+title: "Job 37"
 linkTitle: "37"
-description: >
-  Read Job 37 Online | “At this my heart also pounds and leaps from its place...
+description: "Job 37 (BSB): “At this my heart also pounds and leaps from its place..."
 weight: 37
 ---
 
