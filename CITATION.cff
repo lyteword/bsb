@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this digital edition, please cite both the repository and the underlying source edition using these metadata."
+type: dataset
+title: "The Holy Bible: Berean Standard Bible (Digital Edition)"
+authors:
+  - name: "LyteWord"
+date-released: "2026-12-21"
+repository-code: "https://github.com/lyteword/bsb"
+url: "https://github.com/lyteword/bsb"
+license: CC0-1.0
+keywords:
+  - bible
+  - scripture
+  - berean-standard-bible
+  - bsb
+  - markdown
+  - public-domain
+references:
+  - type: data
+    title: "Berean Standard Bible - BSB (Public Domain)"
+    authors:
+      - name: "Berean Bible"
+    year: 2023
+    publisher:
+      name: "Internet Archive"
+    url: "https://archive.org/details/berean-standard-bible_202403"
+    notes: "Archival release cited in lieu of a historical print edition. The Berean Standard Bible (2022 text, produced by Berean Bible / Bible Hub) was officially dedicated to the public domain on April 30, 2023."
+  - type: data
+    title: "Berean Standard Bible (engbsb)"
+    authors:
+      - name: "Berean Bible"
+    publisher:
+      name: "eBible.org"
+    url: "https://ebible.org/details.php?id=engbsb"
+    notes: "Derived from eBible.org USFM, VPL/SQL, and plain-text distributions."
